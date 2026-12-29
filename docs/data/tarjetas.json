@@ -1,56 +1,24 @@
 {
- "generado": "2026-12-29T13:15-04:00",
- "version": "0.1.2-beta",
+ "generado": "2026-12-29T13:52-04:00",
+ "version": "0.2.0-beta",
  "nombre": "Baquiano",
- "repositorio": "",
+ "repositorio": "https://github.com/jluismendoza/wikibot",
  "usuario": "Jluismendoza",
  "por_dia": {
-  "foto": 3,
-  "cita": 2
+  "propia": 2,
+  "foto": 1,
+  "cita": 1,
+  "lugar": 1
  },
- "avisos": [],
+ "avisos": [
+  "Fotos propias: KeyError 'punto'"
+ ],
  "hechas": [],
+ "hoy": [
+  "foto:7189368",
+  "cita:166652"
+ ],
  "tarjetas": [
-  {
-   "id": "foto:5457970",
-   "tipo": "foto",
-   "titulo": "Cerro El Café",
-   "zona": "Carabobo",
-   "visitas": 8,
-   "editar": "https://es.wikipedia.org/wiki/Cerro_El_Caf%C3%A9?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (564).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Digitaliza_Naguanagua_2026_IMG_6092_%28564%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28564%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(564).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": false
-    }
-   ]
-  },
   {
    "id": "foto:5464410",
    "tipo": "foto",
@@ -122,6 +90,26 @@
    ]
   },
   {
+   "id": "foto:4243145",
+   "tipo": "foto",
+   "titulo": "Parroquia Madre María de San José",
+   "zona": "Aragua",
+   "visitas": 178,
+   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Logia Luz del Universo N° 123.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "autor": "Muago",
+     "licencia": "CC0",
+     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
+     "via": "cerca",
+     "segura": false
+    }
+   ]
+  },
+  {
    "id": "foto:1419822",
    "tipo": "foto",
    "titulo": "Timotes",
@@ -157,26 +145,6 @@
      "licencia": "CC BY-SA 3.0",
      "describe": "timotes estado merida",
      "via": "categoria",
-     "segura": false
-    }
-   ]
-  },
-  {
-   "id": "foto:4243145",
-   "tipo": "foto",
-   "titulo": "Parroquia Madre María de San José",
-   "zona": "Aragua",
-   "visitas": 174,
-   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Logia Luz del Universo N° 123.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "autor": "Muago",
-     "licencia": "CC0",
-     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
-     "via": "cerca",
      "segura": false
     }
    ]
@@ -482,6 +450,46 @@
    ]
   },
   {
+   "id": "foto:5457970",
+   "tipo": "foto",
+   "titulo": "Cerro El Café",
+   "zona": "Carabobo",
+   "visitas": 8,
+   "editar": "https://es.wikipedia.org/wiki/Cerro_El_Caf%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (564).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Digitaliza_Naguanagua_2026_IMG_6092_%28564%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28564%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(564).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": false
+    }
+   ]
+  },
+  {
    "id": "foto:6988732",
    "tipo": "foto",
    "titulo": "Pico Pan de Sal",
@@ -573,7 +581,7 @@
    "tipo": "cita",
    "titulo": "Choroní",
    "zona": "Aragua",
-   "visitas": 710,
+   "visitas": 740,
    "editar": "https://es.wikipedia.org/wiki/Choron%C3%AD?veaction=edit",
    "frase": "El cacao Chuao (o Porcelana), está considerado como el mejor del mundo, dadas sus características de aroma y sabor.",
    "seccion": "Economía",
@@ -693,7 +701,7 @@
    "tipo": "cita",
    "titulo": "Isla Multiespacio",
    "zona": "Carabobo",
-   "visitas": 187,
+   "visitas": 190,
    "editar": "https://es.wikipedia.org/wiki/Isla_Multiespacio?veaction=edit",
    "frase": "El mismo proyecta tener más 300 habitaciones;",
    "seccion": "Hotel Intercontinental",
@@ -723,7 +731,7 @@
    "tipo": "cita",
    "titulo": "Castillo San Felipe",
    "zona": "Carabobo",
-   "visitas": 162,
+   "visitas": 169,
    "editar": "https://es.wikipedia.org/wiki/Castillo_San_Felipe?veaction=edit",
    "frase": "Durante la guerra de Independencia de Venezuela, se puede destacar el alzamiento del subteniente Francisco Fernández Vinoni, cuando el 30 de junio de 1812, armó a los prisioneros españoles del castillo al mando del coronel Simón Bolívar, iza el pabellón real y bombardea la ciudad de Puerto Cabello ocasionando la pérdida de la Primera República.",
    "seccion": "Guerra de independencia",
@@ -903,7 +911,7 @@
    "tipo": "cita",
    "titulo": "Venezuela",
    "zona": "Venezuela",
-   "visitas": 33403,
+   "visitas": 35373,
    "editar": "https://es.wikipedia.org/wiki/Venezuela?veaction=edit",
    "frase": "En ambos casos representó casi un 10 % de la población del momento.",
    "seccion": "Caudillismo y Guerra Federal",
@@ -933,7 +941,7 @@
    "tipo": "cita",
    "titulo": "Hallaca",
    "zona": "Venezuela",
-   "visitas": 11053,
+   "visitas": 10780,
    "editar": "https://es.wikipedia.org/wiki/Hallaca?veaction=edit",
    "frase": "De esta práctica habría surgido la receta tradicional de la hallaca.",
    "seccion": "Origen",
@@ -1049,7 +1057,7 @@
    "tipo": "cita",
    "titulo": "Carabobo Fútbol Club",
    "zona": "Venezuela",
-   "visitas": 4015,
+   "visitas": 4068,
    "editar": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club?veaction=edit",
    "frase": "Los Granadictos 24 son reconocidos a nivel nacional e internacional por los peculiares recibimientos que le realizan al equipo,",
    "seccion": "Afición",
@@ -1079,7 +1087,7 @@
    "tipo": "cita",
    "titulo": "Rafael Caldera",
    "zona": "Venezuela",
-   "visitas": 3618,
+   "visitas": 3742,
    "editar": "https://es.wikipedia.org/wiki/Rafael_Caldera?veaction=edit",
    "frase": "Sus hermanas, Rosa Elena y Lola, fueron acogidas por otro tío materno, Plácido Rodríguez.",
    "seccion": "Infancia y juventud",
@@ -1225,7 +1233,7 @@
    "tipo": "cita",
    "titulo": "Bolívar (moneda)",
    "zona": "Venezuela",
-   "visitas": 2114,
+   "visitas": 2176,
    "editar": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)?veaction=edit",
    "frase": "Posteriormente, después de varios cambios políticos, en 1876 se logró crear una moneda única para todo el país, que fue bautizada como el venezolano, y que duró poco tiempo, siendo sustituida por el Bolívar mediante la Ley de Monedas promulgada el 31 de marzo de 1879.",
    "seccion": "Historia",
@@ -1375,7 +1383,7 @@
    "tipo": "cita",
    "titulo": "Independencia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1343,
+   "visitas": 1370,
    "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit",
    "frase": "La Batalla de Úrica fue una acción táctica militar de la Guerra de Independencia venezolana librada en el pueblo de Úrica en el actual estado de Estado Anzoátegui el 5 de diciembre de 1814, entre el mariscal de campo venezolano José Félix Ribas y José Tomás Boves quien fue reconocido por su extrema crueldad, tanto dentro como fuera del campo de batalla.",
    "seccion": "Caída de la Segunda República",

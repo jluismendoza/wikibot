@@ -22,7 +22,9 @@
   "fotos_total": 4545,
   "fotos_en_uso": 4,
   "articulos": 2,
-  "visitas_30d": 3037
+  "visitas_30d": 3037,
+  "propias_puestas": 0,
+  "lugares": 0
  },
  "base": {
   "fecha": "2026-12-29",
