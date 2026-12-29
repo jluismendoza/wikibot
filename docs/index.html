@@ -44,6 +44,7 @@ a{color:var(--agua)}
 .enlaces a{padding:6px 0}
 button,.boton{font:600 15px/1.2 Montserrat,system-ui,sans-serif;min-height:46px;border-radius:10px;border:1px solid var(--raya);background:#fff;color:var(--mar);padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 .boton{background:var(--mar);color:#fff;border-color:var(--mar);width:100%}
+.motivos{display:grid;gap:8px;margin-top:8px}
 .dos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .copiar{width:100%;margin-bottom:8px;white-space:normal}
 :focus-visible{outline:3px solid var(--cielo);outline-offset:2px}
@@ -83,7 +84,7 @@ const hoy=()=>new Date().toLocaleDateString("en-CA",{timeZone:"America/Caracas"}
 const masDias=n=>new Date(Date.now()+n*864e5).toLocaleDateString("en-CA",{timeZone:"America/Caracas"});
 // Lo que decides aqui se guarda solo en este navegador
 const CLAVE=DEMO?"baquiano-ejemplo":"baquiano";
-let mem={descartadas:{},despues:{},vistas:{},hechas:{},dia:{}};
+let mem={descartadas:{},despues:{},vistas:{},hechas:{},motivos:{},dia:{}};
 try{Object.assign(mem,JSON.parse(localStorage.getItem(CLAVE)||"{}"))}catch{}
 const guarda=()=>{try{localStorage.setItem(CLAVE,JSON.stringify(mem))}catch{}};
 let D,M;const sinVer=new Set();
@@ -113,9 +114,17 @@ function elegirDia(){
   return mem.dia.ids.map(i=>porId[i]);
 }
 let reloj;
-function quita(c,accion){
+// Por qué se descarta. Solo «mal» es un error del bot; «resuelta» no cuenta como descarte
+const MOTIVOS={tema:"No me interesa el tema",mal:"La sugerencia está mal",dificil:"Muy difícil",resuelta:"Ya estaba resuelto"};
+function pregunta(c,caja){
+  caja.replaceChildren(el("p",{style:"margin:0;font-weight:600"},"¿Por qué la descartas?"),
+    ...Object.entries(MOTIVOS).map(([m,t])=>el("button",{on:()=>quita(c,"descartar",m)},t)),
+    el("button",{on:pinta},"Cancelar"));
+  caja.className="motivos";caja.querySelector("button").focus({preventScroll:true});caja.scrollIntoView({block:"nearest"});
+}
+function quita(c,accion,motivo){
   const antes=JSON.stringify(mem);
-  if(accion==="descartar")mem.descartadas[c.id]=hoy(); else if(accion==="hecha"){mem.hechas[c.id]=Date.now();mem.dia.hechas.push(c.id);sinVer.delete(c.id)} else mem.despues[c.id]=masDias(1);
+  if(accion==="descartar"){mem.descartadas[c.id]=hoy();mem.motivos[c.id]={m:motivo,tipo:c.tipo,zona:c.zona||"",titulo:c.titulo,fecha:hoy(),detalle:c.frase||(c.fotos&&c.fotos[0]?c.fotos[0].archivo:"")}} else if(accion==="hecha"){mem.hechas[c.id]=Date.now();mem.dia.hechas.push(c.id);sinVer.delete(c.id)} else mem.despues[c.id]=masDias(1);
   mem.dia.abiertas=mem.dia.abiertas.filter(i=>i!==c.id);
   guarda();pinta();
   const d=$("#deshacer");d.hidden=false;
@@ -165,7 +174,7 @@ function tarjeta(c){
         el("div",{class:"enlaces",style:"margin:0"},...c.busquedas.map(s=>el("a",{href:web(s.url),target:"_blank",rel:"noopener"},s.sitio)))),
       paso("En el editor, añade la cita y borra el aviso «cita requerida». Si la fuente dice otra cosa, corrige la frase.",edita)];
   }
-  pon2(cu,el("ol",{class:"guia"},...guia),el("button",{style:"width:100%",on:()=>quita(c,"hecha")},"Ya lo hice"),el("div",{class:"dos"},el("button",{on:()=>quita(c,"despues")},"Después"),el("button",{on:()=>quita(c,"descartar")},"Descartar")),
+  pon2(cu,el("ol",{class:"guia"},...guia),el("button",{style:"width:100%",on:()=>quita(c,"hecha")},"Ya lo hice"),el("div",{class:"dos"},el("button",{on:()=>quita(c,"despues")},"Después"),el("button",{on:e=>pregunta(c,e.target.parentNode)},"Descartar")),
     c.visitas==null?null:el("p",{class:"menor",style:"margin:10px 0 0"},`${num(c.visitas)} visitas en 30 días`));
   a.append(cu);return a;
 }
@@ -178,7 +187,8 @@ function pinta(){
 }
 function metricas(){
   const m=M.actual, s=$("#metricas"); if(!m){s.replaceChildren();return}
-  const desc=Object.keys(mem.descartadas).length, vis=Object.keys(mem.vistas).length, pct=vis?Math.round(desc/vis*100):0;
+  const mot=Object.values(mem.motivos), cuantos=k=>mot.filter(x=>x.m===k).length, malas=mot.filter(x=>x.m==="mal");
+  const desc=Object.keys(mem.descartadas).length-cuantos("resuelta"), vis=Object.keys(mem.vistas).length, pct=vis?Math.round(desc/vis*100):0;
   const semana=M.semanas.length>1?m.ediciones-M.semanas[M.semanas.length-2].ediciones:null;
   const f=(a,b)=>el("tr",{},el("td",{},a),el("td",{},b));
   s.replaceChildren(el("h2",{},"Métricas"),
@@ -190,7 +200,9 @@ function metricas(){
       f("Fotos añadidas",num(m.fotos_puestas)+(m.propias_puestas?` (${num(m.propias_puestas)} de CLISI)`:"")),Object.keys(mem.hechas).length?f("Hechas, por comprobar",num(Object.keys(mem.hechas).length)):null,f("Lugares identificados en Commons",num(m.lugares||0)),f("Citas añadidas",num(m.citas_puestas)),
       f("Fotos de CLISI usadas en Wikipedia",m.fotos_total==null?"—":`${num(m.fotos_en_uso)} de ${num(m.fotos_total)}`),
       f("Visitas en 30 días a los artículos con fotos de CLISI",num(m.visitas_30d)),
-      f("Tarjetas descartadas en este navegador",vis?`${desc} de ${vis} (${pct} %)`:"—"))),
+      f("Tarjetas descartadas en este navegador",vis?`${desc} de ${vis} (${pct} %)`:"—"),
+      ...Object.entries(MOTIVOS).map(([k,t])=>cuantos(k)?f("· "+t,num(cuantos(k))):null))),
+    malas.length?el("button",{style:"width:100%;margin-top:12px",on:e=>copia(e.target,malas.map(x=>`${x.fecha} | ${x.tipo} | ${x.titulo} | ${x.detalle}`).join("\n"))},"Copiar las sugerencias erradas"):"",
     vis>=20&&pct>50?el("p",{class:"nota mal"},"Descartas más de la mitad: hay que corregir cómo se eligen las sugerencias."):"");
 }
 const lee=async f=>{const r=await fetch(`data/${f}?${Date.now()}`);if(!r.ok)throw 0;return r.json()};

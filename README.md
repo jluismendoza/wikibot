@@ -32,6 +32,7 @@ Todo lo variable está en `config.json`: usuario, país, zonas, categorías, can
 
 - En `HOY.md` no se puede descartar: cada día avanza en la cola.
 - En el panel web, «Ya lo hice», «Descartar» y «Después» se guardan en el navegador, no en el repositorio: si se cambia de teléfono, se pierden.
+- Al descartar se pide el motivo. Por ahora solo se cuenta: todavía no cambia lo que el bot sugiere.
 - Una tarjeta pasa 21 días en cola y descansa 90.
 - El censo de fotos propias y las métricas de uso se calculan los lunes.
 
