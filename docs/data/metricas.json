@@ -1,0 +1,32 @@
+{
+ "semanas": [
+  {
+   "fecha": "2026-12-29",
+   "ediciones": 92,
+   "desde_inicio": 0,
+   "revertidas": 0,
+   "fotos_puestas": 0,
+   "citas_puestas": 0,
+   "fotos_total": 4545,
+   "fotos_en_uso": 4,
+   "articulos": 2,
+   "visitas_30d": 3037
+  }
+ ],
+ "actual": {
+  "ediciones": 92,
+  "desde_inicio": 0,
+  "revertidas": 0,
+  "fotos_puestas": 0,
+  "citas_puestas": 0,
+  "fotos_total": 4545,
+  "fotos_en_uso": 4,
+  "articulos": 2,
+  "visitas_30d": 3037
+ },
+ "base": {
+  "fecha": "2026-12-29",
+  "ediciones": 92
+ },
+ "meta": 500
+}
