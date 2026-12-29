@@ -1,0 +1,23 @@
+name: Inventario de fotos
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: baquiano
+jobs:
+  contar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python inventario.py
+      - run: |
+          git config user.name "baquiano-bot"
+          git config user.email "info@clisi.org"
+          git add docs/data/inventario.json
+          git diff --cached --quiet || git commit -m "Inventario de fotos"
+          git push
