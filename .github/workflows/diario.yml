@@ -1,0 +1,29 @@
+name: Baquiano diario
+on:
+  schedule:
+    - cron: "17 9 * * *"   # 5:17 a. m. en Caracas
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: baquiano
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover pruebas
+      - run: python bot.py
+      - name: Guardar datos
+        if: always()
+        run: |
+          git config user.name "baquiano-bot"
+          git config user.email "info@clisi.org"
+          if [ -f docs/data/HOY.md ]; then mv docs/data/HOY.md HOY.md; fi
+          git add -A HOY.md docs/data
+          git diff --cached --quiet || git commit -m "Datos del $(TZ=America/Caracas date +%F)"
+          git push
