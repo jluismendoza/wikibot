@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T13:52-04:00",
- "version": "0.2.0-beta",
+ "generado": "2026-12-29T13:54-04:00",
+ "version": "0.2.1-beta",
  "nombre": "Baquiano",
  "repositorio": "https://github.com/jluismendoza/wikibot",
  "usuario": "Jluismendoza",
@@ -10,15 +10,838 @@
   "cita": 1,
   "lugar": 1
  },
- "avisos": [
-  "Fotos propias: KeyError 'punto'"
- ],
+ "avisos": [],
  "hechas": [],
  "hoy": [
-  "foto:7189368",
-  "cita:166652"
+  "propia:4195698",
+  "propia:1418436",
+  "foto:5936997",
+  "cita:282264",
+  "lugar:773605df2e4d"
  ],
  "tarjetas": [
+  {
+   "id": "propia:5457970",
+   "tipo": "propia",
+   "titulo": "Cerro El Café",
+   "zona": "Carabobo",
+   "visitas": 8,
+   "editar": "https://es.wikipedia.org/wiki/Cerro_El_Caf%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (563).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(563).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 0,
+   "hay": 5
+  },
+  {
+   "id": "propia:155343",
+   "tipo": "propia",
+   "titulo": "Cabudare",
+   "zona": "Lara",
+   "visitas": 387,
+   "editar": "https://es.wikipedia.org/wiki/Cabudare?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Barquisimeto01.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Barquisimeto01.jpg/960px-Barquisimeto01.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto01.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Tu Ciudad Barquisimeto 2025-255.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Digitaliza_Tu_Ciudad_Barquisimeto_2025-255.jpg/960px-Digitaliza_Tu_Ciudad_Barquisimeto_2025-255.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Tu_Ciudad_Barquisimeto_2025-255.jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Edo. Lara",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "DigitalizaCabudare01.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/DigitalizaCabudare01.jpg/960px-DigitalizaCabudare01.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaCabudare01.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 1,
+   "hay": 449
+  },
+  {
+   "id": "propia:692574",
+   "tipo": "propia",
+   "titulo": "Naguanagua",
+   "zona": "Carabobo",
+   "visitas": 357,
+   "editar": "https://es.wikipedia.org/wiki/Naguanagua?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 104357.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "DigitalizaNaguanagua01.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/DigitalizaNaguanagua01.jpg/960px-DigitalizaNaguanagua01.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaNaguanagua01.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Palmentum UC",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6091 (66).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Digitaliza_Naguanagua_2026_IMG_6091_%2866%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6091_%2866%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6091_(66).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 Jardín Botánico de Naguanagua, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 2,
+   "hay": 900
+  },
+  {
+   "id": "propia:5899313",
+   "tipo": "propia",
+   "titulo": "Flor de Venezuela",
+   "zona": "Lara",
+   "visitas": 213,
+   "editar": "https://es.wikipedia.org/wiki/Flor_de_Venezuela?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "DigitalzaCabudare2025.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/DigitalzaCabudare2025.jpg/960px-DigitalzaCabudare2025.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalzaCabudare2025.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "FlordeVenezuela01.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/FlordeVenezuela01.jpg/960px-FlordeVenezuela01.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:FlordeVenezuela01.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Flor de Venezuela en Barquisimeto Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "FlordeVenezuela23.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/FlordeVenezuela23.jpg/960px-FlordeVenezuela23.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:FlordeVenezuela23.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Flor de Venezuela en Barquisimeto Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 1,
+   "hay": 105
+  },
+  {
+   "id": "propia:4195698",
+   "tipo": "propia",
+   "titulo": "Diclidurus albus",
+   "zona": "Especie",
+   "visitas": 178,
+   "editar": "https://es.wikipedia.org/wiki/Diclidurus_albus?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (475).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Digitaliza_Naguanagua_2026_IMG_6092_%28475%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28475%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(475).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago Fantasma (Diclidurus albus) del orden Chiroptera. Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (476).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Digitaliza_Naguanagua_2026_IMG_6092_%28476%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28476%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(476).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago Fantasma (Diclidurus albus) del orden Chiroptera. Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (478).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Digitaliza_Naguanagua_2026_IMG_6092_%28478%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28478%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(478).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago Fantasma (Diclidurus albus) del orden Chiroptera. Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 2,
+   "hay": 3
+  },
+  {
+   "id": "propia:1418436",
+   "tipo": "propia",
+   "titulo": "Municipio Guaraque",
+   "zona": "Mérida",
+   "visitas": 116,
+   "editar": "https://es.wikipedia.org/wiki/Municipio_Guaraque?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Montañas de Guaraque 03.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Monta%C3%B1as_de_Guaraque_03.jpg/960px-Monta%C3%B1as_de_Guaraque_03.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1as_de_Guaraque_03.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Montañas de Guaraque",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Montañas de Guaraque 04.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Monta%C3%B1as_de_Guaraque_04.jpg/960px-Monta%C3%B1as_de_Guaraque_04.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1as_de_Guaraque_04.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Montañas de Guaraque",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Montaña de Guaraque.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Monta%C3%B1a_de_Guaraque.jpg/960px-Monta%C3%B1a_de_Guaraque.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_de_Guaraque.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Montaña ubicada en Guaraque",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 2,
+   "hay": 5
+  },
+  {
+   "id": "propia:2573442",
+   "tipo": "propia",
+   "titulo": "Boana crepitans",
+   "zona": "Especie",
+   "visitas": 103,
+   "editar": "https://es.wikipedia.org/wiki/Boana_crepitans?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (493).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Frasco con muestra de Hypsiboas crepitans (actualmente conocido como Boana crepitans). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (493).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Frasco con muestra de Hypsiboas crepitans (actualmente conocido como Boana crepitans). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 2,
+   "hay": 2
+  },
+  {
+   "id": "propia:1194190",
+   "tipo": "propia",
+   "titulo": "Crax daubentoni",
+   "zona": "Especie",
+   "visitas": 94,
+   "editar": "https://es.wikipedia.org/wiki/Crax_daubentoni?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (519).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Digitaliza_Naguanagua_2026_IMG_6092_%28519%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28519%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(519).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Ejemplar disecado de Paují copete rizado (Crax daubentoni), un ave galliforme de la familia Cracidae en el Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 2,
+   "hay": 1
+  },
+  {
+   "id": "propia:2166054",
+   "tipo": "propia",
+   "titulo": "Teatro Ateneo de Maracay",
+   "zona": "Aragua",
+   "visitas": 47,
+   "editar": "https://es.wikipedia.org/wiki/Teatro_Ateneo_de_Maracay?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Teatro Ateneo de Maracay - Maracay 2025-9202.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Teatro_Ateneo_de_Maracay_-_Maracay_2025-9202.jpg/960px-Teatro_Ateneo_de_Maracay_-_Maracay_2025-9202.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Teatro_Ateneo_de_Maracay_-_Maracay_2025-9202.jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Vista al Teatro.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Vista_al_Teatro.jpg/960px-Vista_al_Teatro.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Vista_al_Teatro.jpg",
+     "autor": "Amydaz",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Teatro Ateneo Maracay Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Lateral Teatro Ateneo de Maracay.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Lateral_Teatro_Ateneo_de_Maracay.jpg/960px-Lateral_Teatro_Ateneo_de_Maracay.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Lateral_Teatro_Ateneo_de_Maracay.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Lateral Teatro Ateneo de Maracay",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 1,
+   "hay": 21
+  },
+  {
+   "id": "propia:5638306",
+   "tipo": "propia",
+   "titulo": "Catedral de Maracay",
+   "zona": "Aragua",
+   "visitas": 39,
+   "editar": "https://es.wikipedia.org/wiki/Catedral_de_Maracay?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Catedral Maracay.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Catedral_Maracay.jpg/960px-Catedral_Maracay.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_Maracay.jpg",
+     "autor": "Ntovar2025",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Catedral Maracay",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "La catedral de maracay.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/La_catedral_de_maracay.jpg/960px-La_catedral_de_maracay.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:La_catedral_de_maracay.jpg",
+     "autor": "Photografith Contreras",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Ave Catedral.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ave_Catedral.jpg/960px-Ave_Catedral.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Ave_Catedral.jpg",
+     "autor": "Amydaz",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Maracay Venezuela Catedral",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 1,
+   "hay": 29
+  },
+  {
+   "id": "propia:4189571",
+   "tipo": "propia",
+   "titulo": "Trachops cirrhosus",
+   "zona": "Especie",
+   "visitas": 29,
+   "editar": "https://es.wikipedia.org/wiki/Trachops_cirrhosus?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (467).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Digitaliza_Naguanagua_2026_IMG_6092_%28467%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28467%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(467).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago de labio verrugoso o comedor de ranas (Trachops cirrhosus). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (468).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Digitaliza_Naguanagua_2026_IMG_6092_%28468%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28468%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(468).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago de labio verrugoso o comedor de ranas (Trachops cirrhosus). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (469).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Digitaliza_Naguanagua_2026_IMG_6092_%28469%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28469%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(469).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago de labio verrugoso o comedor de ranas (Trachops cirrhosus). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 2,
+   "hay": 3
+  },
+  {
+   "id": "propia:5599004",
+   "tipo": "propia",
+   "titulo": "La Girondina",
+   "zona": "Aragua",
+   "visitas": 26,
+   "editar": "https://es.wikipedia.org/wiki/La_Girondina?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Plaza de Toros - Maracay 2025-9221.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Plaza_de_Toros_-_Maracay_2025-9221.jpg/960px-Plaza_de_Toros_-_Maracay_2025-9221.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Plaza_de_Toros_-_Maracay_2025-9221.jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Maracay digitaliza 1 2025.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Maracay_digitaliza_1_2025.jpg/960px-Maracay_digitaliza_1_2025.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Maracay_digitaliza_1_2025.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Maracay digitaliza 5 2025.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Maracay_digitaliza_5_2025.jpg/960px-Maracay_digitaliza_5_2025.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Maracay_digitaliza_5_2025.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 2,
+   "hay": 19
+  },
+  {
+   "id": "propia:4207517",
+   "tipo": "propia",
+   "titulo": "Cynomops planirostris",
+   "zona": "Especie",
+   "visitas": 19,
+   "editar": "https://es.wikipedia.org/wiki/Cynomops_planirostris?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (471).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Digitaliza_Naguanagua_2026_IMG_6092_%28471%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28471%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(471).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago Molido mediano (Cynomops planirostris). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (470).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Digitaliza_Naguanagua_2026_IMG_6092_%28470%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28470%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(470).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago Molido mediano (Cynomops planirostris). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 1,
+   "hay": 2
+  },
+  {
+   "id": "propia:5435901",
+   "tipo": "propia",
+   "titulo": "Jardín Botánico de Naguanagua",
+   "zona": "Carabobo",
+   "visitas": 16,
+   "editar": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_Naguanagua?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 130200 (151).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Digitaliza_Naguanagua_2026_IMG_20260729_130200_%28151%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_130200_%28151%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_130200_(151).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 Jardín Botánico de Naguanagua, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6091 (140).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Digitaliza_Naguanagua_2026_IMG_6091_%28140%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6091_%28140%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6091_(140).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 Jardín Botánico de Naguanagua, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6091 (46).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Digitaliza_Naguanagua_2026_IMG_6091_%2846%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6091_%2846%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6091_(46).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 Jardín Botánico de Naguanagua, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 1,
+   "hay": 183
+  },
+  {
+   "id": "propia:4196899",
+   "tipo": "propia",
+   "titulo": "Myotis albescens",
+   "zona": "Especie",
+   "visitas": 14,
+   "editar": "https://es.wikipedia.org/wiki/Myotis_albescens?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (472).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Digitaliza_Naguanagua_2026_IMG_6092_%28472%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28472%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(472).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago Escarchado (Myotis albescens). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (474).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Digitaliza_Naguanagua_2026_IMG_6092_%28474%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28474%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(474).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago Escarchado (Myotis albescens). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (473).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Digitaliza_Naguanagua_2026_IMG_6092_%28473%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28473%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(473).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago Escarchado (Myotis albescens). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 1,
+   "hay": 3
+  },
+  {
+   "id": "propia:4268224",
+   "tipo": "propia",
+   "titulo": "Sphaeronycteris toxophyllum",
+   "zona": "Especie",
+   "visitas": 13,
+   "editar": "https://es.wikipedia.org/wiki/Sphaeronycteris_toxophyllum?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (462).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Digitaliza_Naguanagua_2026_IMG_6092_%28462%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28462%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(462).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago de Visera (Sphaeronycteris toxophyllum). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (464).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Digitaliza_Naguanagua_2026_IMG_6092_%28464%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28464%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(464).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago de Visera (Sphaeronycteris toxophyllum). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (465).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Digitaliza_Naguanagua_2026_IMG_6092_%28465%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28465%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(465).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Murciélago de Visera (Sphaeronycteris toxophyllum). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 2,
+   "hay": 3
+  },
+  {
+   "id": "propia:293961",
+   "tipo": "propia",
+   "titulo": "Obelisco de Barquisimeto",
+   "zona": "Lara",
+   "visitas": 235,
+   "editar": "https://es.wikipedia.org/wiki/Obelisco_de_Barquisimeto?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Barquisimeto14.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Barquisimeto14.jpg/960px-Barquisimeto14.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto14.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 1
+  },
+  {
+   "id": "propia:375064",
+   "tipo": "propia",
+   "titulo": "Teatro Municipal de Valencia (Venezuela)",
+   "zona": "Carabobo",
+   "visitas": 110,
+   "editar": "https://es.wikipedia.org/wiki/Teatro_Municipal_de_Valencia_(Venezuela)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "DigitalizaTuCiudadValencia (53011430931).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/DigitalizaTuCiudadValencia_%2853011430931%29.jpg/960px-DigitalizaTuCiudadValencia_%2853011430931%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaTuCiudadValencia_(53011430931).jpg",
+     "autor": "Centro Latinoamericano de Investigaciones Sobre Interne",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "mayo 2023",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "DigitalizaTuCiudadValencia (53011921383).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/DigitalizaTuCiudadValencia_%2853011921383%29.jpg/960px-DigitalizaTuCiudadValencia_%2853011921383%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaTuCiudadValencia_(53011921383).jpg",
+     "autor": "Centro Latinoamericano de Investigaciones Sobre Interne",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "mayo 2023",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "DigitalizaValenciaCLISI 55.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/DigitalizaValenciaCLISI_55.jpg/960px-DigitalizaValenciaCLISI_55.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_55.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Facultad de Derecho",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 18
+  },
+  {
+   "id": "propia:5989900",
+   "tipo": "propia",
+   "titulo": "Catedral basílica de Nuestra Señora del Socorro (Valencia)",
+   "zona": "Carabobo",
+   "visitas": 83,
+   "editar": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Socorro_(Valencia)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "DigitalizaValenciaCLISI 16.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/DigitalizaValenciaCLISI_16.jpg/960px-DigitalizaValenciaCLISI_16.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_16.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "DigitalizaValenciaCLISI 17.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/DigitalizaValenciaCLISI_17.jpg/960px-DigitalizaValenciaCLISI_17.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_17.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "DigitalizaValenciaCLISI 18.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/DigitalizaValenciaCLISI_18.jpg/960px-DigitalizaValenciaCLISI_18.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_18.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 4
+  },
+  {
+   "id": "propia:5899360",
+   "tipo": "propia",
+   "titulo": "Cuatro de Barquisimeto",
+   "zona": "Lara",
+   "visitas": 28,
+   "editar": "https://es.wikipedia.org/wiki/Cuatro_de_Barquisimeto?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Barquisimeto05.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barquisimeto05.jpg/960px-Barquisimeto05.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto05.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Barquisimeto08.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Barquisimeto08.jpg/960px-Barquisimeto08.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto08.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Barquisimeto11.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Barquisimeto11.jpg/960px-Barquisimeto11.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto11.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 11
+  },
+  {
+   "id": "propia:5646116",
+   "tipo": "propia",
+   "titulo": "Iglesia de Nuestra Señora de la Candelaria (Bailadores)",
+   "zona": "Mérida",
+   "visitas": 17,
+   "editar": "https://es.wikipedia.org/wiki/Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Candelaria_(Bailadores)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Bailadores Mérida Venezuela 01.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Bailadores_M%C3%A9rida_Venezuela_01.jpg/960px-Bailadores_M%C3%A9rida_Venezuela_01.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Bailadores_M%C3%A9rida_Venezuela_01.jpg",
+     "autor": "Irontomb",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Bailadores Mérida Venezuela 02.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Bailadores_M%C3%A9rida_Venezuela_02.jpg/960px-Bailadores_M%C3%A9rida_Venezuela_02.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Bailadores_M%C3%A9rida_Venezuela_02.jpg",
+     "autor": "Irontomb",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Bailadores Mérida Venezuela 03.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Bailadores_M%C3%A9rida_Venezuela_03.jpg/960px-Bailadores_M%C3%A9rida_Venezuela_03.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Bailadores_M%C3%A9rida_Venezuela_03.jpg",
+     "autor": "Irontomb",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 3
+  },
   {
    "id": "foto:5464410",
    "tipo": "foto",
@@ -90,26 +913,6 @@
    ]
   },
   {
-   "id": "foto:4243145",
-   "tipo": "foto",
-   "titulo": "Parroquia Madre María de San José",
-   "zona": "Aragua",
-   "visitas": 178,
-   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Logia Luz del Universo N° 123.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "autor": "Muago",
-     "licencia": "CC0",
-     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
-     "via": "cerca",
-     "segura": false
-    }
-   ]
-  },
-  {
    "id": "foto:1419822",
    "tipo": "foto",
    "titulo": "Timotes",
@@ -145,6 +948,26 @@
      "licencia": "CC BY-SA 3.0",
      "describe": "timotes estado merida",
      "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:4243145",
+   "tipo": "foto",
+   "titulo": "Parroquia Madre María de San José",
+   "zona": "Aragua",
+   "visitas": 174,
+   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Logia Luz del Universo N° 123.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "autor": "Muago",
+     "licencia": "CC0",
+     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
+     "via": "cerca",
      "segura": false
     }
    ]
@@ -450,46 +1273,6 @@
    ]
   },
   {
-   "id": "foto:5457970",
-   "tipo": "foto",
-   "titulo": "Cerro El Café",
-   "zona": "Carabobo",
-   "visitas": 8,
-   "editar": "https://es.wikipedia.org/wiki/Cerro_El_Caf%C3%A9?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (564).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Digitaliza_Naguanagua_2026_IMG_6092_%28564%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28564%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(564).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": false
-    }
-   ]
-  },
-  {
    "id": "foto:6988732",
    "tipo": "foto",
    "titulo": "Pico Pan de Sal",
@@ -581,7 +1364,7 @@
    "tipo": "cita",
    "titulo": "Choroní",
    "zona": "Aragua",
-   "visitas": 740,
+   "visitas": 710,
    "editar": "https://es.wikipedia.org/wiki/Choron%C3%AD?veaction=edit",
    "frase": "El cacao Chuao (o Porcelana), está considerado como el mejor del mundo, dadas sus características de aroma y sabor.",
    "seccion": "Economía",
@@ -701,7 +1484,7 @@
    "tipo": "cita",
    "titulo": "Isla Multiespacio",
    "zona": "Carabobo",
-   "visitas": 190,
+   "visitas": 187,
    "editar": "https://es.wikipedia.org/wiki/Isla_Multiespacio?veaction=edit",
    "frase": "El mismo proyecta tener más 300 habitaciones;",
    "seccion": "Hotel Intercontinental",
@@ -731,7 +1514,7 @@
    "tipo": "cita",
    "titulo": "Castillo San Felipe",
    "zona": "Carabobo",
-   "visitas": 169,
+   "visitas": 162,
    "editar": "https://es.wikipedia.org/wiki/Castillo_San_Felipe?veaction=edit",
    "frase": "Durante la guerra de Independencia de Venezuela, se puede destacar el alzamiento del subteniente Francisco Fernández Vinoni, cuando el 30 de junio de 1812, armó a los prisioneros españoles del castillo al mando del coronel Simón Bolívar, iza el pabellón real y bombardea la ciudad de Puerto Cabello ocasionando la pérdida de la Primera República.",
    "seccion": "Guerra de independencia",
@@ -911,7 +1694,7 @@
    "tipo": "cita",
    "titulo": "Venezuela",
    "zona": "Venezuela",
-   "visitas": 35373,
+   "visitas": 33403,
    "editar": "https://es.wikipedia.org/wiki/Venezuela?veaction=edit",
    "frase": "En ambos casos representó casi un 10 % de la población del momento.",
    "seccion": "Caudillismo y Guerra Federal",
@@ -941,7 +1724,7 @@
    "tipo": "cita",
    "titulo": "Hallaca",
    "zona": "Venezuela",
-   "visitas": 10780,
+   "visitas": 11053,
    "editar": "https://es.wikipedia.org/wiki/Hallaca?veaction=edit",
    "frase": "De esta práctica habría surgido la receta tradicional de la hallaca.",
    "seccion": "Origen",
@@ -1057,7 +1840,7 @@
    "tipo": "cita",
    "titulo": "Carabobo Fútbol Club",
    "zona": "Venezuela",
-   "visitas": 4068,
+   "visitas": 4015,
    "editar": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club?veaction=edit",
    "frase": "Los Granadictos 24 son reconocidos a nivel nacional e internacional por los peculiares recibimientos que le realizan al equipo,",
    "seccion": "Afición",
@@ -1087,7 +1870,7 @@
    "tipo": "cita",
    "titulo": "Rafael Caldera",
    "zona": "Venezuela",
-   "visitas": 3742,
+   "visitas": 3618,
    "editar": "https://es.wikipedia.org/wiki/Rafael_Caldera?veaction=edit",
    "frase": "Sus hermanas, Rosa Elena y Lola, fueron acogidas por otro tío materno, Plácido Rodríguez.",
    "seccion": "Infancia y juventud",
@@ -1162,36 +1945,6 @@
    ]
   },
   {
-   "id": "cita:66901",
-   "tipo": "cita",
-   "titulo": "Gloria al Bravo Pueblo",
-   "zona": "Venezuela",
-   "visitas": 2428,
-   "editar": "https://es.wikipedia.org/wiki/Gloria_al_Bravo_Pueblo?veaction=edit",
-   "frase": "Escrito y editado por: Samuel Joander Ariza Longa",
-   "seccion": "Interpretación del himno",
-   "total": 1,
-   "fuentes": [],
-   "busquedas": [
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Gloria+al+Bravo+Pueblo%22+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Gloria+al+Bravo+Pueblo%22+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Gloria+al+Bravo+Pueblo%22+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Gloria+al+Bravo+Pueblo%22+Venezuela"
-    }
-   ]
-  },
-  {
    "id": "cita:136770",
    "tipo": "cita",
    "titulo": "La Guaira",
@@ -1233,7 +1986,7 @@
    "tipo": "cita",
    "titulo": "Bolívar (moneda)",
    "zona": "Venezuela",
-   "visitas": 2176,
+   "visitas": 2114,
    "editar": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)?veaction=edit",
    "frase": "Posteriormente, después de varios cambios políticos, en 1876 se logró crear una moneda única para todo el país, que fue bautizada como el venezolano, y que duró poco tiempo, siendo sustituida por el Bolívar mediante la Ley de Monedas promulgada el 31 de marzo de 1879.",
    "seccion": "Historia",
@@ -1383,7 +2136,7 @@
    "tipo": "cita",
    "titulo": "Independencia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1370,
+   "visitas": 1343,
    "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit",
    "frase": "La Batalla de Úrica fue una acción táctica militar de la Guerra de Independencia venezolana librada en el pueblo de Úrica en el actual estado de Estado Anzoátegui el 5 de diciembre de 1814, entre el mariscal de campo venezolano José Félix Ribas y José Tomás Boves quien fue reconocido por su extrema crueldad, tanto dentro como fuera del campo de batalla.",
    "seccion": "Caída de la Segunda República",
@@ -1472,6 +2225,1296 @@
     {
      "sitio": "Prensa",
      "url": "https://news.google.com/search?hl=es-419&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela"
+    }
+   ]
+  },
+  {
+   "id": "cita:282264",
+   "tipo": "cita",
+   "titulo": "Tequeño",
+   "zona": "Venezuela",
+   "visitas": 1142,
+   "editar": "https://es.wikipedia.org/wiki/Teque%C3%B1o?veaction=edit",
+   "frase": "Para 2025, empiezan a circular por redes sociales un tequeño con el relleno de los ingredientes de un pan de jamón, los cuales contienen jamón ahumado, aceituna y pasas.",
+   "seccion": "Variedades",
+   "total": 4,
+   "fuentes": [],
+   "busquedas": [
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Teque%C3%B1o%22+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Teque%C3%B1o%22+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=%22Teque%C3%B1o%22+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Teque%C3%B1o%22+Venezuela"
+    }
+   ]
+  },
+  {
+   "id": "lugar:03fa3d82327e",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_066.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 066.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/WikiSendero_Venezuela_-_066.jpg/960px-WikiSendero_Venezuela_-_066.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_066.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:04ccd89fe860",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_080.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 080.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/WikiSendero_Venezuela_-_080.jpg/960px-WikiSendero_Venezuela_-_080.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_080.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:05d70a1ef965",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_054.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 054.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/WikiSendero_Venezuela_-_054.jpg/960px-WikiSendero_Venezuela_-_054.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_054.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:071d3544f9ee",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_185.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 185.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/WikiSendero_Venezuela_-_185.jpg/960px-WikiSendero_Venezuela_-_185.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_185.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:071f34feabb4",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_065.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 065.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/WikiSendero_Venezuela_-_065.jpg/960px-WikiSendero_Venezuela_-_065.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_065.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:08187b566466",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_202.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 202.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/WikiSendero_Venezuela_-_202.jpg/960px-WikiSendero_Venezuela_-_202.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_202.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:094b1362403d",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_070.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 070.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/WikiSendero_Venezuela_-_070.jpg/960px-WikiSendero_Venezuela_-_070.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_070.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:0bf2c892d67c",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_125.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 125.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/WikiSendero_Venezuela_-_125.jpg/960px-WikiSendero_Venezuela_-_125.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_125.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:0eb8eeb74826",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_194.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 194.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/WikiSendero_Venezuela_-_194.jpg/960px-WikiSendero_Venezuela_-_194.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_194.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:1012bb3356a7",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_067.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 067.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/WikiSendero_Venezuela_-_067.jpg/960px-WikiSendero_Venezuela_-_067.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_067.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:10db07dfd489",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_105.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 105.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/WikiSendero_Venezuela_-_105.jpg/960px-WikiSendero_Venezuela_-_105.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_105.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:1265de457ec3",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_177.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 177.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/WikiSendero_Venezuela_-_177.jpg/960px-WikiSendero_Venezuela_-_177.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_177.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:14f35d39f0e0",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_196.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 196.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/WikiSendero_Venezuela_-_196.jpg/960px-WikiSendero_Venezuela_-_196.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_196.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:16076fd8fde0",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_180.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 180.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/WikiSendero_Venezuela_-_180.jpg/960px-WikiSendero_Venezuela_-_180.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_180.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:1bf740e17d66",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_103.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 103.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/WikiSendero_Venezuela_-_103.jpg/960px-WikiSendero_Venezuela_-_103.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_103.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:1c9fe0260604",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_145.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 145.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/WikiSendero_Venezuela_-_145.jpg/960px-WikiSendero_Venezuela_-_145.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_145.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:1e882d65ee27",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_096.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 096.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/WikiSendero_Venezuela_-_096.jpg/960px-WikiSendero_Venezuela_-_096.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_096.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:1ec8cae79098",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_099.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 099.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/WikiSendero_Venezuela_-_099.jpg/960px-WikiSendero_Venezuela_-_099.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_099.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:206daf56dade",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_142.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 142.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/WikiSendero_Venezuela_-_142.jpg/960px-WikiSendero_Venezuela_-_142.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_142.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:21167f17f613",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_053.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 053.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WikiSendero_Venezuela_-_053.jpg/960px-WikiSendero_Venezuela_-_053.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_053.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:21b7a6d15038",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_011.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 011.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/WikiSendero_Venezuela_-_011.jpg/960px-WikiSendero_Venezuela_-_011.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_011.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:24460b32226d",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_143.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 143.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/WikiSendero_Venezuela_-_143.jpg/960px-WikiSendero_Venezuela_-_143.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_143.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:263330778917",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_195.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 195.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/WikiSendero_Venezuela_-_195.jpg/960px-WikiSendero_Venezuela_-_195.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_195.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:266401c0fdee",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_188.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 188.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/WikiSendero_Venezuela_-_188.jpg/960px-WikiSendero_Venezuela_-_188.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_188.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:266b71b4b2e9",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_168.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 168.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/WikiSendero_Venezuela_-_168.jpg/960px-WikiSendero_Venezuela_-_168.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_168.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:280281330057",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_129.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 129.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/WikiSendero_Venezuela_-_129.jpg/960px-WikiSendero_Venezuela_-_129.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_129.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:29b081ed1145",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_010.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 010.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/WikiSendero_Venezuela_-_010.jpg/960px-WikiSendero_Venezuela_-_010.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_010.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:2a55a07f2847",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_106.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 106.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/WikiSendero_Venezuela_-_106.jpg/960px-WikiSendero_Venezuela_-_106.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_106.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:2bd0de5dfa98",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_114.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 114.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/WikiSendero_Venezuela_-_114.jpg/960px-WikiSendero_Venezuela_-_114.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_114.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:2c7b7801688f",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_183.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 183.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/WikiSendero_Venezuela_-_183.jpg/960px-WikiSendero_Venezuela_-_183.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_183.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:336b08ee75a7",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_001.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 001.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/WikiSendero_Venezuela_-_001.jpg/960px-WikiSendero_Venezuela_-_001.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_001.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:33a96eebc0ee",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_057.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 057.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/WikiSendero_Venezuela_-_057.jpg/960px-WikiSendero_Venezuela_-_057.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_057.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:341ceda1ef94",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_131.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 131.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/WikiSendero_Venezuela_-_131.jpg/960px-WikiSendero_Venezuela_-_131.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_131.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:382aa48f3d51",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_137.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 137.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/WikiSendero_Venezuela_-_137.jpg/960px-WikiSendero_Venezuela_-_137.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_137.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:3b771cebc5bf",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_086.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 086.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/WikiSendero_Venezuela_-_086.jpg/960px-WikiSendero_Venezuela_-_086.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_086.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:3eb453d5723a",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_115.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 115.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/WikiSendero_Venezuela_-_115.jpg/960px-WikiSendero_Venezuela_-_115.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_115.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:418b62688ec2",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_133.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 133.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/WikiSendero_Venezuela_-_133.jpg/960px-WikiSendero_Venezuela_-_133.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_133.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:42b61cd34770",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_136.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 136.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/WikiSendero_Venezuela_-_136.jpg/960px-WikiSendero_Venezuela_-_136.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_136.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:473ace8ca1ef",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_072.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 072.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/WikiSendero_Venezuela_-_072.jpg/960px-WikiSendero_Venezuela_-_072.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_072.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:480ccccf24f0",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_102.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 102.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/WikiSendero_Venezuela_-_102.jpg/960px-WikiSendero_Venezuela_-_102.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_102.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:48e931a8767c",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_128.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 128.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/WikiSendero_Venezuela_-_128.jpg/960px-WikiSendero_Venezuela_-_128.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_128.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:4bf00ddc4b0d",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_149.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 149.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/WikiSendero_Venezuela_-_149.jpg/960px-WikiSendero_Venezuela_-_149.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_149.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:4cc4703095e8",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_074.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 074.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/WikiSendero_Venezuela_-_074.jpg/960px-WikiSendero_Venezuela_-_074.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_074.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:5152378e8704",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_085.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 085.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/WikiSendero_Venezuela_-_085.jpg/960px-WikiSendero_Venezuela_-_085.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_085.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:53e93687f40a",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_002.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 002.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/WikiSendero_Venezuela_-_002.jpg/960px-WikiSendero_Venezuela_-_002.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_002.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:5a033fa8a99a",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_130.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 130.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/WikiSendero_Venezuela_-_130.jpg/960px-WikiSendero_Venezuela_-_130.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_130.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:5c5462a685ef",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_144.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 144.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/WikiSendero_Venezuela_-_144.jpg/960px-WikiSendero_Venezuela_-_144.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_144.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:5e1585844343",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_109.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 109.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/WikiSendero_Venezuela_-_109.jpg/960px-WikiSendero_Venezuela_-_109.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_109.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:5ef18e3bafac",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_121.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 121.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/WikiSendero_Venezuela_-_121.jpg/960px-WikiSendero_Venezuela_-_121.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_121.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:60118a53eaa7",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_181.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 181.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/WikiSendero_Venezuela_-_181.jpg/960px-WikiSendero_Venezuela_-_181.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_181.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:602335d7ef4a",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_182.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 182.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/WikiSendero_Venezuela_-_182.jpg/960px-WikiSendero_Venezuela_-_182.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_182.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:64b03f6d4871",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_111.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 111.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/WikiSendero_Venezuela_-_111.jpg/960px-WikiSendero_Venezuela_-_111.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_111.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:66ea80992cd3",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_058.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 058.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/WikiSendero_Venezuela_-_058.jpg/960px-WikiSendero_Venezuela_-_058.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_058.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:6952d526bbbf",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_132.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 132.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/WikiSendero_Venezuela_-_132.jpg/960px-WikiSendero_Venezuela_-_132.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_132.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:6aa8da7a7007",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_186.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 186.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/WikiSendero_Venezuela_-_186.jpg/960px-WikiSendero_Venezuela_-_186.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_186.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:72592fc2dd72",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_098.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 098.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/WikiSendero_Venezuela_-_098.jpg/960px-WikiSendero_Venezuela_-_098.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_098.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:73ac31566df9",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_126.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 126.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/WikiSendero_Venezuela_-_126.jpg/960px-WikiSendero_Venezuela_-_126.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_126.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:74bca2994046",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_084.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 084.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/WikiSendero_Venezuela_-_084.jpg/960px-WikiSendero_Venezuela_-_084.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_084.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:76b7fba6a607",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_009.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 009.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/WikiSendero_Venezuela_-_009.jpg/960px-WikiSendero_Venezuela_-_009.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_009.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "lugar:773605df2e4d",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Mérida 2026",
+   "zona": "Mérida",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_116.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "WikiSendero Venezuela - 116.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/WikiSendero_Venezuela_-_116.jpg/960px-WikiSendero_Venezuela_-_116.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_116.jpg",
+     "autor": "Luxbane",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
     }
    ]
   }
