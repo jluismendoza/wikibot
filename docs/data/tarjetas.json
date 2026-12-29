@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T13:56-04:00",
- "version": "0.2.2-beta",
+ "generado": "2026-12-29T17:56-04:00",
+ "version": "0.3.0-beta",
  "nombre": "Baquiano",
  "repositorio": "https://github.com/jluismendoza/wikibot",
  "usuario": "Jluismendoza",
@@ -11,12 +11,14 @@
   "lugar": 1
  },
  "avisos": [],
- "hechas": [],
+ "hechas": [
+  "cita:166652"
+ ],
  "hoy": [
   "propia:2573442",
   "propia:1194190",
   "foto:5936997",
-  "cita:166652",
+  "cita:282264",
   "lugar:2c7b7801688f"
  ],
  "tarjetas": [
@@ -559,6 +561,90 @@
    "hay": 3
   },
   {
+   "id": "propia:155343",
+   "tipo": "propia",
+   "titulo": "Cabudare",
+   "zona": "Lara",
+   "visitas": 387,
+   "editar": "https://es.wikipedia.org/wiki/Cabudare?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "UNY01.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/UNY01.jpg/960px-UNY01.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:UNY01.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "UNY12.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/UNY12.jpg/960px-UNY12.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:UNY12.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "UNY23.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/UNY23.jpg/960px-UNY23.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:UNY23.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 33
+  },
+  {
+   "id": "propia:692574",
+   "tipo": "propia",
+   "titulo": "Naguanagua",
+   "zona": "Carabobo",
+   "visitas": 357,
+   "editar": "https://es.wikipedia.org/wiki/Naguanagua?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 104357.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6091 (139).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Digitaliza_Naguanagua_2026_IMG_6091_%28139%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6091_%28139%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6091_(139).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 Jardín Botánico de Naguanagua, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6091 (44).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Digitaliza_Naguanagua_2026_IMG_6091_%2844%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6091_%2844%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6091_(44).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 Jardín Botánico de Naguanagua, Venezuela",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 2,
+   "hay": 185
+  },
+  {
    "id": "propia:293961",
    "tipo": "propia",
    "titulo": "Obelisco de Barquisimeto",
@@ -819,6 +905,26 @@
    ]
   },
   {
+   "id": "foto:4243145",
+   "tipo": "foto",
+   "titulo": "Parroquia Madre María de San José",
+   "zona": "Aragua",
+   "visitas": 178,
+   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Logia Luz del Universo N° 123.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "autor": "Muago",
+     "licencia": "CC0",
+     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
+     "via": "cerca",
+     "segura": false
+    }
+   ]
+  },
+  {
    "id": "foto:1419822",
    "tipo": "foto",
    "titulo": "Timotes",
@@ -854,26 +960,6 @@
      "licencia": "CC BY-SA 3.0",
      "describe": "timotes estado merida",
      "via": "categoria",
-     "segura": false
-    }
-   ]
-  },
-  {
-   "id": "foto:4243145",
-   "tipo": "foto",
-   "titulo": "Parroquia Madre María de San José",
-   "zona": "Aragua",
-   "visitas": 174,
-   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Logia Luz del Universo N° 123.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "autor": "Muago",
-     "licencia": "CC0",
-     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
-     "via": "cerca",
      "segura": false
     }
    ]
@@ -1204,27 +1290,35 @@
    "titulo": "Valencia (Venezuela)",
    "zona": "Carabobo",
    "visitas": 2937,
-   "editar": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)?veaction=edit&section=4",
+   "ver": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)#:~:text=Uno%20de%20dichos%20ataques%20sufridos,mano%20de%20piratas%20franceses",
+   "regla": 2,
    "frase": "Uno de dichos ataques sufridos en Borburata ocurrió el 17 de abril de 1555, de la mano de piratas franceses",
    "seccion": "Fundación",
+   "n_seccion": 4,
+   "con_ref": false,
    "total": 2,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Borburata%22+%22Valencia%22+%2217+de+abril+de+1555%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Valencia%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Valencia%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Valencia%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Borburata+Valencia+1555+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Valencia%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
     }
    ]
   },
@@ -1234,34 +1328,54 @@
    "titulo": "Mérida (Venezuela)",
    "zona": "Mérida",
    "visitas": 2344,
-   "editar": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)?veaction=edit&section=3",
+   "ver": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)#:~:text=Sin%20embargo%2C%20los%20alrededores%20de,Sierra%20de%20La%20Culata.",
+   "regla": 2,
    "frase": "Sin embargo, los alrededores de Mérida son accidentados, destacando los valles formados por los ríos Chama y Albarregas, y las cordilleras de la Sierra Nevada y la Sierra de La Culata.",
    "seccion": "Geografía",
+   "n_seccion": 3,
+   "con_ref": false,
    "total": 12,
    "fuentes": [
     {
-     "titulo": "Pflanzengesellschaften und Lebensformen des Superpáramo des Parque Nacional Sierra Nevada de Mérida in Venezuela",
-     "url": "https://doi.org/10.1127/phyto/28/1998/157",
-     "anio": 1998,
-     "medio": "Phytocoenologia"
+     "titulo": "Briofitos del Sistema de Turberas Altoandinas de Mifafí, Parque Nacional Sierra de la Culata, Venezuela",
+     "url": "https://doi.org/10.7872/cryb.v34.iss1.2013.77",
+     "anio": 2013,
+     "medio": "Cryptogamie, Bryologie"
+    },
+    {
+     "titulo": "Afectación del páramo desértico por la actividad turística en el Parque Nacional Sierra de la Culata, Mérida-Venezuela",
+     "url": "https://doi.org/10.65966/ag.n57.26",
+     "anio": 2024,
+     "medio": "Análisis Geográficos"
+    },
+    {
+     "titulo": "Conflits et gestion de la ressource en eau d'irrigation dans le Parc national de la Sierra Nevada (Venezuela)",
+     "url": "https://doi.org/10.3406/edyte.2010.1110",
+     "anio": 2010,
+     "medio": "Collection EDYTEM. Cahiers de géographie"
     }
    ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22M%C3%A9rida%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22M%C3%A9rida%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22M%C3%A9rida%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Sierra+Nevada+y+la+Sierra+de+La+Culata+Chama+y+Albarregas+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22M%C3%A9rida%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
     }
    ]
   },
@@ -1270,28 +1384,43 @@
    "tipo": "cita",
    "titulo": "Choroní",
    "zona": "Aragua",
-   "visitas": 710,
-   "editar": "https://es.wikipedia.org/wiki/Choron%C3%AD?veaction=edit",
+   "visitas": 740,
+   "editar": "https://es.wikipedia.org/wiki/Choron%C3%AD?veaction=edit&section=6",
+   "ver": "https://es.wikipedia.org/wiki/Choron%C3%AD#:~:text=El%20cacao%20Chuao%20%28o%20Porcelana%29%2C,de%20aroma%20y%20sabor.",
+   "regla": 2,
    "frase": "El cacao Chuao (o Porcelana), está considerado como el mejor del mundo, dadas sus características de aroma y sabor.",
    "seccion": "Economía",
+   "n_seccion": 6,
+   "con_ref": false,
    "total": 1,
-   "fuentes": [],
+   "fuentes": [
+    {
+     "titulo": "EFECTO DE LA ÉPOCA DE COSECHA Y BENEFICIO SOBRE LA COMPOSICIÓN PROXIMAL Y MINERAL DEL CACAO DE CHUAO, ESTADO ARAGUA, VENEZUELA -EFFECT OF HARVEST TIME AND POSTHARVEST PROCESSES ON ",
+     "url": "https://doi.org/10.17660/actahortic.2014.1016.16",
+     "anio": 2014,
+     "medio": "Acta Horticulturae"
+    }
+   ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Chuao%22+%22Porcelana%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Choron%C3%AD%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Chuao%22+%22Porcelana%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Choron%C3%AD%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Chuao%22+%22Porcelana%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Choron%C3%AD%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Chuao+Porcelana+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Choron%C3%AD%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Chuao%22+%22Porcelana%22+Venezuela"
     }
    ]
   },
@@ -1301,27 +1430,42 @@
    "titulo": "Cagua",
    "zona": "Aragua",
    "visitas": 504,
-   "editar": "https://es.wikipedia.org/wiki/Cagua?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Cagua?veaction=edit&section=5",
+   "ver": "https://es.wikipedia.org/wiki/Cagua#:~:text=Adem%C3%A1s%20por%20su%20cercan%C3%ADa%20a,entre%20las%20dos%20ciudades.",
+   "regla": 2,
    "frase": "Además por su cercanía a Maracay, muchas familias de esta ciudad han visto en Cagua una opción para vivir, lo cual ocasiona mucho tráfico entre las dos ciudades.",
    "seccion": "Concentración poblacional",
+   "n_seccion": 5,
+   "con_ref": false,
    "total": 1,
-   "fuentes": [],
+   "fuentes": [
+    {
+     "titulo": "Maracay espacio y memoria: Itinerario Cultural para el reconocimiento arquitectónico de la ciudad jardín en Venezuela",
+     "url": "https://doi.org/10.61286/e-rms.v1i.44",
+     "anio": 2023,
+     "medio": "e-Revista Multidisciplinaria del Saber"
+    }
+   ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Maracay%22+%22Cagua%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Cagua%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Maracay%22+%22Cagua%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Cagua%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Maracay%22+%22Cagua%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Cagua%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Maracay+Cagua+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Cagua%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Maracay%22+%22Cagua%22+Venezuela"
     }
    ]
   },
@@ -1331,27 +1475,35 @@
    "titulo": "Municipio San Diego (Carabobo)",
    "zona": "Carabobo",
    "visitas": 325,
-   "editar": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)?veaction=edit&section=20",
+   "ver": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)#:~:text=El%20Himno%20es%20aquel%20que,de%20agosto%20de%201998.",
+   "regla": 2,
    "frase": "El Himno es aquel que mediante concurso promovido por la Alcaldía y el Concejo municipal, el 30 de marzo de 1998, tiene la letra declarada ganadora escrita por Geismeel Rodríguez Marjal y la música declarada ganadora compuesta por Gerardo Rodríguez Jiménez, según veredicto del Jurado el día miércoles 19 de agosto de 1998.",
    "seccion": "Símbolos",
+   "n_seccion": 20,
+   "con_ref": false,
    "total": 1,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Geismeel+Rodr%C3%ADguez+Marjal%22+%22Gerardo+Rodr%C3%ADguez+Jim%C3%A9nez%22+%2230+de+marzo+de+1998%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Municipio+San+Diego%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Geismeel+Rodr%C3%ADguez+Marjal%22+%22Gerardo+Rodr%C3%ADguez+Jim%C3%A9nez%22+1998+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Municipio+San+Diego%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Geismeel+Rodr%C3%ADguez+Marjal%22+%22Gerardo+Rodr%C3%ADguez+Jim%C3%A9nez%22+1998+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Municipio+San+Diego%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Geismeel+Rodr%C3%ADguez+Marjal+Gerardo+Rodr%C3%ADguez+Jim%C3%A9nez+1998+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Municipio+San+Diego%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Geismeel+Rodr%C3%ADguez+Marjal%22+%22Gerardo+Rodr%C3%ADguez+Jim%C3%A9nez%22+1998+Venezuela"
     }
    ]
   },
@@ -1361,27 +1513,42 @@
    "titulo": "Municipio Puerto Cabello",
    "zona": "Carabobo",
    "visitas": 217,
-   "editar": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello?veaction=edit&section=8",
+   "ver": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello#:~:text=En%20la%20Urbanizaci%C3%B3n%20San%20Esteban%2C,cada%2031%20de%20diciembre.",
+   "regla": 2,
    "frase": "En la Urbanización San Esteban, desde el año 1977, se realiza la Carrera Nacional San Esteban, una maratón en la que participan atletas de todo el país cada 31 de diciembre.",
    "seccion": "Deportes",
+   "n_seccion": 8,
+   "con_ref": false,
    "total": 1,
-   "fuentes": [],
+   "fuentes": [
+    {
+     "titulo": "Fauna fitotelmata en las bromelias Aechmea fendleri André y Hohenbergia stellata Schult del Parque Nacional San Esteban, Venezuela",
+     "url": "https://doi.org/10.15381/rpb.v14i1.1753",
+     "anio": 2007,
+     "medio": "Revista Peruana de Biología"
+    }
+   ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Carrera+Nacional+San+Esteban%22+%22Urbanizaci%C3%B3n+San+Esteban%22+1977+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Municipio+Puerto+Cabello%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Carrera+Nacional+San+Esteban%22+%22Urbanizaci%C3%B3n+San+Esteban%22+1977+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Municipio+Puerto+Cabello%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Carrera+Nacional+San+Esteban%22+%22Urbanizaci%C3%B3n+San+Esteban%22+1977+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Municipio+Puerto+Cabello%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Carrera+Nacional+San+Esteban+Urbanizaci%C3%B3n+San+Esteban+1977+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Municipio+Puerto+Cabello%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Carrera+Nacional+San+Esteban%22+%22Urbanizaci%C3%B3n+San+Esteban%22+1977+Venezuela"
     }
    ]
   },
@@ -1390,13 +1557,21 @@
    "tipo": "cita",
    "titulo": "Isla Multiespacio",
    "zona": "Carabobo",
-   "visitas": 187,
-   "editar": "https://es.wikipedia.org/wiki/Isla_Multiespacio?veaction=edit",
+   "visitas": 190,
+   "editar": "https://es.wikipedia.org/wiki/Isla_Multiespacio?veaction=edit&section=3",
+   "ver": "https://es.wikipedia.org/wiki/Isla_Multiespacio#:~:text=El%20mismo%20proyecta%20tener%20m%C3%A1s%20300%20habitaciones%3B",
+   "regla": 2,
    "frase": "El mismo proyecta tener más 300 habitaciones;",
    "seccion": "Hotel Intercontinental",
+   "n_seccion": 3,
+   "con_ref": false,
    "total": 9,
    "fuentes": [],
    "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Isla+Multiespacio%22+Venezuela"
+    },
     {
      "sitio": "Libros",
      "url": "https://www.google.com/search?tbm=bks&q=%22Isla+Multiespacio%22+Venezuela"
@@ -1407,7 +1582,7 @@
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Isla+Multiespacio%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Isla+Multiespacio+Venezuela"
     },
     {
      "sitio": "Prensa",
@@ -1420,28 +1595,43 @@
    "tipo": "cita",
    "titulo": "Castillo San Felipe",
    "zona": "Carabobo",
-   "visitas": 162,
-   "editar": "https://es.wikipedia.org/wiki/Castillo_San_Felipe?veaction=edit",
+   "visitas": 169,
+   "editar": "https://es.wikipedia.org/wiki/Castillo_San_Felipe?veaction=edit&section=3",
+   "ver": "https://es.wikipedia.org/wiki/Castillo_San_Felipe#:~:text=Durante%20la%20guerra%20de%20Independencia,de%20la%20Primera%20Rep%C3%BAblica.",
+   "regla": 2,
    "frase": "Durante la guerra de Independencia de Venezuela, se puede destacar el alzamiento del subteniente Francisco Fernández Vinoni, cuando el 30 de junio de 1812, armó a los prisioneros españoles del castillo al mando del coronel Simón Bolívar, iza el pabellón real y bombardea la ciudad de Puerto Cabello ocasionando la pérdida de la Primera República.",
    "seccion": "Guerra de independencia",
+   "n_seccion": 3,
+   "con_ref": false,
    "total": 1,
-   "fuentes": [],
+   "fuentes": [
+    {
+     "titulo": "Venezuela e Simón Bolívar: o culto ao herói oculto",
+     "url": "https://doi.org/10.20435/multi.v0i3.1370",
+     "anio": 2016,
+     "medio": "Multitemas"
+    }
+   ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Francisco+Fern%C3%A1ndez+Vinoni%22+%22Sim%C3%B3n+Bol%C3%ADvar%22+%2230+de+junio+de+1812%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Castillo+San+Felipe%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Francisco+Fern%C3%A1ndez+Vinoni%22+%22Sim%C3%B3n+Bol%C3%ADvar%22+1812+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Castillo+San+Felipe%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Francisco+Fern%C3%A1ndez+Vinoni%22+%22Sim%C3%B3n+Bol%C3%ADvar%22+1812+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Castillo+San+Felipe%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Francisco+Fern%C3%A1ndez+Vinoni+Sim%C3%B3n+Bol%C3%ADvar+1812+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Castillo+San+Felipe%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Francisco+Fern%C3%A1ndez+Vinoni%22+%22Sim%C3%B3n+Bol%C3%ADvar%22+1812+Venezuela"
     }
    ]
   },
@@ -1451,27 +1641,35 @@
    "titulo": "Tragedia de El Limón",
    "zona": "Aragua",
    "visitas": 117,
-   "editar": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n?veaction=edit&section=1",
+   "ver": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n#:~:text=Ese%20a%C3%B1o%2C%20200%20alumnos%20de,Acuarios%20de%20El%20Lim%C3%B3n.",
+   "regla": 2,
    "frase": "Ese año, 200 alumnos de la Escuela Básica El Progreso tuvieron que ser atendidos por el ministerio de Educación en el Local de la Gran Fraternidad de Los Acuarios de El Limón.",
    "seccion": "Descripción",
+   "n_seccion": 1,
+   "con_ref": false,
    "total": 2,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Local+de+la+Gran+Fraternidad+de+Los+Acuarios+de+El+Lim%C3%B3n%22+%22Escuela+B%C3%A1sica+El+Progreso%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Tragedia+de+El+Lim%C3%B3n%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Local+de+la+Gran+Fraternidad+de+Los+Acuarios+de+El+Lim%C3%B3n%22+%22Escuela+B%C3%A1sica+El+Progreso%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Tragedia+de+El+Lim%C3%B3n%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Local+de+la+Gran+Fraternidad+de+Los+Acuarios+de+El+Lim%C3%B3n%22+%22Escuela+B%C3%A1sica+El+Progreso%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Tragedia+de+El+Lim%C3%B3n%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Local+de+la+Gran+Fraternidad+de+Los+Acuarios+de+El+Lim%C3%B3n+Escuela+B%C3%A1sica+El+Progreso+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Tragedia+de+El+Lim%C3%B3n%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Local+de+la+Gran+Fraternidad+de+Los+Acuarios+de+El+Lim%C3%B3n%22+%22Escuela+B%C3%A1sica+El+Progreso%22+Venezuela"
     }
    ]
   },
@@ -1482,26 +1680,34 @@
    "zona": "Lara",
    "visitas": 108,
    "editar": "https://es.wikipedia.org/wiki/Parque_Zool%C3%B3gico_y_Bot%C3%A1nico_Bararida?veaction=edit",
+   "ver": "https://es.wikipedia.org/wiki/Parque_Zool%C3%B3gico_y_Bot%C3%A1nico_Bararida#:~:text=En%20el%20parque%20se%20exhibe,en%20peligro%20de%20extinci%C3%B3n.",
+   "regla": 2,
    "frase": "En el parque se exhibe una importante colección de árboles autóctonos del país y del extranjero, también una población aproximada al 2019 de 3552 animales (305 mamíferos, 104 aves, 755 reptiles, 39 anfibios, 1 artrópodo y 2382 peces), de los cuales el 65% de ellos se encuentran en peligro de extinción.",
    "seccion": "Introducción",
+   "n_seccion": 0,
+   "con_ref": false,
    "total": 3,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida%22+2019+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida%22+2019+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida%22+2019+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida+2019+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Parque+Zool%C3%B3gico+y+Bot%C3%A1nico+Bararida%22+2019+Venezuela"
     }
    ]
   },
@@ -1511,27 +1717,35 @@
    "titulo": "Trolmérida",
    "zona": "Mérida",
    "visitas": 93,
-   "editar": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida?veaction=edit&section=10",
+   "ver": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida#:~:text=Pero%20el%20proyecto%20fue%20modificado,hasta%20la%20capital%20meride%C3%B1a.",
+   "regla": 2,
    "frase": "Pero el proyecto fue modificado al incorporar un sistema de buses exclusivo de la compañía estatal TROMERCA denominado BUS-Mérida, con rutas intermunicipales dotadas de sensibilidad social que permitirán mejorar la movilización de los viajeros frecuentes desde todas las poblaciones regionales hasta la capital merideña.",
    "seccion": "Terminal de Rutas Alimentadoras",
+   "n_seccion": 10,
+   "con_ref": false,
    "total": 2,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Trolm%C3%A9rida%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Trolm%C3%A9rida%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Trolm%C3%A9rida%22+Venezuela"
+     "url": "https://search.scielo.org/?q=TROMERCA+Trolm%C3%A9rida+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Trolm%C3%A9rida%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
     }
    ]
   },
@@ -1541,27 +1755,35 @@
    "titulo": "Chirgua",
    "zona": "Carabobo",
    "visitas": 83,
-   "editar": "https://es.wikipedia.org/wiki/Chirgua?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Chirgua?veaction=edit&section=1",
+   "ver": "https://es.wikipedia.org/wiki/Chirgua#:~:text=Chirgua%20conserva%20el%20nombre%20desde,barro%20de%20aguas%20cristalinas%29",
+   "regla": 2,
    "frase": "Chirgua conserva el nombre desde sus principales pobladores, palabra derivada de Chirigua (Vasija de barro de aguas cristalinas)",
    "seccion": "Datos históricos",
+   "n_seccion": 1,
+   "con_ref": false,
    "total": 1,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Chirigua%22+%22Chirgua%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Chirgua%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Chirigua%22+%22Chirgua%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Chirgua%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Chirigua%22+%22Chirgua%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Chirgua%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Chirigua+Chirgua+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Chirgua%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Chirigua%22+%22Chirgua%22+Venezuela"
     }
    ]
   },
@@ -1572,26 +1794,34 @@
    "zona": "Lara",
    "visitas": 29,
    "editar": "https://es.wikipedia.org/wiki/Conservatorio_Vicente_Emilio_Sojo?veaction=edit",
+   "ver": "https://es.wikipedia.org/wiki/Conservatorio_Vicente_Emilio_Sojo#:~:text=En%20dicha%20instituci%C3%B3n%20han%20estudiado,Manuel%20Rangel%20entre%20otros.",
+   "regla": 2,
    "frase": "En dicha institución han estudiado músicos de la talla de Gustavo Dudamel, Juan Carlos Campos, Diego Matheuz, Rodolfo Saglimbeni, Raphael Jiménez, Neisser Lucena Manuel Rangel entre otros.",
    "seccion": "Introducción",
+   "n_seccion": 0,
+   "con_ref": false,
    "total": 1,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Neisser+Lucena+Manuel+Rangel%22+%22Juan+Carlos+Campos%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Conservatorio+Vicente+Emilio+Sojo%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Neisser+Lucena+Manuel+Rangel%22+%22Juan+Carlos+Campos%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Conservatorio+Vicente+Emilio+Sojo%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Neisser+Lucena+Manuel+Rangel%22+%22Juan+Carlos+Campos%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Conservatorio+Vicente+Emilio+Sojo%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Neisser+Lucena+Manuel+Rangel+Juan+Carlos+Campos+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Conservatorio+Vicente+Emilio+Sojo%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Neisser+Lucena+Manuel+Rangel%22+%22Juan+Carlos+Campos%22+Venezuela"
     }
    ]
   },
@@ -1600,13 +1830,21 @@
    "tipo": "cita",
    "titulo": "Venezuela",
    "zona": "Venezuela",
-   "visitas": 33403,
-   "editar": "https://es.wikipedia.org/wiki/Venezuela?veaction=edit",
+   "visitas": 35373,
+   "editar": "https://es.wikipedia.org/wiki/Venezuela?veaction=edit&section=11",
+   "ver": "https://es.wikipedia.org/wiki/Venezuela#:~:text=En%20ambos%20casos%20represent%C3%B3%20casi,la%20poblaci%C3%B3n%20del%20momento.",
+   "regla": 2,
    "frase": "En ambos casos representó casi un 10 % de la población del momento.",
    "seccion": "Caudillismo y Guerra Federal",
+   "n_seccion": 11,
+   "con_ref": false,
    "total": 10,
    "fuentes": [],
    "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Venezuela%22+Venezuela"
+    },
     {
      "sitio": "Libros",
      "url": "https://www.google.com/search?tbm=bks&q=%22Venezuela%22+Venezuela"
@@ -1617,7 +1855,7 @@
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Venezuela%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Venezuela+Venezuela"
     },
     {
      "sitio": "Prensa",
@@ -1630,10 +1868,14 @@
    "tipo": "cita",
    "titulo": "Hallaca",
    "zona": "Venezuela",
-   "visitas": 11053,
-   "editar": "https://es.wikipedia.org/wiki/Hallaca?veaction=edit",
+   "visitas": 10780,
+   "editar": "https://es.wikipedia.org/wiki/Hallaca?veaction=edit&section=2",
+   "ver": "https://es.wikipedia.org/wiki/Hallaca#:~:text=De%20esta%20pr%C3%A1ctica%20habr%C3%ADa%20surgido,tradicional%20de%20la%20hallaca.",
+   "regla": 2,
    "frase": "De esta práctica habría surgido la receta tradicional de la hallaca.",
    "seccion": "Origen",
+   "n_seccion": 2,
+   "con_ref": false,
    "total": 3,
    "fuentes": [
     {
@@ -1645,6 +1887,10 @@
    ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Hallaca%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
      "url": "https://www.google.com/search?tbm=bks&q=%22Hallaca%22+Venezuela"
     },
@@ -1654,7 +1900,7 @@
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Hallaca%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Hallaca+Venezuela"
     },
     {
      "sitio": "Prensa",
@@ -1668,9 +1914,13 @@
    "titulo": "Tremarctos ornatus",
    "zona": "Venezuela",
    "visitas": 4436,
-   "editar": "https://es.wikipedia.org/wiki/Tremarctos_ornatus?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Tremarctos_ornatus?veaction=edit&section=8",
+   "ver": "https://es.wikipedia.org/wiki/Tremarctos_ornatus#:~:text=El%20proyecto%20de%20recuperaci%C3%B3n%20y,de%20trabajo%20y%20preparaci%C3%B3n.",
+   "regla": 2,
    "frase": "El proyecto de recuperación y conservación de osos de anteojos se ha convertido también en un importante medio de capacitación de futuros profesionales, quienes desarrollan sus aptitudes y perfeccionan las técnicas de manejo de la especie a través de períodos de trabajo y preparación.",
    "seccion": "Otros proyectos para la conservación del oso andino",
+   "n_seccion": 8,
+   "con_ref": false,
    "total": 2,
    "fuentes": [
     {
@@ -1694,6 +1944,10 @@
    ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Tremarctos+ornatus%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
      "url": "https://www.google.com/search?tbm=bks&q=%22Tremarctos+ornatus%22+Venezuela"
     },
@@ -1703,7 +1957,7 @@
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Tremarctos+ornatus%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Tremarctos+ornatus+Venezuela"
     },
     {
      "sitio": "Prensa",
@@ -1717,12 +1971,20 @@
    "titulo": "Isla de Margarita",
    "zona": "Venezuela",
    "visitas": 4317,
-   "editar": "https://es.wikipedia.org/wiki/Isla_de_Margarita?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Isla_de_Margarita?veaction=edit&section=9",
+   "ver": "https://es.wikipedia.org/wiki/Isla_de_Margarita#:~:text=La%20isla%20de%20Margarita%20posee,un%20peligro%20de%20extinci%C3%B3n.",
+   "regla": 2,
    "frase": "La isla de Margarita posee una gran variedad de animales; una importante cantidad de los animales de la isla de Margarita se encuentra en un peligro de extinción.",
    "seccion": "Fauna",
+   "n_seccion": 9,
+   "con_ref": false,
    "total": 2,
    "fuentes": [],
    "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Isla+de+Margarita%22+Venezuela"
+    },
     {
      "sitio": "Libros",
      "url": "https://www.google.com/search?tbm=bks&q=%22Isla+de+Margarita%22+Venezuela"
@@ -1733,7 +1995,7 @@
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Isla+de+Margarita%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Isla+de+Margarita+Venezuela"
     },
     {
      "sitio": "Prensa",
@@ -1746,28 +2008,36 @@
    "tipo": "cita",
    "titulo": "Carabobo Fútbol Club",
    "zona": "Venezuela",
-   "visitas": 4015,
-   "editar": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club?veaction=edit",
+   "visitas": 4068,
+   "editar": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club?veaction=edit&section=13",
+   "ver": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club#:~:text=Los%20Granadictos%2024%20son%20reconocidos,le%20realizan%20al%20equipo%2C",
+   "regla": 2,
    "frase": "Los Granadictos 24 son reconocidos a nivel nacional e internacional por los peculiares recibimientos que le realizan al equipo,",
    "seccion": "Afición",
+   "n_seccion": 13,
+   "con_ref": false,
    "total": 4,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Granadictos%22+%22Carabobo+F%C3%BAtbol+Club%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Carabobo+F%C3%BAtbol+Club%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Granadictos%22+%22Carabobo+F%C3%BAtbol+Club%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Carabobo+F%C3%BAtbol+Club%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Granadictos%22+%22Carabobo+F%C3%BAtbol+Club%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Carabobo+F%C3%BAtbol+Club%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Granadictos+Carabobo+F%C3%BAtbol+Club+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Carabobo+F%C3%BAtbol+Club%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Granadictos%22+%22Carabobo+F%C3%BAtbol+Club%22+Venezuela"
     }
    ]
   },
@@ -1776,28 +2046,36 @@
    "tipo": "cita",
    "titulo": "Rafael Caldera",
    "zona": "Venezuela",
-   "visitas": 3618,
-   "editar": "https://es.wikipedia.org/wiki/Rafael_Caldera?veaction=edit",
+   "visitas": 3742,
+   "editar": "https://es.wikipedia.org/wiki/Rafael_Caldera?veaction=edit&section=2",
+   "ver": "https://es.wikipedia.org/wiki/Rafael_Caldera#:~:text=Sus%20hermanas%2C%20Rosa%20Elena%20y,t%C3%ADo%20materno%2C%20Pl%C3%A1cido%20Rodr%C3%ADguez.",
+   "regla": 2,
    "frase": "Sus hermanas, Rosa Elena y Lola, fueron acogidas por otro tío materno, Plácido Rodríguez.",
    "seccion": "Infancia y juventud",
+   "n_seccion": 2,
+   "con_ref": false,
    "total": 10,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Rosa+Elena+y+Lola%22+%22Pl%C3%A1cido+Rodr%C3%ADguez%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Rafael+Caldera%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Rosa+Elena+y+Lola%22+%22Pl%C3%A1cido+Rodr%C3%ADguez%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Rafael+Caldera%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Rosa+Elena+y+Lola%22+%22Pl%C3%A1cido+Rodr%C3%ADguez%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Rafael+Caldera%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Rosa+Elena+y+Lola+Pl%C3%A1cido+Rodr%C3%ADguez+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Rafael+Caldera%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Rosa+Elena+y+Lola%22+%22Pl%C3%A1cido+Rodr%C3%ADguez%22+Venezuela"
     }
    ]
   },
@@ -1807,9 +2085,13 @@
    "titulo": "José Antonio Páez",
    "zona": "Venezuela",
    "visitas": 2718,
-   "editar": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez?veaction=edit&section=6",
+   "ver": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez#:~:text=Bol%C3%ADvar%20asciende%20a%20P%C3%A1ez%20en,primera%20lanza%20del%20mundo%22.",
+   "regla": 2,
    "frase": "Bolívar asciende a Páez en el mismo campo de batalla a general en jefe del ejército colombiano, y le daría el título de \"la primera lanza del mundo\".",
    "seccion": "Batalla de Carabobo",
+   "n_seccion": 6,
+   "con_ref": false,
    "total": 10,
    "fuentes": [
     {
@@ -1833,6 +2115,10 @@
    ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Jos%C3%A9+Antonio+P%C3%A1ez%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
      "url": "https://www.google.com/search?tbm=bks&q=%22Jos%C3%A9+Antonio+P%C3%A1ez%22+Venezuela"
     },
@@ -1842,7 +2128,7 @@
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Jos%C3%A9+Antonio+P%C3%A1ez%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Jos%C3%A9+Antonio+P%C3%A1ez+Venezuela"
     },
     {
      "sitio": "Prensa",
@@ -1856,27 +2142,35 @@
    "titulo": "Gloria al Bravo Pueblo",
    "zona": "Venezuela",
    "visitas": 2428,
-   "editar": "https://es.wikipedia.org/wiki/Gloria_al_Bravo_Pueblo?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Gloria_al_Bravo_Pueblo?veaction=edit&section=5",
+   "ver": "https://es.wikipedia.org/wiki/Gloria_al_Bravo_Pueblo#:~:text=Escrito%20y%20editado%20por%3A%20Samuel%20Joander%20Ariza%20Longa",
+   "regla": 2,
    "frase": "Escrito y editado por: Samuel Joander Ariza Longa",
    "seccion": "Interpretación del himno",
+   "n_seccion": 5,
+   "con_ref": false,
    "total": 1,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Joander+Ariza+Longa%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Gloria+al+Bravo+Pueblo%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Joander+Ariza+Longa%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Gloria+al+Bravo+Pueblo%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Joander+Ariza+Longa%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Gloria+al+Bravo+Pueblo%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Joander+Ariza+Longa+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Gloria+al+Bravo+Pueblo%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Joander+Ariza+Longa%22+Venezuela"
     }
    ]
   },
@@ -1886,9 +2180,13 @@
    "titulo": "La Guaira",
    "zona": "Venezuela",
    "visitas": 2239,
-   "editar": "https://es.wikipedia.org/wiki/La_Guaira?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/La_Guaira?veaction=edit&section=2",
+   "ver": "https://es.wikipedia.org/wiki/La_Guaira#:~:text=La%20ciudad%20era%20antiguamente%20conocida,Puerto%20de%20La%20Guaira.",
+   "regla": 2,
    "frase": "La ciudad era antiguamente conocida como Huaira, por ser un asentamiento indígena. El historiador Casto Fulgencio López establece un día 29 de junio el año de 1589, día de San Pedro y San Pablo. Por eso el nombre formal fue \"San Pedro de La Guaira\". Ya en 1580, nueve años antes de su supuesta fundación, Diego Ruiz de Vallejo, contador de Real Hacienda de la Provincia de Venezuela, en carta al Rey Felipe II, habla del Puerto de La Guaira.",
    "seccion": "Fundación",
+   "n_seccion": 2,
+   "con_ref": false,
    "total": 1,
    "fuentes": [
     {
@@ -1900,20 +2198,24 @@
    ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22San+Pedro+y+San+Pablo%22+%22Real+Hacienda+de+la+Provincia%22+1589+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22La+Guaira%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22San+Pedro+y+San+Pablo%22+%22Real+Hacienda+de+la+Provincia%22+1589+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22La+Guaira%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22San+Pedro+y+San+Pablo%22+%22Real+Hacienda+de+la+Provincia%22+1589+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22La+Guaira%22+Venezuela"
+     "url": "https://search.scielo.org/?q=San+Pedro+y+San+Pablo+Real+Hacienda+de+la+Provincia+1589+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22La+Guaira%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22San+Pedro+y+San+Pablo%22+%22Real+Hacienda+de+la+Provincia%22+1589+Venezuela"
     }
    ]
   },
@@ -1922,28 +2224,36 @@
    "tipo": "cita",
    "titulo": "Bolívar (moneda)",
    "zona": "Venezuela",
-   "visitas": 2114,
-   "editar": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)?veaction=edit",
+   "visitas": 2176,
+   "editar": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)?veaction=edit&section=1",
+   "ver": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)#:~:text=Posteriormente%2C%20despu%C3%A9s%20de%20varios%20cambios,de%20marzo%20de%201879.",
+   "regla": 2,
    "frase": "Posteriormente, después de varios cambios políticos, en 1876 se logró crear una moneda única para todo el país, que fue bautizada como el venezolano, y que duró poco tiempo, siendo sustituida por el Bolívar mediante la Ley de Monedas promulgada el 31 de marzo de 1879.",
    "seccion": "Historia",
+   "n_seccion": 1,
+   "con_ref": false,
    "total": 2,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Ley+de+Monedas%22+%2231+de+marzo+de+1879%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Bol%C3%ADvar%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Ley+de+Monedas%22+1876+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Bol%C3%ADvar%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Ley+de+Monedas%22+1876+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Bol%C3%ADvar%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Ley+de+Monedas+1876+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Bol%C3%ADvar%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Ley+de+Monedas%22+1876+Venezuela"
     }
    ]
   },
@@ -1954,26 +2264,41 @@
    "zona": "Venezuela",
    "visitas": 1752,
    "editar": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta?veaction=edit",
+   "ver": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta#:~:text=Fue%20el%20fundador%20de%20la,Caracas%20Boys%2C%20en%201940.",
+   "regla": 2,
    "frase": "Fue el fundador de la orquesta Billo's Caracas Boys, en 1940.",
    "seccion": "Introducción",
+   "n_seccion": 0,
+   "con_ref": false,
    "total": 16,
-   "fuentes": [],
+   "fuentes": [
+    {
+     "titulo": "« ¡ A gozar, muchachos ! » con la orquesta más popular de Venezuela : la Billo's Caracas Boys",
+     "url": "https://doi.org/10.3406/carav.1987.2304",
+     "anio": 1987,
+     "medio": "Cahiers du monde hispanique et luso-brésilien"
+    }
+   ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Caracas+Boys%22+1940+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Billo+Fr%C3%B3meta%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Caracas+Boys%22+1940+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Billo+Fr%C3%B3meta%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Caracas+Boys%22+1940+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Billo+Fr%C3%B3meta%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Caracas+Boys+1940+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Billo+Fr%C3%B3meta%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Caracas+Boys%22+1940+Venezuela"
     }
    ]
   },
@@ -1983,12 +2308,20 @@
    "titulo": "Historia de Venezuela",
    "zona": "Venezuela",
    "visitas": 1490,
-   "editar": "https://es.wikipedia.org/wiki/Historia_de_Venezuela?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Historia_de_Venezuela?veaction=edit&section=16",
+   "ver": "https://es.wikipedia.org/wiki/Historia_de_Venezuela#:~:text=Constitu%C3%ADan%20un%20grupo%20social%20caracterizado,conocer%20las%20ideas%20revolucionarias.",
+   "regla": 2,
    "frase": "Constituían un grupo social caracterizado por poseer un alto nivel educativo por lo que su preparación intelectual y contactos con el extranjero les permitieron conocer las ideas revolucionarias.",
    "seccion": "Causas internas",
+   "n_seccion": 16,
+   "con_ref": false,
    "total": 2,
    "fuentes": [],
    "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Historia+de+Venezuela%22+Venezuela"
+    },
     {
      "sitio": "Libros",
      "url": "https://www.google.com/search?tbm=bks&q=%22Historia+de+Venezuela%22+Venezuela"
@@ -1999,7 +2332,7 @@
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Historia+de+Venezuela%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Historia+de+Venezuela+Venezuela"
     },
     {
      "sitio": "Prensa",
@@ -2013,27 +2346,35 @@
    "titulo": "Dependencias federales de Venezuela",
    "zona": "Venezuela",
    "visitas": 1460,
-   "editar": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela?veaction=edit&section=16",
+   "ver": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela#:~:text=Cuando%20desembarcaron%20las%20tropas%20venezolanas,Himno%20Nacional%20de%20Venezuela.",
+   "regla": 2,
    "frase": "Cuando desembarcaron las tropas venezolanas se izó la bandera Venezolana y se entonó el Himno Nacional de Venezuela.",
    "seccion": "Controversia histórica",
+   "n_seccion": 16,
+   "con_ref": false,
    "total": 2,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Himno+Nacional%22+%22Venezolana%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Dependencias+federales+de+Venezuela%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Himno+Nacional%22+%22Venezolana%22+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Dependencias+federales+de+Venezuela%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Himno+Nacional%22+%22Venezolana%22+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Dependencias+federales+de+Venezuela%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Himno+Nacional+Venezolana+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Dependencias+federales+de+Venezuela%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Himno+Nacional%22+%22Venezolana%22+Venezuela"
     }
    ]
   },
@@ -2043,27 +2384,35 @@
    "titulo": "Metro de Caracas",
    "zona": "Venezuela",
    "visitas": 1390,
-   "editar": "https://es.wikipedia.org/wiki/Metro_de_Caracas?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Metro_de_Caracas?veaction=edit&section=16",
+   "ver": "https://es.wikipedia.org/wiki/Metro_de_Caracas#:~:text=Finalmente%2C%20el%2022%20de%20octubre,Metro%20de%20Los%20Teques.",
+   "regla": 2,
    "frase": "Finalmente, el 22 de octubre de 2007, el Ministerio de Infraestructura inauguró la segunda vía de la primera línea del Metro de Los Teques.",
    "seccion": "Metro de Los Teques",
+   "n_seccion": 16,
+   "con_ref": false,
    "total": 2,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+%2222+de+octubre+de+2007%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Metro+de+Caracas%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Metro+de+Caracas%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Metro+de+Caracas%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Metro+de+Los+Teques+Ministerio+de+Infraestructura+2007+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Metro+de+Caracas%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
     }
    ]
   },
@@ -2072,28 +2421,36 @@
    "tipo": "cita",
    "titulo": "Independencia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1343,
-   "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit",
+   "visitas": 1370,
+   "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit&section=14",
+   "ver": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela#:~:text=La%20Batalla%20de%20%C3%9Arica%20fue,del%20campo%20de%20batalla.",
+   "regla": 2,
    "frase": "La Batalla de Úrica fue una acción táctica militar de la Guerra de Independencia venezolana librada en el pueblo de Úrica en el actual estado de Estado Anzoátegui el 5 de diciembre de 1814, entre el mariscal de campo venezolano José Félix Ribas y José Tomás Boves quien fue reconocido por su extrema crueldad, tanto dentro como fuera del campo de batalla.",
    "seccion": "Caída de la Segunda República",
+   "n_seccion": 14,
+   "con_ref": false,
    "total": 1,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+%225+de+diciembre+de+1814%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Independencia+de+Venezuela%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Independencia+de+Venezuela%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Independencia+de+Venezuela%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves+Batalla+de+%C3%9Arica+1814+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Independencia+de+Venezuela%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
     }
    ]
   },
@@ -2103,9 +2460,13 @@
    "titulo": "Puerto Ordaz",
    "zona": "Venezuela",
    "visitas": 1281,
-   "editar": "https://es.wikipedia.org/wiki/Puerto_Ordaz?veaction=edit",
+   "editar": "https://es.wikipedia.org/wiki/Puerto_Ordaz?veaction=edit&section=1",
+   "ver": "https://es.wikipedia.org/wiki/Puerto_Ordaz#:~:text=Puerto%20Ordaz%20representa%20uno%20de,de%20una%20gran%20ciudad.",
+   "regla": 2,
    "frase": "Puerto Ordaz representa uno de los desarrollos urbanos más modernos del país con una planificación de crecimiento urbano diseñada bajo los esquemas de una gran ciudad.",
    "seccion": "Historia",
+   "n_seccion": 1,
+   "con_ref": false,
    "total": 3,
    "fuentes": [
     {
@@ -2117,6 +2478,10 @@
    ],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Puerto+Ordaz%22+Venezuela"
+    },
+    {
      "sitio": "Libros",
      "url": "https://www.google.com/search?tbm=bks&q=%22Puerto+Ordaz%22+Venezuela"
     },
@@ -2126,7 +2491,7 @@
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Puerto+Ordaz%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Puerto+Ordaz+Venezuela"
     },
     {
      "sitio": "Prensa",
@@ -2135,32 +2500,40 @@
    ]
   },
   {
-   "id": "cita:166652",
+   "id": "cita:282264",
    "tipo": "cita",
-   "titulo": "Isaías Medina Angarita",
+   "titulo": "Tequeño",
    "zona": "Venezuela",
-   "visitas": 1160,
-   "editar": "https://es.wikipedia.org/wiki/Isa%C3%ADas_Medina_Angarita?veaction=edit",
-   "frase": "El 13 de agosto de 1942 sanciona un nuevo Código Civil de Venezuela.",
-   "seccion": "Presidencia",
-   "total": 2,
+   "visitas": 1142,
+   "editar": "https://es.wikipedia.org/wiki/Teque%C3%B1o?veaction=edit&section=2",
+   "ver": "https://es.wikipedia.org/wiki/Teque%C3%B1o#:~:text=Para%202025%2C%20empiezan%20a%20circular,ahumado%2C%20aceituna%20y%20pasas.",
+   "regla": 2,
+   "frase": "Para 2025, empiezan a circular por redes sociales un tequeño con el relleno de los ingredientes de un pan de jamón, los cuales contienen jamón ahumado, aceituna y pasas.",
+   "seccion": "Variedades",
+   "n_seccion": 2,
+   "con_ref": false,
+   "total": 4,
    "fuentes": [],
    "busquedas": [
     {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Teque%C3%B1o%22+2025+Venezuela"
+    },
+    {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Teque%C3%B1o%22+2025+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Teque%C3%B1o%22+2025+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela"
+     "url": "https://search.scielo.org/?q=Teque%C3%B1o+2025+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Teque%C3%B1o%22+2025+Venezuela"
     }
    ]
   },

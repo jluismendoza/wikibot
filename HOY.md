@@ -14,14 +14,6 @@ Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wik
 Digitaliza Naguanagua 2026 IMG 6092 (493).jpg
 ```
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg" width="320" alt="">
-
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg) · Lacamaradefran · CC BY-SA 4.0
-
-```
-Digitaliza Naguanagua 2026 IMG 6092 (493).jpg
-```
-
 **[Abrir el editor](https://es.wikipedia.org/wiki/Boana_crepitans?veaction=edit)**
 
 ## 2. Crax daubentoni
@@ -70,17 +62,21 @@ Artesania venezolana cesteria 002.jpg
 
 **[Abrir el editor](https://es.wikipedia.org/wiki/Tintorero_(Venezuela)?veaction=edit)**
 
-## 4. Isaías Medina Angarita
+## 4. Tequeño
 
-Falta una cita · Venezuela · 1160 visitas en 30 días
+Frase de Wikipedia sin fuente · Venezuela · 1142 visitas en 30 días
 
-Sección «Presidencia»:
+Sección «Variedades»:
 
-> El 13 de agosto de 1942 sanciona un nuevo Código Civil de Venezuela.
+> Para 2025, empiezan a circular por redes sociales un tequeño con el relleno de los ingredientes de un pan de jamón, los cuales contienen jamón ahumado, aceituna y pasas.
 
-Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [SciELO](https://search.scielo.org/?q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela)
+1. [Ver la frase en el artículo](https://es.wikipedia.org/wiki/Teque%C3%B1o#:~:text=Para%202025%2C%20empiezan%20a%20circular,ahumado%2C%20aceituna%20y%20pasas.)
+2. Busca una fuente que diga lo mismo
+3. Añade la cita y borra el aviso «cita requerida»
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Isa%C3%ADas_Medina_Angarita?veaction=edit)**
+Buscar en: [Web](https://www.google.com/search?q=%22Teque%C3%B1o%22+2025+Venezuela) · [Libros](https://www.google.com/search?tbm=bks&q=%22Teque%C3%B1o%22+2025+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Teque%C3%B1o%22+2025+Venezuela) · [SciELO](https://search.scielo.org/?q=Teque%C3%B1o+2025+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Teque%C3%B1o%22+2025+Venezuela)
+
+**[Abrir el editor](https://es.wikipedia.org/wiki/Teque%C3%B1o?veaction=edit&section=2)**
 
 ## 5. Digitaliza Mérida 2026
 
@@ -102,11 +98,11 @@ WikiSendero Venezuela - 183.jpg
 
 | | |
 |---|---:|
-| Ediciones en Wikipedia | 92 de 500 |
-| En artículos desde el inicio, sin revertir | 0 de 0 |
+| Ediciones en Wikipedia | 93 de 500 |
+| En artículos desde el inicio, sin revertir | 1 de 1 |
 | Fotos añadidas | 0 |
 | De ellas, de CLISI | 0 |
-| Citas añadidas | 0 |
+| Citas añadidas | 1 |
 | Lugares identificados en Commons | 0 |
 | Fotos de CLISI usadas en Wikipedia | 4 de 4545 |
 | Visitas en 30 días a artículos con esas fotos | 3037 |

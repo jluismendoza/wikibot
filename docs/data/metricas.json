@@ -14,11 +14,11 @@
   }
  ],
  "actual": {
-  "ediciones": 92,
-  "desde_inicio": 0,
+  "ediciones": 93,
+  "desde_inicio": 1,
   "revertidas": 0,
   "fotos_puestas": 0,
-  "citas_puestas": 0,
+  "citas_puestas": 1,
   "fotos_total": 4545,
   "fotos_en_uso": 4,
   "articulos": 2,
