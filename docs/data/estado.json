@@ -1,6 +1,162 @@
 {
  "inicio": "2026-12-29",
- "ofrecidas": {},
+ "ofrecidas": {
+  "foto:5464410": {
+   "titulo": "Palmarito (Mérida)",
+   "desde": "2026-12-29",
+   "avisos": null
+  },
+  "cita:38464": {
+   "titulo": "Valencia (Venezuela)",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:134274": {
+   "titulo": "Mérida (Venezuela)",
+   "desde": "2026-12-29",
+   "avisos": 12
+  },
+  "cita:4243236": {
+   "titulo": "Choroní",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:244848": {
+   "titulo": "Cagua",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:787092": {
+   "titulo": "Municipio San Diego (Carabobo)",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:787158": {
+   "titulo": "Municipio Puerto Cabello",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:5435684": {
+   "titulo": "Isla Multiespacio",
+   "desde": "2026-12-29",
+   "avisos": 9
+  },
+  "cita:1073816": {
+   "titulo": "Castillo San Felipe",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:5304737": {
+   "titulo": "Tragedia de El Limón",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:2548612": {
+   "titulo": "Parque Zoológico y Botánico Bararida",
+   "desde": "2026-12-29",
+   "avisos": 3
+  },
+  "cita:144890": {
+   "titulo": "Trolmérida",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:1556559": {
+   "titulo": "Chirgua",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:5143519": {
+   "titulo": "Conservatorio Vicente Emilio Sojo",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:1353806": {
+   "titulo": "Venezuela",
+   "desde": "2026-12-29",
+   "avisos": 10
+  },
+  "cita:125559": {
+   "titulo": "Hallaca",
+   "desde": "2026-12-29",
+   "avisos": 3
+  },
+  "cita:240143": {
+   "titulo": "Tremarctos ornatus",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:228601": {
+   "titulo": "Isla de Margarita",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:1774122": {
+   "titulo": "Carabobo Fútbol Club",
+   "desde": "2026-12-29",
+   "avisos": 4
+  },
+  "cita:139378": {
+   "titulo": "Rafael Caldera",
+   "desde": "2026-12-29",
+   "avisos": 10
+  },
+  "cita:32334": {
+   "titulo": "José Antonio Páez",
+   "desde": "2026-12-29",
+   "avisos": 10
+  },
+  "cita:66901": {
+   "titulo": "Gloria al Bravo Pueblo",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:136770": {
+   "titulo": "La Guaira",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:7197": {
+   "titulo": "Bolívar (moneda)",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:422812": {
+   "titulo": "Billo Frómeta",
+   "desde": "2026-12-29",
+   "avisos": 16
+  },
+  "cita:4664": {
+   "titulo": "Historia de Venezuela",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:137905": {
+   "titulo": "Dependencias federales de Venezuela",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:73315": {
+   "titulo": "Metro de Caracas",
+   "desde": "2026-12-29",
+   "avisos": 2
+  },
+  "cita:131180": {
+   "titulo": "Independencia de Venezuela",
+   "desde": "2026-12-29",
+   "avisos": 1
+  },
+  "cita:145291": {
+   "titulo": "Puerto Ordaz",
+   "desde": "2026-12-29",
+   "avisos": 3
+  },
+  "cita:166652": {
+   "titulo": "Isaías Medina Angarita",
+   "desde": "2026-12-29",
+   "avisos": 2
+  }
+ },
  "sin_foto": {
   "foto:235686": "2026-12-29",
   "foto:1158463": "2026-12-29",

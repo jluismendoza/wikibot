@@ -1,126 +1,62 @@
 # Aportes del 29/12/2026
 
-## 1. Canaguá (Mérida)
+## 1. Palmarito (Mérida)
 
-Falta una foto · Mérida · 82 visitas en 30 días
+Falta una foto · Mérida · 236 visitas en 30 días
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Atardecer_en_el_p%C3%A1ramo.JPG/960px-Atardecer_en_el_p%C3%A1ramo.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Palmarito%2C_Quebradillas_PR.jpg/960px-Palmarito%2C_Quebradillas_PR.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="320" alt="">
 
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Atardecer_en_el_p%C3%A1ramo.JPG) · Mariifeer14 · CC BY-SA 3.0
-
-```
-Atardecer en el páramo.JPG
-```
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/FinacaCanagua.JPG/960px-FinacaCanagua.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="320" alt="">
-
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:FinacaCanagua.JPG) · Mariifeer14 · CC BY-SA 3.0
+De la categoría del lugar en Commons. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Palmarito,_Quebradillas_PR.jpg) · Guzqueb · CC BY-SA 4.0
 
 ```
-FinacaCanagua.JPG
+Palmarito, Quebradillas PR.jpg
 ```
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mar_de_nubes_3.JPG/960px-Mar_de_nubes_3.JPG?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg/960px-Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="320" alt="">
 
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Mar_de_nubes_3.JPG) · Paulzambrano · CC BY-SA 3.0
-
-```
-Mar de nubes 3.JPG
-```
-
-**[Abrir el editor](https://es.wikipedia.org/wiki/Canagu%C3%A1_(M%C3%A9rida)?veaction=edit)**
-
-## 2. Tintorero (Venezuela)
-
-Falta una foto · Lara · 58 visitas en 30 días
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Artesania_venezolana_cesteria_000.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="320" alt="">
-
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_000.jpg) · Veronidae · CC BY-SA 3.0
+De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_(cropped).jpg) · Galahad · CC BY-SA 4.0
 
 ```
-Artesania venezolana cesteria 000.jpg
+Playa de Palmarito Estado Mérida Venezuela (cropped).jpg
 ```
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Artesania_venezolana_cesteria_001.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sunset_at_Palmarito.jpg/960px-Sunset_at_Palmarito.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="320" alt="">
 
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_001.jpg) · Veronidae · CC BY-SA 3.0
-
-```
-Artesania venezolana cesteria 001.jpg
-```
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Artesania_venezolana_cesteria_002.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="320" alt="">
-
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_002.jpg) · Veronidae · CC BY-SA 3.0
+De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Sunset_at_Palmarito.jpg) · Galahad · CC BY-SA 4.0
 
 ```
-Artesania venezolana cesteria 002.jpg
+Sunset at Palmarito.jpg
 ```
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Tintorero_(Venezuela)?veaction=edit)**
+**[Abrir el editor](https://es.wikipedia.org/wiki/Palmarito_(M%C3%A9rida)?veaction=edit)**
 
-## 3. San Joaquín (Carabobo)
+## 2. Puerto Ordaz
 
-Falta una foto · Carabobo · 51 visitas en 30 días
+Falta una cita · Venezuela · 1281 visitas en 30 días
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg/960px-Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="320" alt="">
+Sección «Historia»:
 
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg) · Ibiza03 · CC0
-
-```
-Cervecería Polar San Joaquín.jpg
-```
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg/960px-Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail" width="320" alt="">
-
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg) · Ibiza03 · CC0
-
-```
-Cerveza Polar en San Joaquín.jpg
-```
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Iglesia_del_municipio_San_Joaqu%C3%ADn.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=imageinfo&amp;utm_content=thumbnail_unscaled" width="320" alt="">
-
-De la categoría del lugar en Commons. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Iglesia_del_municipio_San_Joaqu%C3%ADn.jpg) · TheDante21 · CC BY-SA 4.0
-
-```
-Iglesia del municipio San Joaquín.jpg
-```
-
-**[Abrir el editor](https://es.wikipedia.org/wiki/San_Joaqu%C3%ADn_(Carabobo)?veaction=edit)**
-
-## 4. Guardia Nacional Bolivariana
-
-Falta una cita ·  · 1305 visitas en 30 días
-
-Sección «Violaciones a los Derechos Humanos»:
-
-> Incluso la Defensoría del Pueblo se ha pronunciado en contra de los excesos cometidos por los efectivos de la GNB en las manifestaciones opositoras.
+> Puerto Ordaz representa uno de los desarrollos urbanos más modernos del país con una planificación de crecimiento urbano diseñada bajo los esquemas de una gran ciudad.
 
 Posibles fuentes (confirma que respaldan la frase):
 
-- [Teoría gerencial de la seguridad ciudadana (TEOGESCI). Un estudio de caso en la Guardia Nacional Bolivariana](https://doi.org/10.55867/qual30.06) 2025
+- [Imaginarios de turistas, visitantes y población local de Venezuela sobre Colombia. Estudio de caso: Ciudad Guayana (Puerto Ordaz y San Felix), Estado Bolívar (Venezuela)](https://doi.org/10.18601/01207555.n15.19) 2014
 
-Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Guardia+Nacional+Bolivariana%22+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Guardia+Nacional+Bolivariana%22+Venezuela) · [SciELO](https://search.scielo.org/?q=%22Guardia+Nacional+Bolivariana%22+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Guardia+Nacional+Bolivariana%22+Venezuela)
+Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Puerto+Ordaz%22+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Puerto+Ordaz%22+Venezuela) · [SciELO](https://search.scielo.org/?q=%22Puerto+Ordaz%22+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Puerto+Ordaz%22+Venezuela)
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Guardia_Nacional_Bolivariana?veaction=edit)**
+**[Abrir el editor](https://es.wikipedia.org/wiki/Puerto_Ordaz?veaction=edit)**
 
-## 5. Revolución bolivariana
+## 3. Isaías Medina Angarita
 
-Falta una cita ·  · 1295 visitas en 30 días
+Falta una cita · Venezuela · 1160 visitas en 30 días
 
-Sección «Relaciones con los países árabes y musulmanes»:
+Sección «Presidencia»:
 
-> En este aspecto, en una oportunidad y debido a que Chávez fue citado errónea, selectivamente y fuera de contexto, el Centro Simon Wiesenthal lo acusó de antisemita basado en un discurso en el que habló sobre la muerte de Jesucristo aunque no mencionó a los judíos, los propios judíos asentados en Venezuela rechazaron esa acusación del centro y le dieron apoyo a Chávez.
+> El 13 de agosto de 1942 sanciona un nuevo Código Civil de Venezuela.
 
-Posibles fuentes (confirma que respaldan la frase):
+Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [SciELO](https://search.scielo.org/?q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela)
 
-- [DEPORTE Y REVOLUCIÓN BOLIVARIANA EN VENEZUELA (PARTE PRIMERA)](https://doi.org/10.65330/am.v1i1.3) 2022
-
-Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Revoluci%C3%B3n+bolivariana%22+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Revoluci%C3%B3n+bolivariana%22+Venezuela) · [SciELO](https://search.scielo.org/?q=%22Revoluci%C3%B3n+bolivariana%22+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Revoluci%C3%B3n+bolivariana%22+Venezuela)
-
-**[Abrir el editor](https://es.wikipedia.org/wiki/Revoluci%C3%B3n_bolivariana?veaction=edit)**
+**[Abrir el editor](https://es.wikipedia.org/wiki/Isa%C3%ADas_Medina_Angarita?veaction=edit)**
 
 ## Métricas
 
@@ -132,5 +68,9 @@ Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Revoluci%C3%B3n+b
 | Citas añadidas | 0 |
 | Fotos de CLISI usadas en Wikipedia | 4 de 4545 |
 | Visitas en 30 días a artículos con esas fotos | 3037 |
+
+## Avisos de la corrida
+
+- Búsqueda de fotos interrumpida: https://commons.wikimedia.org/w/api.php: Search is currently too busy. Please try again later.
 
 Desarrollado por [CLISI](https://clisi.org).
