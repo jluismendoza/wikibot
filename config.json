@@ -4,22 +4,57 @@
   "usuario": "Jluismendoza",
   "contacto": "info@clisi.org",
   "wiki": "es.wikipedia.org",
-  "pais": {"nombre": "Venezuela", "wikidata": "Q717", "gentilicio": "venezol|venezuel"},
+  "pais": {
+    "nombre": "Venezuela",
+    "wikidata": "Q717",
+    "gentilicio": "venezol|venezuel"
+  },
   "zonas": [
-    {"nombre": "Lara", "articulos": ["Estado Lara", "Lara (Venezuela)"]},
-    {"nombre": "Carabobo", "articulos": ["Estado Carabobo", "Carabobo"]},
-    {"nombre": "Aragua", "articulos": ["Estado Aragua", "Aragua"]},
-    {"nombre": "Mérida", "articulos": ["Estado Mérida", "Mérida (estado)"]}
+    {
+      "nombre": "Lara",
+      "articulos": [
+        "Estado Lara",
+        "Lara (Venezuela)"
+      ]
+    },
+    {
+      "nombre": "Carabobo",
+      "articulos": [
+        "Estado Carabobo",
+        "Carabobo"
+      ]
+    },
+    {
+      "nombre": "Aragua",
+      "articulos": [
+        "Estado Aragua",
+        "Aragua"
+      ]
+    },
+    {
+      "nombre": "Mérida",
+      "articulos": [
+        "Estado Mérida",
+        "Mérida (estado)"
+      ]
+    }
   ],
   "commons_prioridad": "Digitaliza Tu Ciudad",
   "commons_metricas": "Centro Latinoamericano de Investigaciones Sobre Internet",
-  "tarjetas_por_dia": {"foto": 3, "cita": 2},
-  "en_cola": {"foto": 40, "cita": 30},
+  "tarjetas_por_dia": {
+    "foto": 3,
+    "cita": 2
+  },
+  "en_cola": {
+    "foto": 40,
+    "cita": 30
+  },
   "dias_en_cola": 21,
   "dias_de_descanso": 90,
   "articulos_por_corrida": 60,
   "meta_ediciones": 500,
   "omitir_personas_vivas": true,
+  "omitir_temas": "chavis|revolución bolivariana|elecci|partidos? polític|golpes? de estado|protestas|guardia nacional|tribunal supremo|violaci|crisis|operación gedeón|hugo chávez|nicolás maduro|unidad democrática|políticos de venezuela del siglo xxi",
   "excluir_titulos": [
     "Universidad Yacambú",
     "Centro Latinoamericano de Investigaciones sobre Internet",
@@ -27,6 +62,14 @@
     "Editorial Digital La Grulla Mendoza",
     "Copa Creative Commons"
   ],
-  "excluir_si_contiene": ["CLISI", "Grulla Mendoza", "Yacambú (universidad)"],
-  "plantillas_cita": ["cita requerida", "citarequerida", "demostrar"]
+  "excluir_si_contiene": [
+    "CLISI",
+    "Grulla Mendoza",
+    "Yacambú (universidad)"
+  ],
+  "plantillas_cita": [
+    "cita requerida",
+    "citarequerida",
+    "demostrar"
+  ]
 }

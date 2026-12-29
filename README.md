@@ -16,7 +16,7 @@ Después corre solo cada día hacia las 5:17 a. m., hora de Caracas. Con `?ejemp
 - **Cita:** busca el aviso «cita requerida» en artículos sobre Venezuela y extrae la frase. Solo sugiere una fuente si su título nombra el tema.
 - **Comprobación:** al día siguiente mira en el historial público si el aporte quedó.
 
-Omite las biografías de personas vivas y lo indicado en `excluir_titulos`.
+Omite las biografías de personas vivas, la política venezolana reciente (`omitir_temas`) y lo indicado en `excluir_titulos`.
 
 ## Adaptarlo
 

@@ -7,13 +7,13 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.1.0-beta"
+VERSION = "0.1.1-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
 COMMONS = "commons.wikimedia.org"
 NO_ES_FOTO = re.compile(r"mapa|\bmap\b|location|locator|flag|bandera|escudo|coat of arms|logo|icon|"
-                        r"relief|blank|disambig|himno|firma|signature|question|edit-clear|symbol|sello", re.I)
+                        r"relief|blank|disambig|himno|\bhoja \d+|firma|signature|question|edit-clear|symbol|sello", re.I)
 RASTER = re.compile(r"\.(jpe?g|png|webp|tiff?)$", re.I)
 
 
@@ -139,6 +139,8 @@ def excluido(cfg, titulo, pg):
     cats = " | ".join(c["title"] for c in pg.get("categories", []))
     if cfg["omitir_personas_vivas"] and "personas vivas" in cats.lower():
         return True
+    if cfg.get("omitir_temas") and re.search(cfg["omitir_temas"], f"{titulo} | {cats}", re.I):
+        return True
     return "missing" in pg or "disambiguation" in pg.get("pageprops", {})
 
 
@@ -231,7 +233,7 @@ def elegir_foto(red, cfg, titulo, lugar):
         d = km(f["punto"], lugar["punto"]) if f["punto"] and lugar["punto"] else None
         if d is not None and d > 10:
             continue  # mismo nombre, otra ciudad
-        f["via"], f["segura"] = via, via in ("wikidata", "categoria") or (via == "propia" and d is not None and d < 0.5)
+        f["via"], f["segura"] = via, via == "wikidata" or (d is not None and d < 2)
         f.pop("punto")
         opciones.append(f)
     return opciones[:3]
@@ -252,7 +254,7 @@ def limpiar_wiki(t):
     t = re.sub(r"\[\[(?:Archivo|File|Imagen):[^\[\]]*(?:\[\[[^\]]*\]\][^\[\]]*)*\]\]", "", t, flags=re.I)
     t = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", t)
     t = re.sub(r"\[https?://\S+\s*([^\]]*)\]", r"\1", t)
-    return re.sub(r"[ \t]+", " ", re.sub(r"'{2,}|<[^>]+>", "", t)).strip()
+    return re.sub(r"[ \t\xa0]+", " ", html.unescape(re.sub(r"'{2,}|<[^>]+>", "", t))).strip()
 
 
 def frases_sin_cita(texto, patron):
@@ -262,11 +264,12 @@ def frases_sin_cita(texto, patron):
         if len(arg) > 40 and "=" not in arg:
             frase = limpiar_wiki(arg)
         else:
-            parrafo = re.split(r"\n\s*\n|\n(?=[=*#|])", texto[max(0, m.start() - 4000):m.start()])[-1]
+            antes = re.sub(r"^=+.*?=+[ \t]*$", "\n", texto[max(0, m.start() - 4000):m.start()], flags=re.M)
+            parrafo = re.split(r"\n\s*\n|\n(?=[=*#|])", antes)[-1]
             previo = limpiar_wiki(parrafo).lstrip("*#:;| ").strip()
             partes = [x for x in re.split(r"(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿¡«\"])", previo) if x.strip()]
             frase = partes[-1].strip() if partes else ""
-        if 30 <= len(frase) <= 450 and "{{" not in frase and "}}" not in frase:
+        if 30 <= len(frase) <= 450 and not re.search(r"\{\{|\}\}|\[\[|\]\]|==", frase):
             tit = re.findall(r"^=+\s*(.*?)\s*=+\s*$", texto[:m.start()], re.M)
             out.append({"frase": frase, "seccion": limpiar_wiki(tit[-1]) if tit else "Introducción"})
     return out
@@ -283,18 +286,20 @@ def candidatos_cita(red, cfg, lug):
         return {}
     pgs = paginas(red, cfg["wiki"], vistos, prop="categories|pageprops|pageviews", cllimit="max",
                   ppprop="disambiguation", pvipdays=30)
-    tema = re.compile(cfg["pais"]["gentilicio"] + "|" + "|".join(re.escape(z["nombre"]) for z in cfg["zonas"]), re.I)
+    tema = re.compile(cfg["pais"]["gentilicio"], re.I)  # el nombre de la zona no basta: hay otras Meridas
     out = {}
     for t, pg in pgs.items():
         cats = " | ".join(c["title"] for c in pg.get("categories", []))
         if not excluido(cfg, t, pg) and (t in lug or tema.search(cats)):
-            out[t] = {**pg, "zona": lug.get(t, {}).get("zona") or vistos.get(t, "")}
+            out[t] = {**pg, "zona": lug.get(t, {}).get("zona") or cfg["pais"]["nombre"]}
     return out
 
 
-def fuentes(red, cfg, titulo):
-    """Trabajos academicos cuyo titulo nombra el tema. Sin coincidencia clara, no propone ninguno."""
+def fuentes(red, cfg, titulo, frase):
+    """Trabajos cuyo titulo nombra el tema y algo mas de la frase. Sin coincidencia clara, ninguno."""
     base = norm(re.sub(r"\(.*?\)", "", titulo))
+    comunes = set(base.split()) | set(norm(cfg["pais"]["nombre"]).split())
+    claves = {w[:7] for w in norm(frase).split() if len(w) > 5 and w not in comunes}
     try:
         d = red.json("https://api.crossref.org/works", {
             "query.bibliographic": f"{titulo} {cfg['pais']['nombre']}", "rows": 15,
@@ -304,7 +309,8 @@ def fuentes(red, cfg, titulo):
     out = []
     for w in d.get("message", {}).get("items", []):
         tit = limpiar_html((w.get("title") or [""])[0])
-        if len(base) > 4 and f" {base} " in f" {norm(tit)} ":
+        propias = {w[:7] for w in norm(tit).split() if len(w) > 5 and w not in comunes}
+        if len(base) > 4 and f" {base} " in f" {norm(tit)} " and claves & propias:
             anio = ((w.get("issued", {}).get("date-parts") or [[None]])[0] or [None])[0]
             out.append({"titulo": tit[:180], "url": "https://doi.org/" + w["DOI"], "anio": anio,
                         "medio": (w.get("container-title") or [""])[0][:90]})
@@ -384,7 +390,7 @@ def cola_fotos(red, cfg, estado, previas, lug, hoy, avisos):
 def cola_citas(red, cfg, estado, previas, lug, hoy):
     cand, patron = candidatos_cita(red, cfg, lug), patron_cita(cfg)
     viejas = {c["id"]: c for c in previas if c["tipo"] == "cita"}
-    orden = [t for t in sorted(cand, key=lambda t: -visitas(cand[t]))
+    orden = [t for t in sorted(cand, key=lambda t: (t not in lug, -visitas(cand[t])))
              if disponible(estado, cfg, f"cita:{cand[t]['pageid']}", hoy)]
     cola = []
     for lote in lotes(orden, 20):
@@ -404,7 +410,7 @@ def cola_citas(red, cfg, estado, previas, lug, hoy):
             anotar(estado, ident, t, hoy, total)
             cola.append({"id": ident, "tipo": "cita", "titulo": t, "zona": cand[t]["zona"],
                          "visitas": visitas(cand[t]), "editar": url_editar(cfg, t), **fr[0], "total": total,
-                         "fuentes": fuentes(red, cfg, t) if fue is None else fue, "busquedas": busquedas(cfg, t)})
+                         "fuentes": fuentes(red, cfg, t, fr[0]["frase"]) if fue is None else fue, "busquedas": busquedas(cfg, t)})
     return cola
 
 
