@@ -119,6 +119,15 @@ class Pruebas(unittest.TestCase):
     def test_descanso(self):
         self.corre(); self.assertEqual(self.ids(self.corre(25)), []); self.assertIn("foto:1", self.ids(self.corre(120)))
 
+    def test_frase(self):
+        t = "Intro.\n== Uno ==\nTexto.\n=== Dos ===\nEl 13 de agosto de 1942 sanciona un nuevo Código Civil de Venezuela.<ref name=a/>{{cita requerida}}"
+        f = bot.frases_sin_cita(t, bot.patron_cita(CFG))[0]
+        self.assertEqual((f["seccion"], f["n_seccion"], f["con_ref"]), ("Dos", 2, True))
+        self.assertEqual(bot.tema(CFG, "Isaías Medina Angarita", f["frase"]), '"Código Civil" 1942')
+        self.assertIn("%2213+de+agosto+de+1942%22", bot.busquedas(CFG, "Isaías Medina Angarita", f["frase"])[0]["url"])
+        self.assertTrue(bot.url_editar(CFG, "X", 2).endswith("?veaction=edit&section=2"))
+        self.assertIn("#:~:text=El%2013%20de%20agosto%20de,", bot.url_frase(CFG, "X", f["frase"]))
+
     def test_telegram(self):
         import os
         visto = []

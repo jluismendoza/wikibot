@@ -182,7 +182,9 @@
       "sitio": "Prensa",
       "url": "https://example.org/"
      }
-    ]
+    ],
+    "ver": "https://es.wikipedia.org/",
+    "con_ref": true
    },
    {
     "id": "cita:2",
@@ -212,7 +214,9 @@
       "sitio": "Prensa",
       "url": "https://example.org/"
      }
-    ]
+    ],
+    "ver": "https://es.wikipedia.org/",
+    "con_ref": false
    }
   ]
  },

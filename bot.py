@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.2.2-beta"
+VERSION = "0.3.0-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
@@ -136,8 +136,19 @@ def visitas(pg):
     return sum(v or 0 for v in pg.get("pageviews", {}).values())
 
 
-def url_editar(cfg, titulo):
-    return f"https://{cfg['wiki']}/wiki/{quote(titulo.replace(' ', '_'), safe='()/,:')}?veaction=edit"
+def url_articulo(cfg, titulo):
+    return f"https://{cfg['wiki']}/wiki/{quote(titulo.replace(' ', '_'), safe='()/,:')}"
+
+
+def url_editar(cfg, titulo, seccion=0):
+    return url_articulo(cfg, titulo) + "?veaction=edit" + (f"&section={seccion}" if seccion else "")
+
+
+def url_frase(cfg, titulo, frase):
+    """Abre el articulo con la frase resaltada (fragmento de texto del navegador)."""
+    pal = frase.split()
+    trozos = [" ".join(pal)] if len(pal) < 10 else [" ".join(pal[:5]), " ".join(pal[-4:])]
+    return url_articulo(cfg, titulo) + "#:~:text=" + ",".join(quote(t, safe="").replace("-", "%2D") for t in trozos)
 
 
 def excluido(cfg, titulo, pg):
@@ -274,7 +285,10 @@ def frases_sin_cita(texto, patron):
             frase = partes[-1].strip() if partes else ""
         if 30 <= len(frase) <= 450 and not re.search(r"\{\{|\}\}|\[\[|\]\]|==", frase):
             tit = re.findall(r"^=+\s*(.*?)\s*=+\s*$", texto[:m.start()], re.M)
-            out.append({"frase": frase, "seccion": limpiar_wiki(tit[-1]) if tit else "Introducción"})
+            junto = re.search(r"(</ref>|<ref[^>]*/>)\s*$", texto[max(0, m.start() - 300):m.start()]) \
+                or re.match(r"\s*<ref", texto[m.end():m.end() + 40])
+            out.append({"frase": frase, "seccion": limpiar_wiki(tit[-1]) if tit else "Introducción",
+                        "n_seccion": len(tit), "con_ref": bool(junto)})
     return out
 
 
@@ -289,44 +303,77 @@ def candidatos_cita(red, cfg, lug):
         return {}
     pgs = paginas(red, cfg["wiki"], vistos, prop="categories|pageprops|pageviews", cllimit="max",
                   ppprop="disambiguation", pvipdays=30)
-    tema = re.compile(cfg["pais"]["gentilicio"], re.I)  # el nombre de la zona no basta: hay otras Meridas
+    del_pais = re.compile(cfg["pais"]["gentilicio"], re.I)  # el nombre de la zona no basta: hay otras Meridas
     out = {}
     for t, pg in pgs.items():
         cats = " | ".join(c["title"] for c in pg.get("categories", []))
-        if not excluido(cfg, t, pg) and (t in lug or tema.search(cats)):
+        if not excluido(cfg, t, pg) and (t in lug or del_pais.search(cats)):
             out[t] = {**pg, "zona": lug.get(t, {}).get("zona") or cfg["pais"]["nombre"]}
     return out
 
 
+MESES = "enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|octubre|noviembre|diciembre"
+COMUNES = set((MESES.replace("|", " ") + " nuevo nueva entre sobre desde hasta durante cuando donde tambien siendo mismo misma otros otras "
+               "todos todas primer primera segundo segunda grandes mayor parte siglo fueron estaba habia tiene hacia luego despues embargo").split())
+
+
+def claves(cfg, texto, minimo=5):
+    pais = set(norm(cfg["pais"]["nombre"]).split())
+    return {w[:7] for w in norm(texto).split() if len(w) >= minimo and not w.isdigit() and w not in COMUNES and w not in pais}
+
+
 def fuentes(red, cfg, titulo, frase):
-    """Trabajos cuyo titulo nombra el tema y algo mas de la frase. Sin coincidencia clara, ninguno."""
+    """Trabajos sobre el tema del articulo o de la frase. Sin coincidencia clara, ninguno."""
     base = norm(re.sub(r"\(.*?\)", "", titulo))
-    comunes = set(base.split()) | set(norm(cfg["pais"]["nombre"]).split())
-    claves = {w[:7] for w in norm(frase).split() if len(w) > 5 and w not in comunes}
-    try:
-        d = red.json("https://api.crossref.org/works", {
-            "query.bibliographic": f"{titulo} {cfg['pais']['nombre']}", "rows": 15,
-            "select": "title,DOI,issued,container-title", "mailto": cfg["contacto"]})
-    except ErrorApi:
-        return []
-    out = []
-    for w in d.get("message", {}).get("items", []):
-        tit = limpiar_html((w.get("title") or [""])[0])
-        propias = {w[:7] for w in norm(tit).split() if len(w) > 5 and w not in comunes}
-        if len(base) > 4 and f" {base} " in f" {norm(tit)} " and claves & propias:
+    pais, suyas = cfg["pais"]["nombre"], claves(cfg, base)
+    de_frase = claves(cfg, frase) - suyas
+    out, vistos = [], set()
+    for consulta in (f"{tema(cfg, titulo, frase)} {pais}", f"{titulo} {pais}"):
+        try:
+            d = red.json("https://api.crossref.org/works", {
+                "query.bibliographic": consulta.replace('"', ""), "rows": 20,
+                "select": "title,DOI,issued,container-title", "mailto": cfg["contacto"]})
+        except ErrorApi:
+            continue
+        for w in d.get("message", {}).get("items", []):
+            tit = limpiar_html((w.get("title") or [""])[0])
+            k, medio = claves(cfg, tit), (w.get("container-title") or [""])[0]
+            nombra = len(base) > 4 and f" {base} " in f" {norm(tit)} "
+            local = re.search(cfg["pais"]["gentilicio"], f"{tit} {medio}", re.I)
+            if w["DOI"] in vistos or not ((nombra and k & de_frase) or (local and len(k & de_frase) >= 2)):
+                continue
+            vistos.add(w["DOI"])
             anio = ((w.get("issued", {}).get("date-parts") or [[None]])[0] or [None])[0]
-            out.append({"titulo": tit[:180], "url": "https://doi.org/" + w["DOI"], "anio": anio,
-                        "medio": (w.get("container-title") or [""])[0][:90]})
-    return out[:3]
+            out.append((-len(k & de_frase), {"titulo": tit[:180], "url": "https://doi.org/" + w["DOI"], "anio": anio, "medio": medio[:90]}))
+    return [f for _, f in sorted(out, key=lambda x: x[0])][:3]
 
 
-def busquedas(cfg, titulo):
-    t = f'"{re.sub(r"\s*\(.*?\)", "", titulo)}" {cfg["pais"]["nombre"]}'
-    return [{"sitio": s, "url": u + urlencode({k: t})} for s, u, k in (
-        ("Libros", "https://www.google.com/search?tbm=bks&", "q"),
-        ("Académico", "https://scholar.google.com/scholar?", "q"),
-        ("SciELO", "https://search.scielo.org/?", "q"),
-        ("Prensa", "https://news.google.com/search?hl=es-419&", "q"))]
+def tema(cfg, titulo, frase):
+    """De que habla la frase: nombres propios y ano. Si no tiene, el titulo del articulo."""
+    base = re.sub(r"\s*\(.*?\)", "", titulo)
+    may = r"[A-ZÁÉÍÓÚÑ][\wáéíóúñü]+"
+    nombres = [n for n in re.findall(rf"(?<=[\wáéíóúñ,] )({may}(?: (?:(?:de|del|la|los|y) )*{may})*)", frase)]
+    pais = cfg["pais"]["nombre"]
+    nombres = [re.sub(rf"\s+(?:de |del )?{pais}$", "", n) for n in nombres if norm(n) != norm(pais)]
+    nombres = [n for n in dict.fromkeys(nombres) if len(n) > 3 and norm(n) not in norm(base)]
+    nombres = sorted(nombres, key=lambda n: -len(n.split()))[:2]
+    anio = re.search(r"\b1[5-9]\d\d\b|\b20\d\d\b", frase)
+    partes = [f'"{n}"' for n in nombres] or [f'"{base}"']
+    if len(nombres) == 1 and len(nombres[0].split()) == 1:
+        partes.append(f'"{base}"')
+    return " ".join(partes + ([anio[0]] if anio else []))
+
+
+def busquedas(cfg, titulo, frase):
+    t = f'{tema(cfg, titulo, frase)} {cfg["pais"]["nombre"]}'
+    fecha = re.search(rf"\b\d{{1,2}} de (?:{MESES}) de \d{{4}}\b", frase, re.I)
+    web = re.sub(r" \d{4}(?= )", f' "{fecha[0]}"', t, count=1) if fecha else t
+    return [{"sitio": s, "url": u + urlencode({"q": q})} for s, u, q in (
+        ("Web", "https://www.google.com/search?", web),
+        ("Libros", "https://www.google.com/search?tbm=bks&", t),
+        ("Académico", "https://scholar.google.com/scholar?", t),
+        ("SciELO", "https://search.scielo.org/?", t.replace('"', "")),
+        ("Prensa", "https://news.google.com/search?hl=es-419&", t))]
 
 
 # ---------- cola de tarjetas ----------
@@ -407,12 +454,14 @@ def cola_citas(red, cfg, estado, previas, lug, hoy):
             if not fr:
                 continue
             ident = f"cita:{cand[t]['pageid']}"
-            fue = viejas.get(ident, {}).get("fuentes") if viejas.get(ident) else None
+            v = viejas.get(ident, {})
+            fue = v.get("fuentes") if v.get("regla") == 2 and v.get("frase") == fr[0]["frase"] else None
             total = len(patron.findall(rev[0]["slots"]["main"]["content"]))
             anotar(estado, ident, t, hoy, total)
             cola.append({"id": ident, "tipo": "cita", "titulo": t, "zona": cand[t]["zona"],
-                         "visitas": visitas(cand[t]), "editar": url_editar(cfg, t), **fr[0], "total": total,
-                         "fuentes": fuentes(red, cfg, t, fr[0]["frase"]) if fue is None else fue, "busquedas": busquedas(cfg, t)})
+                         "visitas": visitas(cand[t]), "editar": url_editar(cfg, t, fr[0]["n_seccion"]),
+                         "ver": url_frase(cfg, t, fr[0]["frase"]), "regla": 2, **fr[0], "total": total,
+                         "fuentes": fuentes(red, cfg, t, fr[0]["frase"]) if fue is None else fue, "busquedas": busquedas(cfg, t, fr[0]["frase"])})
     return cola
 
 
@@ -505,7 +554,7 @@ def llano(t):
     return re.sub(r"([\\`*_\[\]<>|#])", r"\\\1", re.sub(r"\s+", " ", str(t or "")))
 
 
-ROTULO = {"propia": "Foto de CLISI para este artículo", "foto": "Falta una foto", "cita": "Falta una cita", "lugar": "¿Qué lugar es este?"}
+ROTULO = {"propia": "Foto de CLISI para este artículo", "foto": "Falta una foto", "cita": "Frase de Wikipedia sin fuente", "lugar": "¿Qué lugar es este?"}
 
 
 def las_de_hoy(cfg, cola, hoy):
@@ -535,7 +584,11 @@ def pagina_del_dia(cfg, dia, met, avisos, hoy):
                 out += [f'<img src="{html.escape(f["mini"])}" width="320" alt="">', "", f"{VIAS[f['via']]}.{duda} [Ver en Commons]({f['pagina']}) · {llano(f['autor'])} · {llano(f['licencia'])}", "",
                         "```", f["archivo"], "```", ""]
         else:
-            out += [f"Sección «{llano(c['seccion'])}»:", "", "> " + llano(c["frase"]), ""]
+            out += [f"Sección «{llano(c['seccion'])}»:", "", "> " + llano(c["frase"]), "",
+                    f"1. [Ver la frase en el artículo]({c.get('ver', c['editar'])})", "2. Busca una fuente que diga lo mismo",
+                    "3. Añade la cita y borra el aviso «cita requerida»", ""]
+            if c.get("con_ref"):
+                out += ["**Ya hay una referencia al lado:** comprueba si basta con quitar el aviso.", ""]
             if c["fuentes"]:
                 out += ["Posibles fuentes (confirma que respaldan la frase):", ""]
                 out += [f"- [{llano(x['titulo'])}]({x['url']}) {x['anio'] or ''}" for x in c["fuentes"]] + [""]

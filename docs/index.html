@@ -54,6 +54,12 @@ td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums
 .barra i{display:block;height:100%;background:var(--cielo)}
 #deshacer{position:fixed;left:50%;transform:translateX(-50%);bottom:18px;background:var(--mar);color:#fff;border-radius:12px;padding:6px 6px 6px 16px;display:flex;align-items:center;gap:12px;width:min(92vw,420px);justify-content:space-between;font-size:15px}
 #deshacer[hidden]{display:none}
+ol.guia{list-style:none;margin:0;padding:0;counter-reset:g}
+ol.guia>li{counter-increment:g;position:relative;padding:0 0 14px 38px}
+ol.guia>li::before{content:counter(g);position:absolute;left:0;top:0;width:26px;height:26px;border-radius:50%;background:var(--velo);color:var(--mar);font-weight:700;font-size:14px;display:grid;place-items:center}
+ol.guia>li>p{margin:0 0 8px}
+ol.guia ul{margin-top:6px}
+.boton.claro{background:#fff;color:var(--mar);border-color:var(--raya)}
 footer{font-size:13px;color:var(--gris);padding-top:26px;padding-bottom:90px}
 </style>
 </head>
@@ -114,13 +120,13 @@ async function copia(b,t){
 }
 const VIA={propia:"Foto de Digitaliza Tu Ciudad",wikidata:"Foto que ya usa Wikidata para este lugar",categoria:"De la categoría del lugar en Commons",cerca:"Tomada a menos de 150 m"};
 
-const ROTULO={propia:"Foto de CLISI para este artículo",foto:"Falta una foto",cita:"Falta una cita",lugar:"¿Qué lugar es este?"};
+const ROTULO={propia:"Foto de CLISI para este artículo",foto:"Falta una foto",cita:"Esta frase de Wikipedia no tiene fuente",lugar:"¿Qué lugar es este?"};
 function tarjeta(c){
   const abierta=mem.dia.abiertas.includes(c.id), a=el("article",{class:abierta?"lista":null}), cu=el("div",{class:"cuerpo"});
   const edita=el("a",{class:"boton",href:web(c.editar),target:"_blank",rel:"noopener",on:()=>{if(!abierta){mem.dia.abiertas.push(c.id);guarda();setTimeout(pinta,300)}}},(abierta?"Volver a abrir ":"Abrir ")+(c.tipo==="lugar"?"en Commons":"el editor"));
   cu.append(el("p",{class:"tipo"},ROTULO[c.tipo]+(c.zona?" · "+c.zona:"")),el("h3",{},c.titulo));
-  if(c.tiene)cu.append(el("p",{},c.tiene===1?"El artículo ya tiene una foto: añade la tuya solo si muestra algo distinto.":`El artículo ya tiene ${c.tiene} fotos: añade la tuya solo si muestra algo distinto.`));
-  if(c.tipo==="lugar")pon2(cu,el("p",{},"Si lo reconoces, escribe el lugar en la descripción de Commons. Mañana el bot le buscará artículo."),c.mapa?el("p",{},el("a",{href:web(c.mapa),target:"_blank",rel:"noopener"},"Ver el punto en el mapa")):null);
+  const paso=(t,...h)=>el("li",{},el("p",{},t),...h), sale=(u,t,k)=>el("a",{class:"boton"+(k||""),href:web(u),target:"_blank",rel:"noopener"},t);
+  let guia;
   if(c.tipo!=="cita"){
     let f=c.fotos[0];
     const img=el("img",{class:"foto",alt:"",loading:"lazy"}),pie=el("p",{class:"menor"}),
@@ -130,14 +136,27 @@ function tarjeta(c){
       b.textContent="Copiar el nombre de la foto";minis.querySelectorAll("button").forEach((m,i)=>m.setAttribute("aria-pressed",c.fotos[i]===x))};
     const minis=el("div",{class:"minis"},...(c.fotos.length>1?c.fotos.map((x,i)=>el("button",{"aria-label":"Foto "+(i+1),on:()=>pon(x)},el("img",{src:web(x.mini),alt:""}))):[]));
     if(c.fotos.length<2)minis.hidden=true;
-    pon(f);a.append(img);cu.append(minis,pie);if(c.tipo!=="lugar")cu.append(b);
+    pon(f);a.append(img);
+    if(c.tipo==="lugar"){
+      pon2(cu,pie);
+      guia=[paso("Mira la foto. ¿Reconoces el lugar?",c.mapa?sale(c.mapa,"Ver el punto en el mapa"," claro"):null),
+        paso("Escribe qué lugar es en la descripción y publica. Mañana el bot le buscará artículo.",edita)];
+    }else{
+      if(c.tiene)cu.append(el("p",{},c.tiene===1?"El artículo ya tiene una foto: añade esta solo si muestra algo distinto.":`El artículo ya tiene ${c.tiene} fotos: añade esta solo si muestra algo distinto.`));
+      guia=[paso(c.fotos.length>1?"Elige la foto y comprueba que sea lo que dice el título.":"Comprueba que la foto sea lo que dice el título.",minis,pie),
+        paso("Copia su nombre.",b),
+        paso("En el editor, usa Insertar › Imágenes y multimedia, pega el nombre y escribe un pie de foto.",edita)];
+    }
   }else{
-    cu.append(el("p",{class:"menor"},`Sección «${c.seccion}»`+(c.total>1?` · ${c.total} avisos en el artículo`:"")),el("blockquote",{},c.frase));
-    if(c.fuentes.length)cu.append(el("p",{class:"menor"},"Posibles fuentes. Ábrelas y confirma que respaldan la frase:"),
-      el("ul",{},...c.fuentes.map(f=>el("li",{},el("a",{href:web(f.url),target:"_blank",rel:"noopener"},f.titulo),[f.medio,f.anio].filter(Boolean).length?` (${[f.medio,f.anio].filter(Boolean).join(", ")})`:""))));
-    cu.append(el("p",{class:"menor",style:"margin-bottom:0"},"Buscar en:"),el("div",{class:"enlaces"},...c.busquedas.map(s=>el("a",{href:web(s.url),target:"_blank",rel:"noopener"},s.sitio))));
+    cu.append(el("blockquote",{},c.frase));
+    if(c.con_ref)cu.append(el("p",{class:"nota"},"Ya hay una referencia al lado de la frase: comprueba si basta con quitar el aviso."));
+    guia=[paso(`Mírala en el artículo, sección «${c.seccion}».`,c.ver?sale(c.ver,"Ver la frase en el artículo"," claro"):null),
+      paso("Busca una fuente que diga lo mismo.",
+        c.fuentes.length?el("ul",{},...c.fuentes.map(f=>el("li",{},el("a",{href:web(f.url),target:"_blank",rel:"noopener"},f.titulo),[f.medio,f.anio].filter(Boolean).length?` (${[f.medio,f.anio].filter(Boolean).join(", ")})`:""))):null,
+        el("div",{class:"enlaces",style:"margin:0"},...c.busquedas.map(s=>el("a",{href:web(s.url),target:"_blank",rel:"noopener"},s.sitio)))),
+      paso("En el editor, añade la cita y borra el aviso «cita requerida». Si la fuente dice otra cosa, corrige la frase.",edita)];
   }
-  pon2(cu,edita,el("div",{class:"dos"},el("button",{on:()=>quita(c,"despues")},"Después"),el("button",{on:()=>quita(c,"descartar")},"Descartar")),
+  pon2(cu,el("ol",{class:"guia"},...guia),el("div",{class:"dos",style:"margin-top:0"},el("button",{on:()=>quita(c,"despues")},"Después"),el("button",{on:()=>quita(c,"descartar")},"Descartar")),
     c.visitas==null?null:el("p",{class:"menor",style:"margin:10px 0 0"},`${num(c.visitas)} visitas en 30 días`));
   a.append(cu);return a;
 }
