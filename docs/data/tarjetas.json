@@ -14,46 +14,6 @@
  "hechas": [],
  "tarjetas": [
   {
-   "id": "foto:5464410",
-   "tipo": "foto",
-   "titulo": "Palmarito (Mérida)",
-   "zona": "Mérida",
-   "visitas": 236,
-   "editar": "https://es.wikipedia.org/wiki/Palmarito_(M%C3%A9rida)?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Palmarito, Quebradillas PR.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Palmarito%2C_Quebradillas_PR.jpg/960px-Palmarito%2C_Quebradillas_PR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Palmarito,_Quebradillas_PR.jpg",
-     "autor": "Guzqueb",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Los mejores atardeceres, solo en Palmarito!",
-     "via": "categoria",
-     "segura": false
-    },
-    {
-     "archivo": "Playa de Palmarito Estado Mérida Venezuela (cropped).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg/960px-Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_(cropped).jpg",
-     "autor": "Galahad",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
-     "via": "categoria",
-     "segura": true
-    },
-    {
-     "archivo": "Sunset at Palmarito.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sunset_at_Palmarito.jpg/960px-Sunset_at_Palmarito.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Sunset_at_Palmarito.jpg",
-     "autor": "Galahad",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
-     "via": "categoria",
-     "segura": true
-    }
-   ]
-  },
-  {
    "id": "cita:38464",
    "tipo": "cita",
    "titulo": "Valencia (Venezuela)",

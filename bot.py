@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.1.1-beta"
+VERSION = "0.1.2-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
@@ -46,9 +46,9 @@ class Red:
                     except ValueError:
                         raise ErrorApi(f"{url}: la respuesta no es JSON")
                     if isinstance(d, dict) and d.get("error"):
-                        if d["error"].get("code") not in ("maxlag", "ratelimited"):
+                        if d["error"].get("code") not in ("maxlag", "ratelimited") and "busy" not in str(d["error"]):
                             raise ErrorApi(f"{url}: {d['error'].get('info', d['error'])}")
-                        fallo = d["error"]["code"]
+                        fallo = d["error"].get("code", "ocupado")
                     else:
                         return d
                 elif r.status_code == 429 or r.status_code >= 500:
@@ -191,7 +191,7 @@ def detalle_fotos(red, nombres):
         if ii.get("mime") not in ("image/jpeg", "image/png", "image/webp", "image/tiff") or ii.get("width", 0) < 800:
             continue
         m = ii.get("extmetadata", {})
-        out.append({"archivo": p["title"].split(":", 1)[1], "mini": ii.get("thumburl", ""),
+        out.append({"archivo": p["title"].split(":", 1)[1], "mini": ii.get("thumburl", "").split("?")[0],
                     "pagina": ii.get("descriptionurl", ""),
                     "autor": limpiar_html(m.get("Artist", {}).get("value"))[:80],
                     "licencia": m.get("LicenseShortName", {}).get("value", ""),
@@ -236,6 +236,7 @@ def elegir_foto(red, cfg, titulo, lugar):
         f["via"], f["segura"] = via, via == "wikidata" or (d is not None and d < 2)
         f.pop("punto")
         opciones.append(f)
+    opciones.sort(key=lambda f: (f["via"] != "propia", not f["segura"]))
     return opciones[:3]
 
 
@@ -353,7 +354,7 @@ def cola_fotos(red, cfg, estado, previas, lug, hoy, avisos):
     faltan = {t: p for t, p in pgs.items() if t in lug and not excluido(cfg, t, p) and not tiene_foto(p)}
     orden = sorted(faltan, key=lambda t: -visitas(faltan[t]))
     viejas = {c["id"]: c for c in previas if c["tipo"] == "foto"}
-    cola, revisados = [], 0
+    cola, revisados, seguidos = [], 0, 0
     for t in orden:
         if len(cola) >= cfg["en_cola"]["foto"]:
             break
@@ -372,9 +373,12 @@ def cola_fotos(red, cfg, estado, previas, lug, hoy, avisos):
         try:
             op = elegir_foto(red, cfg, t, lug[t])
         except ErrorApi as e:
-            avisos.append(f"Búsqueda de fotos interrumpida: {e}")
-            revisados = cfg["articulos_por_corrida"]
+            seguidos += 1  # un tropiezo se salta; tres seguidos cortan la busqueda
+            if seguidos == 3:
+                avisos.append(f"Búsqueda de fotos interrumpida: {e}")
+                revisados = cfg["articulos_por_corrida"]
             continue
+        seguidos = 0
         if not op:
             estado["sin_foto"][ident] = hoy.isoformat()
             continue

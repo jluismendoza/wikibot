@@ -104,6 +104,18 @@ class Pruebas(unittest.TestCase):
     def test_descanso(self):
         self.corre(); self.assertEqual(self.ids(self.corre(25)), []); self.assertIn("foto:1", self.ids(self.corre(120)))
 
+    def test_reintenta_si_esta_ocupado(self):
+        class S:
+            n = 0
+            def get(s, url, params, timeout):
+                s.n += 1
+                d = {"error": {"code": "x", "info": "Search is currently too busy."}} if s.n == 1 else {"query": {"ok": 1}}
+                return type("R", (), {"status_code": 200, "json": lambda _: d, "headers": {}})()
+        r = bot.Red("a@b.c", 0); r.s = S()
+        dormir, bot.time.sleep = bot.time.sleep, lambda s: None
+        try: self.assertEqual(next(r.wiki("h"))["ok"], 1)
+        finally: bot.time.sleep = dormir
+
     def test_paginacion_y_error(self):
         class S:
             n = 0
