@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.2.0-beta"
+VERSION = "0.2.1-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
@@ -194,7 +194,7 @@ def detalle_fotos(red, nombres):
     por = {norm(t): p for t, p in pgs.items()}
     out = []
     for n in nombres:
-        p = por.get(norm("File:" + n))
+        p = pgs.get("File:" + n) or por.get(norm("File:" + n))
         if not p or not p.get("imageinfo") or NO_ES_FOTO.search(n):
             continue
         ii, co = p["imageinfo"][0], p.get("coordinates")

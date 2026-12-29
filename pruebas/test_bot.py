@@ -17,7 +17,7 @@ class Falsa(bot.Red):
         self.pausa = 0
         self.caida = set()
         self.contribs, self.commons = [], []
-        self.propias = {"Digitaliza Cabudare 1.jpg": "Vista de la Iglesia Tres", "Digitaliza Cabudare 2.jpg": "Digitaliza Cabudare 2025"}
+        self.propias = {"Digitaliza Cabudare 1.jpg": "Vista de la Iglesia Tres", "Digitaliza Cabudaré 1.jpg": "Vista de la Iglesia Tres", "Digitaliza Cabudare 2.jpg": "Digitaliza Cabudare 2025"}
         self.arts = {
             "Plaza Uno": {"pageid": 1, "v": 90, "images": ["Archivo:Mapa de Lara.png"], "txt": ""},
             "Plaza Dos": {"pageid": 2, "v": 50, "images": ["Archivo:Plaza.jpg"], "txt": ""},

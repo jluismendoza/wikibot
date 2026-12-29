@@ -116,12 +116,12 @@ def opciones(red, cfg, lista):
         elegidas.append((g, n))
         if len(elegidas) == 3:
             break
-    det = {bot.norm(f["archivo"]): f for f in bot.detalle_fotos(red, [n for _, n in elegidas])}
+    det = {f["archivo"]: f for f in bot.detalle_fotos(red, [n for _, n in elegidas])}
     out = []
     for g, n in elegidas:
-        f = det.get(bot.norm(n))
+        f = det.get(n)
         if f:
-            f.pop("punto")
+            f.pop("punto", None)
             out.append({**f, "via": "propia", "segura": g == -2})
     return out
 
@@ -159,11 +159,11 @@ def cola_lugares(red, cfg, estado, previas, fotos, sin, hoy):
     viejas = {c["id"]: c for c in previas if c["tipo"] == "lugar"}
     libres = [n for n in sorted(sin, key=ident) if bot.disponible(estado, cfg, ident(n), hoy)][:cfg["en_cola"]["lugar"]]
     nuevas = [n for n in libres if ident(n) not in viejas]
-    det = {bot.norm(f["archivo"]): f for f in bot.detalle_fotos(red, nuevas)} if nuevas else {}
+    det = {f["archivo"]: f for f in bot.detalle_fotos(red, nuevas)} if nuevas else {}
     cola = []
     for n in libres:
         i = ident(n)
-        f = viejas[i]["fotos"][0] if i in viejas else det.get(bot.norm(n))
+        f = viejas[i]["fotos"][0] if i in viejas else det.get(n)
         if not f:
             continue
         f.pop("punto", None)
