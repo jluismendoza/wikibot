@@ -233,7 +233,7 @@ def elegir_foto(red, cfg, titulo, lugar):
         d = km(f["punto"], lugar["punto"]) if f["punto"] and lugar["punto"] else None
         if d is not None and d > 10:
             continue  # mismo nombre, otra ciudad
-        f["via"], f["segura"] = via, via == "wikidata" or (d is not None and d < 2)
+        f["via"], f["segura"] = via, via == "wikidata" or (via != "cerca" and d is not None and d < 2)
         f.pop("punto")
         opciones.append(f)
     opciones.sort(key=lambda f: (f["via"] != "propia", not f["segura"]))

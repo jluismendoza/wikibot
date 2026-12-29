@@ -177,7 +177,7 @@
      "licencia": "CC0",
      "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
      "via": "cerca",
-     "segura": true
+     "segura": false
     }
    ]
   },
@@ -457,7 +457,7 @@
      "licencia": "CC BY-SA 3.0",
      "describe": "El viejo Barquisimeto lleno de vida y recuerdos. Lara.",
      "via": "cerca",
-     "segura": true
+     "segura": false
     },
     {
      "archivo": "En Línea.JPG",
@@ -467,7 +467,7 @@
      "licencia": "CC BY-SA 3.0",
      "describe": "Calles del centro de Barquisimeto, Lara.",
      "via": "cerca",
-     "segura": true
+     "segura": false
     },
     {
      "archivo": "Techos de Lara.JPG",
@@ -477,7 +477,7 @@
      "licencia": "CC BY-SA 3.0",
      "describe": "En el Centro de la ciudad de Barquisimeto, Lara.",
      "via": "cerca",
-     "segura": true
+     "segura": false
     }
    ]
   },
