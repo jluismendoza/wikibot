@@ -3,15 +3,17 @@
   "generado": "2027-01-05T05:20-04:00",
   "nombre": "Baquiano",
   "por_dia": {
-   "foto": 3,
-   "cita": 2
+   "propia": 2,
+   "foto": 1,
+   "cita": 1,
+   "lugar": 1
   },
   "avisos": [],
   "hechas": [],
   "tarjetas": [
    {
-    "id": "foto:1",
-    "tipo": "foto",
+    "id": "propia:1",
+    "tipo": "propia",
     "titulo": "Plaza de Ejemplo",
     "zona": "Lara",
     "visitas": 1240,
@@ -34,7 +36,73 @@
       "autor": "Autoría de ejemplo",
       "licencia": "CC BY-SA 4.0",
       "describe": "Imagen de ejemplo",
-      "via": "categoria",
+      "via": "propia",
+      "segura": true
+     }
+    ],
+    "tiene": 1,
+    "hay": 12
+   },
+   {
+    "id": "propia:2",
+    "tipo": "propia",
+    "titulo": "Puente Ficticio",
+    "zona": "Mérida",
+    "visitas": 230,
+    "editar": "https://es.wikipedia.org/",
+    "fotos": [
+     {
+      "archivo": "Puente Ficticio.jpg",
+      "mini": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20fill%3D%22%23e4eaf5%22/%3E%3Cpath%20d%3D%22M0%20300L150%20180%20280%20270%20420%20140%20600%20280V400H0z%22%20fill%3D%22%239db0d6%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2270%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20fill%3D%22%2318336c%22%20text-anchor%3D%22middle%22%3EFoto%20de%20ejemplo%3C/text%3E%3C/svg%3E",
+      "pagina": "https://commons.wikimedia.org/",
+      "autor": "Autoría de ejemplo",
+      "licencia": "CC BY-SA 4.0",
+      "describe": "Imagen de ejemplo",
+      "via": "propia",
+      "segura": false
+     }
+    ],
+    "tiene": 0,
+    "hay": 4
+   },
+   {
+    "id": "lugar:1",
+    "tipo": "lugar",
+    "titulo": "Digitaliza Ejemplo 2027",
+    "zona": "Carabobo",
+    "visitas": null,
+    "editar": "https://commons.wikimedia.org/",
+    "mapa": "https://www.openstreetmap.org/",
+    "fotos": [
+     {
+      "archivo": "Puente Ficticio.jpg",
+      "mini": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20fill%3D%22%23e4eaf5%22/%3E%3Cpath%20d%3D%22M0%20300L150%20180%20280%20270%20420%20140%20600%20280V400H0z%22%20fill%3D%22%239db0d6%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2270%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20fill%3D%22%2318336c%22%20text-anchor%3D%22middle%22%3EFoto%20de%20ejemplo%3C/text%3E%3C/svg%3E",
+      "pagina": "https://commons.wikimedia.org/",
+      "autor": "Autoría de ejemplo",
+      "licencia": "CC BY-SA 4.0",
+      "describe": "Imagen de ejemplo",
+      "via": "propia",
+      "segura": false
+     }
+    ]
+   },
+   {
+    "id": "lugar:2",
+    "tipo": "lugar",
+    "titulo": "Digitaliza Ejemplo 2027",
+    "zona": "Mérida",
+    "visitas": null,
+    "editar": "https://commons.wikimedia.org/",
+    "mapa": null,
+    "fotos": [
+     {
+      "archivo": "Plaza de Ejemplo 01.jpg",
+      "mini": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20fill%3D%22%23cfeef6%22/%3E%3Cpath%20d%3D%22M0%20300L150%20180%20280%20270%20420%20140%20600%20280V400H0z%22%20fill%3D%22%237fc9dc%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2270%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20fill%3D%22%2318336c%22%20text-anchor%3D%22middle%22%3EFoto%20de%20ejemplo%3C/text%3E%3C/svg%3E",
+      "pagina": "https://commons.wikimedia.org/",
+      "autor": "Autoría de ejemplo",
+      "licencia": "CC BY-SA 4.0",
+      "describe": "Imagen de ejemplo",
+      "via": "propia",
       "segura": true
      }
     ]
@@ -76,26 +144,6 @@
       "describe": "Imagen de ejemplo",
       "via": "wikidata",
       "segura": true
-     }
-    ]
-   },
-   {
-    "id": "foto:4",
-    "tipo": "foto",
-    "titulo": "Puente Ficticio",
-    "zona": "Mérida",
-    "visitas": 230,
-    "editar": "https://es.wikipedia.org/",
-    "fotos": [
-     {
-      "archivo": "Puente Ficticio.jpg",
-      "mini": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20fill%3D%22%23e4eaf5%22/%3E%3Cpath%20d%3D%22M0%20300L150%20180%20280%20270%20420%20140%20600%20280V400H0z%22%20fill%3D%22%239db0d6%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2270%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20fill%3D%22%2318336c%22%20text-anchor%3D%22middle%22%3EFoto%20de%20ejemplo%3C/text%3E%3C/svg%3E",
-      "pagina": "https://commons.wikimedia.org/",
-      "autor": "Autoría de ejemplo",
-      "licencia": "CC BY-SA 4.0",
-      "describe": "Imagen de ejemplo",
-      "via": "propia",
-      "segura": false
      }
     ]
    },
@@ -179,7 +227,9 @@
    "fotos_total": 1000,
    "fotos_en_uso": 40,
    "articulos": 35,
-   "visitas_30d": 12500
+   "visitas_30d": 12500,
+   "propias_puestas": 9,
+   "lugares": 6
   },
   "semanas": [
    {

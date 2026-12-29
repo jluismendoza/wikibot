@@ -2,12 +2,12 @@
 # Baquiano - propone aportes sobre un pais en Wikipedia. Solo lee: nunca edita.
 # Copyright (C) 2026 Centro Latinoamericano de Investigaciones sobre Internet (CLISI)
 # Licencia AGPL-3.0-only con condicion adicional de atribucion (ver AVISO.md).
-import html, json, math, re, sys, time, unicodedata
+import html, json, math, os, re, sys, time, unicodedata
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.1.2-beta"
+VERSION = "0.2.0-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
@@ -118,8 +118,18 @@ def limpiar_html(t):
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", t or "")).strip()
 
 
+def fotos_en(pg):
+    return sorted({i["title"].split(":", 1)[1] for i in pg.get("images", [])
+                   if RASTER.search(i["title"]) and not NO_ES_FOTO.search(i["title"])})
+
+
 def tiene_foto(pg):
-    return any(RASTER.search(i["title"]) and not NO_ES_FOTO.search(i["title"]) for i in pg.get("images", []))
+    return bool(fotos_en(pg))
+
+
+def fichas(red, cfg, titulos):
+    return paginas(red, cfg["wiki"], titulos, prop="images|categories|pageprops|pageviews", imlimit="max",
+                   cllimit="max", ppprop="disambiguation", pvipdays=30)
 
 
 def visitas(pg):
@@ -200,17 +210,9 @@ def detalle_fotos(red, nombres):
     return out
 
 
-def buscar_commons(red, consulta, n=5):
-    q = next(red.wiki(COMMONS, list="search", srsearch=consulta, srnamespace=6, srlimit=n, srprop=""))
-    return [x["title"].split(":", 1)[1] for x in q.get("search", [])]
-
-
 def elegir_foto(red, cfg, titulo, lugar):
     """Hasta 3 opciones, de la mas fiable a la menos fiable."""
-    base = re.sub(r"\s*\(.*?\)", "", titulo).strip()
-    entre = " ".join(re.findall(r"\((.*?)\)", titulo))
-    busq = f'"{base}" {entre}'.strip()
-    vias = [("propia", buscar_commons(red, f'{busq} deepcat:"{cfg["commons_prioridad"]}"'))]
+    vias = []
     if lugar["p18"]:
         vias.append(("wikidata", [lugar["p18"]]))
     if lugar["cat"]:
@@ -348,10 +350,8 @@ def anotar(estado, ident, titulo, hoy, avisos_cita=None):
     estado["ofrecidas"].setdefault(ident, {"titulo": titulo, "desde": hoy.isoformat(), "avisos": avisos_cita})
 
 
-def cola_fotos(red, cfg, estado, previas, lug, hoy, avisos):
-    pgs = paginas(red, cfg["wiki"], lug, prop="images|categories|pageprops|pageviews", imlimit="max",
-                  cllimit="max", ppprop="disambiguation", pvipdays=30)
-    faltan = {t: p for t, p in pgs.items() if t in lug and not excluido(cfg, t, p) and not tiene_foto(p)}
+def cola_fotos(red, cfg, estado, previas, lug, pgs, salvo, hoy, avisos):
+    faltan = {t: p for t, p in pgs.items() if t in lug and t not in salvo and not excluido(cfg, t, p) and not tiene_foto(p)}
     orden = sorted(faltan, key=lambda t: -visitas(faltan[t]))
     viejas = {c["id"]: c for c in previas if c["tipo"] == "foto"}
     cola, revisados, seguidos = [], 0, 0
@@ -386,8 +386,6 @@ def cola_fotos(red, cfg, estado, previas, lug, hoy, avisos):
         anotar(estado, ident, t, hoy)
         cola.append({"id": ident, "tipo": "foto", "titulo": t, "zona": lug[t]["zona"],
                      "visitas": visitas(faltan[t]), "editar": url_editar(cfg, t), "fotos": op})
-    # primero lo que tiene fotos propias; dentro de cada grupo, por visitas
-    cola.sort(key=lambda c: (c["fotos"][0]["via"] != "propia", -c["visitas"]))
     return cola
 
 
@@ -419,17 +417,31 @@ def cola_citas(red, cfg, estado, previas, lug, hoy):
 
 
 # ---------- comprobacion y metricas ----------
-def comprobar(red, cfg, estado, hoy):
+def ediciones_commons(red, cfg, estado):
+    """Fotos que el usuario edito en Commons desde el inicio, con la ultima fecha."""
+    out = {}
+    for q in red.wiki(COMMONS, list="usercontribs", ucuser=cfg["usuario"], ucnamespace=6, uclimit="max",
+                      ucstart=estado["inicio"] + "T04:00:00Z", ucdir="newer", ucprop="title|timestamp"):
+        for c in q.get("usercontribs", []):
+            out[c["title"].split(":", 1)[1]] = c["timestamp"][:10]
+    return out
+
+
+def comprobar(red, cfg, estado, hoy, propias=(), editadas=None):
     """Lee el historial publico del usuario y confirma que aportes quedaron."""
     contribs = []
     for q in red.wiki(cfg["wiki"], list="usercontribs", ucuser=cfg["usuario"], ucnamespace=0, uclimit="max",
                       ucstart=estado["inicio"] + "T04:00:00Z", ucdir="newer", ucprop="title|timestamp|tags|ids"):
         contribs += q.get("usercontribs", [])
     ultima = {}
+    for i, o in estado["ofrecidas"].items():
+        if i.startswith("lugar:") and not o.get("hecha") and (editadas or {}).get(o["titulo"], "") >= o["desde"]:
+            o["hecha"] = hoy.isoformat()
+    propias = {norm(x) for x in propias}
     for c in contribs:
         ultima[c["title"]] = max(c["timestamp"][:10], ultima.get(c["title"], ""))
     pend = {i: o for i, o in estado["ofrecidas"].items()
-            if not o.get("hecha") and ultima.get(o["titulo"], "") >= o["desde"]}
+            if not i.startswith("lugar:") and not o.get("hecha") and ultima.get(o["titulo"], "") >= o["desde"]}
     if pend:
         tits = {o["titulo"] for o in pend.values()}
         img = paginas(red, cfg["wiki"], tits, prop="images", imlimit="max")
@@ -438,6 +450,8 @@ def comprobar(red, cfg, estado, hoy):
         for i, o in pend.items():
             if i.startswith("foto:"):
                 ok = tiene_foto(img.get(o["titulo"], {}))
+            elif i.startswith("propia:"):
+                ok = any(norm(x) in propias for x in fotos_en(img.get(o["titulo"], {})))
             else:
                 rev = txt.get(o["titulo"], {}).get("revisions")
                 ok = bool(rev) and len(patron.findall(rev[0]["slots"]["main"]["content"])) < (o.get("avisos") or 0)
@@ -449,7 +463,9 @@ def comprobar(red, cfg, estado, hoy):
         raise ErrorApi(f"El usuario «{cfg['usuario']}» no existe en {cfg['wiki']}")
     hechas = [i for i, o in estado["ofrecidas"].items() if o.get("hecha")]
     return {"ediciones": u["editcount"], "desde_inicio": len(contribs), "revertidas": rev,
-            "fotos_puestas": sum(i.startswith("foto:") for i in hechas),
+            "fotos_puestas": sum(i.startswith(("foto:", "propia:")) for i in hechas),
+            "propias_puestas": sum(i.startswith("propia:") for i in hechas),
+            "lugares": sum(i.startswith("lugar:") for i in hechas),
             "citas_puestas": sum(i.startswith("cita:") for i in hechas)}
 
 
@@ -489,20 +505,31 @@ def llano(t):
     return re.sub(r"([\\`*_\[\]<>|#])", r"\\\1", re.sub(r"\s+", " ", str(t or "")))
 
 
-def pagina_del_dia(cfg, cola, met, avisos, hoy):
-    """Tarjetas de hoy; cada dia avanza en la cola para no repetir."""
+ROTULO = {"propia": "Foto de CLISI para este artículo", "foto": "Falta una foto", "cita": "Falta una cita", "lugar": "¿Qué lugar es este?"}
+
+
+def las_de_hoy(cfg, cola, hoy):
+    """Cada dia avanza en la cola para no repetir."""
     dia = []
     for tipo, n in cfg["tarjetas_por_dia"].items():
         cs = [c for c in cola if c["tipo"] == tipo]
         ini = hoy.toordinal() * n % len(cs) if cs else 0
         dia += (cs[ini:] + cs[:ini])[:n]
+    return dia
+
+
+def pagina_del_dia(cfg, dia, met, avisos, hoy):
     out = [f"# Aportes del {hoy:%d/%m/%Y}", ""]
     if not dia:
         out += ["Hoy no hay tarjetas.", ""]
     for i, c in enumerate(dia, 1):
         out += [f"## {i}. {llano(c['titulo'])}", "",
-                f"{'Falta una foto' if c['tipo'] == 'foto' else 'Falta una cita'} · {llano(c['zona'])} · {c['visitas']} visitas en 30 días", ""]
-        if c["tipo"] == "foto":
+                f"{ROTULO[c['tipo']]} · {llano(c['zona'])}" + (f" · {c['visitas']} visitas en 30 días" if c["visitas"] is not None else ""), ""]
+        if c.get("tiene"):
+            out += [f"El artículo ya tiene {c['tiene']} foto(s): añade la tuya solo si muestra algo distinto.", ""]
+        if c["tipo"] == "lugar":
+            out += ["Si lo reconoces, escribe el lugar en la descripción de Commons." + (f" [Ver el punto en el mapa]({c['mapa']})" if c["mapa"] else ""), ""]
+        if c["tipo"] != "cita":
             for f in c["fotos"]:
                 duda = "" if f["segura"] else " **Comprueba que sea este lugar.**"
                 out += [f'<img src="{html.escape(f["mini"])}" width="320" alt="">', "", f"{VIAS[f['via']]}.{duda} [Ver en Commons]({f['pagina']}) · {llano(f['autor'])} · {llano(f['licencia'])}", "",
@@ -513,12 +540,13 @@ def pagina_del_dia(cfg, cola, met, avisos, hoy):
                 out += ["Posibles fuentes (confirma que respaldan la frase):", ""]
                 out += [f"- [{llano(x['titulo'])}]({x['url']}) {x['anio'] or ''}" for x in c["fuentes"]] + [""]
             out += ["Buscar en: " + " · ".join(f"[{b['sitio']}]({b['url']})" for b in c["busquedas"]), ""]
-        out += [f"**[Abrir el editor]({c['editar']})**", ""]
+        out += [f"**[{'Abrir en Commons' if c['tipo'] == 'lugar' else 'Abrir el editor'}]({c['editar']})**", ""]
     m = met.get("actual")
     if m:
         out += ["## Métricas", "", "| | |", "|---|---:|", f"| Ediciones en Wikipedia | {m['ediciones']} de {met['meta']} |",
                 f"| En artículos desde el inicio, sin revertir | {m['desde_inicio'] - m['revertidas']} de {m['desde_inicio']} |",
-                f"| Fotos añadidas | {m['fotos_puestas']} |", f"| Citas añadidas | {m['citas_puestas']} |"]
+                f"| Fotos añadidas | {m['fotos_puestas']} |", f"| De ellas, de CLISI | {m.get('propias_puestas', 0)} |", f"| Citas añadidas | {m['citas_puestas']} |",
+                f"| Lugares identificados en Commons | {m.get('lugares', 0)} |"]
         if "fotos_en_uso" in m:
             out += [f"| Fotos de CLISI usadas en Wikipedia | {m['fotos_en_uso']} de {m['fotos_total']} |",
                     f"| Visitas en 30 días a artículos con esas fotos | {m['visitas_30d']} |"]
@@ -526,6 +554,32 @@ def pagina_del_dia(cfg, cola, met, avisos, hoy):
     if avisos:
         out += ["## Avisos de la corrida", ""] + ["- " + llano(a) for a in avisos] + [""]
     return "\n".join(out + ["Desarrollado por [CLISI](https://clisi.org)."]) + "\n"
+
+
+# ---------- aviso por Telegram ----------
+def avisar(cfg, dia, hoy, enviar=None):
+    """Mensaje privado con las tarjetas del dia. Sin credenciales no hace nada."""
+    clave, chat = os.environ.get("TELEGRAM_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not (clave and chat and dia):
+        print("Telegram: sin configurar" if dia else "Telegram: hoy no hay tarjetas")
+        return False
+    e = html.escape
+    txt = [f"<b>Aportes a Wikipedia · {hoy:%d/%m}</b>", ""]
+    for c in dia:
+        txt.append(f"• {e(ROTULO[c['tipo']])}: <a href=\"{e(c['editar'])}\">{e(c['titulo'])}</a>")
+    txt += ["", f"<a href=\"{e(cfg['panel'])}\">Abrir el panel</a> · <a href=\"{e(cfg['repositorio'])}/blob/main/HOY.md\">Ver las fotos</a>"]
+    if enviar is None:
+        import requests
+        enviar = requests.post
+    try:
+        r = enviar(f"https://api.telegram.org/bot{clave}/sendMessage", timeout=30, json={
+            "chat_id": chat, "text": "\n".join(txt), "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}})
+        ok = r.status_code == 200
+        print("Telegram: enviado" if ok else f"Telegram: rechazado (HTTP {r.status_code})")
+    except Exception as x:  # nunca mostrar la direccion: contiene la clave
+        ok = False
+        print("Telegram: no se pudo enviar", type(x).__name__)
+    return ok
 
 
 # ---------- programa ----------
@@ -542,6 +596,7 @@ def guardar(nombre, d):
 
 
 def correr(red, cfg, ahora=None):
+    import propias as pr
     ahora = ahora or datetime.now(CARACAS)
     hoy, avisos = ahora.date(), []
     estado = leer("estado.json", {"inicio": hoy.isoformat(), "ofrecidas": {}, "sin_foto": {}})
@@ -555,12 +610,23 @@ def correr(red, cfg, ahora=None):
             avisos.append(f"{nombre}: {type(e).__name__} {e}")
             return si_falla
 
-    act = intenta("Comprobación de ediciones", lambda: comprobar(red, cfg, estado, hoy), None)
+    editadas = intenta("Ediciones en Commons", lambda: ediciones_commons(red, cfg, estado), {})
+    recientes = {n for n, f in editadas.items() if f >= (hoy - timedelta(days=2)).isoformat()}
+    propias = intenta("Inventario de fotos", lambda: pr.leer_inventario(red, cfg, hoy, recientes), None) \
+        or leer("inventario.json", {}).get("fotos", {})
+    act = intenta("Comprobación de ediciones", lambda: comprobar(red, cfg, estado, hoy, propias, editadas), None)
     lug = intenta("Lista de artículos", lambda: lugares(red, cfg, avisos), {})
     vigentes = lambda tipo: [c for c in previas if c["tipo"] == tipo
                              and not estado["ofrecidas"].get(c["id"], {}).get("hecha")]
     # si algo falla se conserva la cola de ayer, nunca se vacia el panel
-    fotos = intenta("Fotos", lambda: cola_fotos(red, cfg, estado, previas, lug, hoy, avisos), None) if lug else None
+    pgs = intenta("Datos de los artículos", lambda: fichas(red, cfg, lug), None) if lug else None
+    mias, sin = (intenta("Fotos propias", lambda: pr.cola_propias(red, cfg, estado, previas, lug, pgs, propias, hoy), None)
+                 if pgs and propias else None) or (None, None)
+    lugs = intenta("Lugares por identificar", lambda: pr.cola_lugares(red, cfg, estado, previas, propias, sin, hoy), None) if sin else None
+    mias = vigentes("propia") if mias is None else mias
+    lugs = (vigentes("lugar") if sin is None else []) if lugs is None else lugs
+    salvo = {c["titulo"] for c in mias}
+    fotos = intenta("Fotos", lambda: cola_fotos(red, cfg, estado, previas, lug, pgs, salvo, hoy, avisos), None) if pgs else None
     citas = intenta("Citas", lambda: cola_citas(red, cfg, estado, previas, lug, hoy), None)
     fotos = vigentes("foto") if fotos is None else fotos
     citas = vigentes("cita") if citas is None else citas
@@ -576,21 +642,25 @@ def correr(red, cfg, ahora=None):
             met["semanas"].append({"fecha": hoy.isoformat(), **met["actual"]})
     met["meta"] = cfg["meta_ediciones"]
 
+    cola = mias + fotos + citas + lugs
+    dia = las_de_hoy(cfg, cola, hoy)
     guardar("estado.json", estado)
     guardar("metricas.json", met)
     guardar("tarjetas.json", {
         "generado": ahora.isoformat(timespec="minutes"), "version": VERSION, "nombre": cfg["nombre"],
         "repositorio": cfg.get("repositorio", ""),
         "usuario": cfg["usuario"], "por_dia": cfg["tarjetas_por_dia"], "avisos": avisos,
-        "hechas": [i for i, o in estado["ofrecidas"].items() if o.get("hecha")], "tarjetas": fotos + citas})
-    (DATOS / "HOY.md").write_text(pagina_del_dia(cfg, fotos + citas, met, avisos, hoy), "utf-8")
-    print(f"{cfg['nombre']} {VERSION}: {len(fotos)} tarjetas de foto, {len(citas)} de cita")
+        "hechas": [i for i, o in estado["ofrecidas"].items() if o.get("hecha")], "hoy": [c["id"] for c in dia], "tarjetas": cola})
+    (DATOS / "HOY.md").write_text(pagina_del_dia(cfg, dia, met, avisos, hoy), "utf-8")
+    print(f"{cfg['nombre']} {VERSION}: {len(mias)} con foto propia, {len(fotos)} sin foto, {len(citas)} de cita, {len(lugs)} por identificar")
     for a in avisos:
         print("AVISO:", a)
-    return 1 if not fotos and not citas else 0
+    avisar(cfg, dia, hoy)
+    return 0 if cola else 1
 
 
 if __name__ == "__main__":
+    sys.modules["bot"] = sys.modules["__main__"]
     c = json.loads((RAIZ / "config.json").read_text("utf-8"))
     DATOS.mkdir(parents=True, exist_ok=True)
     sys.exit(correr(Red(c["contacto"]), c))

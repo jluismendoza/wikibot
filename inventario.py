@@ -22,8 +22,8 @@ def recorrer(red, raiz, niveles=5):
     return vistas, archivos
 
 
-def inventario(red, cfg):
-    cats, archivos = recorrer(red, cfg["commons_prioridad"])
+def datos(red, archivos):
+    """Datos de cada foto; archivos: nombre -> categoria de origen."""
     pgs = bot.paginas(red, bot.COMMONS, ["File:" + a for a in sorted(archivos)], prop="coordinates|categories|imageinfo|globalusage",
                       colimit="max", coprimary="all", cllimit="max", clshow="!hidden", iiprop="extmetadata|mime|size|timestamp|user",
                       iiextmetadatafilter="ImageDescription|GPSLatitude|GPSLongitude|DateTimeOriginal", gulimit="max", guprop="namespace")
@@ -42,7 +42,12 @@ def inventario(red, cfg):
                   "cats": sorted({c["title"].split(":", 1)[1] for c in p.get("categories", [])}),
                   "texto": bot.limpiar_html(m.get("ImageDescription", {}).get("value"))[:300], "sube": ii.get("user", ""),
                   "usada": any(str(g.get("ns")) == "0" and g["wiki"].endswith(".wikipedia.org") for g in p.get("globalusage", []))}
-    return {"categorias": sorted(cats), "fotos": out}
+    return out
+
+
+def inventario(red, cfg):
+    cats, archivos = recorrer(red, cfg["commons_prioridad"])
+    return {"categorias": sorted(cats), "fotos": datos(red, archivos)}
 
 
 if __name__ == "__main__":

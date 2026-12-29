@@ -1,6 +1,6 @@
 {
   "nombre": "Baquiano",
-  "repositorio": "",
+  "repositorio": "https://github.com/jluismendoza/wikibot",
   "usuario": "Jluismendoza",
   "contacto": "info@clisi.org",
   "wiki": "es.wikipedia.org",
@@ -42,12 +42,16 @@
   "commons_prioridad": "Digitaliza Tu Ciudad",
   "commons_metricas": "Centro Latinoamericano de Investigaciones Sobre Internet",
   "tarjetas_por_dia": {
-    "foto": 3,
-    "cita": 2
+    "propia": 2,
+    "foto": 1,
+    "cita": 1,
+    "lugar": 1
   },
   "en_cola": {
+    "propia": 40,
     "foto": 40,
-    "cita": 30
+    "cita": 30,
+    "lugar": 60
   },
   "dias_en_cola": 21,
   "dias_de_descanso": 90,
@@ -64,12 +68,26 @@
   ],
   "excluir_si_contiene": [
     "CLISI",
-    "Grulla Mendoza",
-    "Yacambú (universidad)"
+    "Grulla Mendoza"
   ],
   "plantillas_cita": [
     "cita requerida",
     "citarequerida",
     "demostrar"
+  ],
+  "max_fotos_en_articulo": 2,
+  "panel": "https://jluismendoza.github.io/wikibot/",
+  "ediciones": {
+    "Digitaliza Valencia 2023": "Carabobo",
+    "Digitaliza Maracay 2025": "Aragua",
+    "Digitaliza Cabudare 2025": "Lara",
+    "Digitaliza Mérida 2026": "Mérida",
+    "Digitaliza Naguanagua 2026": "Carabobo"
+  },
+  "palabras_vacias": [
+    "barquisimeto",
+    "Luis Felipe Hernández laimagenhabla",
+    "dejado",
+    "UNY"
   ]
 }

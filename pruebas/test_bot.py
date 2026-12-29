@@ -9,11 +9,15 @@ CFG = json.loads((bot.RAIZ / "config.json").read_text("utf-8"))
 T0 = datetime(2027, 1, 5, 5, 17, tzinfo=bot.CARACAS)  # martes
 
 
+LUGAR = "lugar:" + __import__("hashlib").md5(b"Digitaliza Cabudare 2.jpg").hexdigest()[:12]
+
+
 class Falsa(bot.Red):
     def __init__(self):
         self.pausa = 0
         self.caida = set()
-        self.contribs = []
+        self.contribs, self.commons = [], []
+        self.propias = {"Digitaliza Cabudare 1.jpg": "Vista de la Iglesia Tres", "Digitaliza Cabudare 2.jpg": "Digitaliza Cabudare 2025"}
         self.arts = {
             "Plaza Uno": {"pageid": 1, "v": 90, "images": ["Archivo:Mapa de Lara.png"], "txt": ""},
             "Plaza Dos": {"pageid": 2, "v": 50, "images": ["Archivo:Plaza.jpg"], "txt": ""},
@@ -28,7 +32,7 @@ class Falsa(bot.Red):
     def sparql(self, q):
         if "wikidata" in self.caida: raise bot.ErrorApi("wikidata caida")
         if "wd:Q1 " not in q: return []
-        return [{"item": "x", "t": t, "pt": "Point(-69.3 10.06)"} for t in ("Plaza Uno", "Plaza Dos", "Universidad Yacambú", "Iglesia Tres")]
+        return [{"item": "x", "t": t, "pt": "Point(-69.3 10.06)", **({"img": "http://c/Plaza%20Uno%20vista.jpg"} if t == "Plaza Uno" else {})} for t in ("Plaza Uno", "Plaza Dos", "Universidad Yacambú", "Iglesia Tres")]
 
     def json(self, url, p):
         return {"message": {"items": [{"title": ["Iglesia Tres: un templo levantado por vecinos"], "DOI": "10.1/x", "issued": {"date-parts": [[2001]]}},
@@ -38,10 +42,16 @@ class Falsa(bot.Red):
         if host in self.caida: raise bot.ErrorApi("caida")
         l, pr = p.get("list"), p.get("prop", "")
         if host == bot.COMMONS:
-            if l == "search":
-                yield {"search": [{"title": "File:Plaza Uno vista.jpg"}, {"title": "File:Plaza Uno lejos.jpg"}] if "Plaza Uno" in p["srsearch"] else []}
+            if l == "usercontribs":
+                yield {"usercontribs": self.commons}
+            elif l == "categorymembers" and "file" in p["cmtype"] and "subcat" in p["cmtype"]:
+                yield {"categorymembers": [{"ns": 14, "title": "Category:Digitaliza Cabudare 2025"}] if p["cmtitle"].endswith("Tu Ciudad") else
+                       [{"ns": 6, "title": "File:" + n} for n in self.propias]}
+            elif "globalusage" in pr and not p.get("generator"):
+                yield {"pages": [{"title": t, "categories": [{"title": "Category:Digitaliza Cabudare 2025"}], "imageinfo": [{"width": 3000, "mime": "image/jpeg",
+                                  "extmetadata": {"ImageDescription": {"value": self.propias[t[5:]]}}}]} for t in p["titles"].split("|")]}
             elif l == "geosearch":
-                yield {"geosearch": []}
+                yield {"geosearch": [{"title": "File:Plaza Uno lejos.jpg"}]}
             elif l == "categorymembers":
                 yield {"categorymembers": [{"title": "Category:Sub"}] if "Centro" in p["cmtitle"] else []}
             elif p.get("generator"):
@@ -53,6 +63,7 @@ class Falsa(bot.Red):
         if l == "search": yield {"search": [{"title": x} for x in ("Iglesia Tres", "Persona", "Mérida (España)", "Chavismo", "Museo")]}
         elif l == "usercontribs": yield {"usercontribs": self.contribs}
         elif l == "users": yield {"users": [{"editcount": 90 + len(self.contribs)}]}
+        elif p.get("tltemplates"): yield {"pages": []}
         elif p.get("redirects"): yield {"pages": [{"title": "Lara", "pageprops": {"wikibase_item": "Q1" if "Lara" in p["titles"] else "Q2"}}]}
         else:
             for t in p["titles"].split("|"):  # un bloque por articulo: prueba la union
@@ -73,13 +84,14 @@ class Pruebas(unittest.TestCase):
 
     def test_primera_corrida(self):
         d = self.corre()
-        self.assertEqual(self.ids(d), ["foto:1", "cita:4", "cita:8"])  # sin la Yacambu, sin la que ya tiene foto, sin persona viva
-        self.assertEqual([f["archivo"] for f in d["tarjetas"][0]["fotos"]], ["Plaza Uno vista.jpg"])  # la de 160 km se descarta
-        self.assertTrue(d["tarjetas"][0]["fotos"][0]["segura"])
+        self.assertEqual(self.ids(d), ["propia:4", "foto:1", "cita:4", "cita:8", LUGAR])  # sin la Yacambu, sin la que ya tiene foto, sin persona viva
+        self.assertEqual([f["archivo"] for f in d["tarjetas"][1]["fotos"]], ["Plaza Uno vista.jpg"])  # la de 160 km se descarta
+        self.assertTrue(d["tarjetas"][1]["fotos"][0]["segura"])
+        self.assertEqual(d["tarjetas"][0]["fotos"][0]["archivo"], "Digitaliza Cabudare 1.jpg")
         h = (bot.DATOS / "HOY.md").read_text("utf-8")
-        self.assertIn("## 1. Plaza Uno", h); self.assertIn("> Fue levantado en 1890", h)
-        c = d["tarjetas"][1]
-        self.assertEqual(d["tarjetas"][2]["frase"], "Tuvo su primera sede en una casona del centro.")
+        self.assertIn("## 1. Iglesia Tres", h); self.assertIn("¿Qué lugar es este?", h); self.assertEqual(len(d["hoy"]), 4)
+        c = d["tarjetas"][2]
+        self.assertEqual(d["tarjetas"][3]["frase"], "Tuvo su primera sede en una casona del centro.")
         self.assertEqual((c["frase"], c["seccion"]), ("Fue levantado en 1890 por los vecinos del pueblo.", "Historia"))
         self.assertEqual(len(c["fuentes"]), 1)
         m = bot.leer("metricas.json", {})["actual"]
@@ -90,10 +102,13 @@ class Pruebas(unittest.TestCase):
         self.r.contribs = [{"title": "Plaza Uno", "timestamp": "2027-01-05T20:00:00Z", "tags": []},
                            {"title": "Iglesia Tres", "timestamp": "2027-01-05T21:00:00Z", "tags": ["mw-reverted"]}]
         self.r.arts["Plaza Uno"]["images"].append("Archivo:Plaza Uno vista.jpg")
+        self.r.arts["Iglesia Tres"]["images"].append("Archivo:Digitaliza Cabudare 1.jpg")
+        self.r.commons = [{"title": "File:Digitaliza Cabudare 2.jpg", "timestamp": "2027-01-05T22:00:00Z"}]
+        self.r.propias["Digitaliza Cabudare 2.jpg"] = "Fachada de Plaza Dos"
         d = self.corre(1); m = bot.leer("metricas.json", {})["actual"]
-        self.assertEqual(d["hechas"], ["foto:1"])           # la cita se edito pero el aviso sigue
-        self.assertEqual(self.ids(d), ["cita:4", "cita:8"])
-        self.assertEqual((m["revertidas"], m["fotos_puestas"], m["citas_puestas"], m["ediciones"]), (1, 1, 0, 92))
+        self.assertEqual(sorted(d["hechas"]), sorted(["foto:1", "propia:4", LUGAR]))           # la cita se edito pero el aviso sigue
+        self.assertEqual(self.ids(d), ["propia:2", "cita:4", "cita:8"])  # la foto identificada ya tiene articulo
+        self.assertEqual((m["revertidas"], m["fotos_puestas"], m["citas_puestas"], m["ediciones"]), (1, 2, 0, 92))
 
     def test_caida_conserva_cola(self):
         a = self.ids(self.corre())
@@ -103,6 +118,18 @@ class Pruebas(unittest.TestCase):
 
     def test_descanso(self):
         self.corre(); self.assertEqual(self.ids(self.corre(25)), []); self.assertIn("foto:1", self.ids(self.corre(120)))
+
+    def test_telegram(self):
+        import os
+        visto = []
+        resp = type("R", (), {"status_code": 200})
+        dia = [{"tipo": "cita", "titulo": "A <b> & C", "editar": "https://x/?a=1&b=2"}]
+        hoy = T0.date()
+        self.assertFalse(bot.avisar(CFG, dia, hoy, lambda *a, **k: visto.append(k)))
+        os.environ.update(TELEGRAM_TOKEN="t", TELEGRAM_CHAT_ID="1")
+        try: self.assertTrue(bot.avisar(CFG, dia, hoy, lambda *a, **k: visto.append(k) or resp))
+        finally: del os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
+        self.assertEqual(len(visto), 1); self.assertIn("A &lt;b&gt; &amp; C", visto[0]["json"]["text"])
 
     def test_reintenta_si_esta_ocupado(self):
         class S:

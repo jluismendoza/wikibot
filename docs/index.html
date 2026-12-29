@@ -70,6 +70,7 @@ footer{font-size:13px;color:var(--gris);padding-top:26px;padding-bottom:90px}
 <script>
 const $=s=>document.querySelector(s), DEMO=new URLSearchParams(location.search).has("ejemplo");
 const el=(t,a={},...h)=>{const e=document.createElement(t);for(const k in a){if(k==="on")e.onclick=a.on;else if(a[k]!=null)e.setAttribute(k,a[k])}e.append(...h.filter(x=>x!=null));return e};
+const pon2=(e,...h)=>e.append(...h.filter(x=>x!=null));
 const web=u=>/^https:\/\//.test(u||"")||(DEMO&&/^data:image\//.test(u||""))?u:"#";
 const num=n=>n==null?"—":Number(n).toLocaleString("es-VE");
 const hoy=()=>new Date().toLocaleDateString("en-CA",{timeZone:"America/Caracas"});
@@ -89,11 +90,11 @@ function elegirDia(){
   mem.dia.ids=mem.dia.ids.filter(i=>libre(porId[i])||(mem.dia.abiertas.includes(i)&&porId[i]));
   for(const [tipo,n] of Object.entries(D.por_dia)){
     let hay=mem.dia.ids.filter(i=>i.startsWith(tipo+":")).length;
-    for(const c of D.tarjetas){ if(hay>=n)break;
+    for(const c of [...(D.hoy||[]).map(i=>porId[i]).filter(Boolean),...D.tarjetas]){ if(hay>=n)break;
       if(c.tipo===tipo&&libre(c)&&!hechas.has(c.id)&&!mem.dia.ids.includes(c.id)){mem.dia.ids.push(c.id);hay++}}
   }
   mem.dia.ids.forEach(i=>mem.vistas[i]=1);
-  mem.dia.ids.sort((a,b)=>(a.startsWith("cita")-b.startsWith("cita")));
+  const orden=Object.keys(D.por_dia);mem.dia.ids.sort((a,b)=>orden.indexOf(a.split(":")[0])-orden.indexOf(b.split(":")[0]));
   guarda();
   return mem.dia.ids.map(i=>porId[i]);
 }
@@ -113,11 +114,14 @@ async function copia(b,t){
 }
 const VIA={propia:"Foto de Digitaliza Tu Ciudad",wikidata:"Foto que ya usa Wikidata para este lugar",categoria:"De la categoría del lugar en Commons",cerca:"Tomada a menos de 150 m"};
 
+const ROTULO={propia:"Foto de CLISI para este artículo",foto:"Falta una foto",cita:"Falta una cita",lugar:"¿Qué lugar es este?"};
 function tarjeta(c){
   const abierta=mem.dia.abiertas.includes(c.id), a=el("article",{class:abierta?"lista":null}), cu=el("div",{class:"cuerpo"});
-  const edita=el("a",{class:"boton",href:web(c.editar),target:"_blank",rel:"noopener",on:()=>{if(!abierta){mem.dia.abiertas.push(c.id);guarda();setTimeout(pinta,300)}}},abierta?"Volver a abrir el editor":"Abrir el editor");
-  cu.append(el("p",{class:"tipo"},(c.tipo==="foto"?"Falta una foto":"Falta una cita")+(c.zona?" · "+c.zona:"")),el("h3",{},c.titulo));
-  if(c.tipo==="foto"){
+  const edita=el("a",{class:"boton",href:web(c.editar),target:"_blank",rel:"noopener",on:()=>{if(!abierta){mem.dia.abiertas.push(c.id);guarda();setTimeout(pinta,300)}}},(abierta?"Volver a abrir ":"Abrir ")+(c.tipo==="lugar"?"en Commons":"el editor"));
+  cu.append(el("p",{class:"tipo"},ROTULO[c.tipo]+(c.zona?" · "+c.zona:"")),el("h3",{},c.titulo));
+  if(c.tiene)cu.append(el("p",{},c.tiene===1?"El artículo ya tiene una foto: añade la tuya solo si muestra algo distinto.":`El artículo ya tiene ${c.tiene} fotos: añade la tuya solo si muestra algo distinto.`));
+  if(c.tipo==="lugar")pon2(cu,el("p",{},"Si lo reconoces, escribe el lugar en la descripción de Commons. Mañana el bot le buscará artículo."),c.mapa?el("p",{},el("a",{href:web(c.mapa),target:"_blank",rel:"noopener"},"Ver el punto en el mapa")):null);
+  if(c.tipo!=="cita"){
     let f=c.fotos[0];
     const img=el("img",{class:"foto",alt:"",loading:"lazy"}),pie=el("p",{class:"menor"}),
       b=el("button",{class:"copiar",on:()=>copia(b,f.archivo)});
@@ -126,15 +130,15 @@ function tarjeta(c){
       b.textContent="Copiar el nombre de la foto";minis.querySelectorAll("button").forEach((m,i)=>m.setAttribute("aria-pressed",c.fotos[i]===x))};
     const minis=el("div",{class:"minis"},...(c.fotos.length>1?c.fotos.map((x,i)=>el("button",{"aria-label":"Foto "+(i+1),on:()=>pon(x)},el("img",{src:web(x.mini),alt:""}))):[]));
     if(c.fotos.length<2)minis.hidden=true;
-    pon(f);a.append(img);cu.append(minis,pie,b);
+    pon(f);a.append(img);cu.append(minis,pie);if(c.tipo!=="lugar")cu.append(b);
   }else{
     cu.append(el("p",{class:"menor"},`Sección «${c.seccion}»`+(c.total>1?` · ${c.total} avisos en el artículo`:"")),el("blockquote",{},c.frase));
     if(c.fuentes.length)cu.append(el("p",{class:"menor"},"Posibles fuentes. Ábrelas y confirma que respaldan la frase:"),
       el("ul",{},...c.fuentes.map(f=>el("li",{},el("a",{href:web(f.url),target:"_blank",rel:"noopener"},f.titulo),[f.medio,f.anio].filter(Boolean).length?` (${[f.medio,f.anio].filter(Boolean).join(", ")})`:""))));
     cu.append(el("p",{class:"menor",style:"margin-bottom:0"},"Buscar en:"),el("div",{class:"enlaces"},...c.busquedas.map(s=>el("a",{href:web(s.url),target:"_blank",rel:"noopener"},s.sitio))));
   }
-  cu.append(edita,el("div",{class:"dos"},el("button",{on:()=>quita(c,"despues")},"Después"),el("button",{on:()=>quita(c,"descartar")},"Descartar")),
-    el("p",{class:"menor",style:"margin:10px 0 0"},`${num(c.visitas)} visitas en 30 días`));
+  pon2(cu,edita,el("div",{class:"dos"},el("button",{on:()=>quita(c,"despues")},"Después"),el("button",{on:()=>quita(c,"descartar")},"Descartar")),
+    c.visitas==null?null:el("p",{class:"menor",style:"margin:10px 0 0"},`${num(c.visitas)} visitas en 30 días`));
   a.append(cu);return a;
 }
 function pinta(){
@@ -155,7 +159,7 @@ function metricas(){
     el("table",{},el("tbody",{},
       semana==null?null:f("Ediciones desde el lunes anterior",num(semana)),
       f("Ediciones en artículos desde el inicio, sin revertir",m.desde_inicio?`${num(m.desde_inicio-m.revertidas)} de ${num(m.desde_inicio)}`:"—"),
-      f("Fotos añadidas",num(m.fotos_puestas)),f("Citas añadidas",num(m.citas_puestas)),
+      f("Fotos añadidas",num(m.fotos_puestas)+(m.propias_puestas?` (${num(m.propias_puestas)} de CLISI)`:"")),f("Lugares identificados en Commons",num(m.lugares||0)),f("Citas añadidas",num(m.citas_puestas)),
       f("Fotos de CLISI usadas en Wikipedia",m.fotos_total==null?"—":`${num(m.fotos_en_uso)} de ${num(m.fotos_total)}`),
       f("Visitas en 30 días a los artículos con fotos de CLISI",num(m.visitas_30d)),
       f("Tarjetas descartadas en este navegador",vis?`${desc} de ${vis} (${pct} %)`:"—"))),
