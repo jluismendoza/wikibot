@@ -205,16 +205,6 @@
      "describe": "Digitaliza Naguanagua 2026 - Frasco con muestra de Hypsiboas crepitans (actualmente conocido como Boana crepitans). Museo de Zoología de la Universidad de Carabobo, Venezuela",
      "via": "propia",
      "segura": true
-    },
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (493).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Frasco con muestra de Hypsiboas crepitans (actualmente conocido como Boana crepitans). Museo de Zoología de la Universidad de Carabobo, Venezuela",
-     "via": "propia",
-     "segura": true
     }
    ],
    "tiene": 2,
@@ -567,90 +557,6 @@
    ],
    "tiene": 2,
    "hay": 3
-  },
-  {
-   "id": "propia:155343",
-   "tipo": "propia",
-   "titulo": "Cabudare",
-   "zona": "Lara",
-   "visitas": 387,
-   "editar": "https://es.wikipedia.org/wiki/Cabudare?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Barquisimeto01.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Barquisimeto01.jpg/960px-Barquisimeto01.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto01.jpg",
-     "autor": "Carlifernandezt",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Barquisimeto",
-     "via": "propia",
-     "segura": true
-    },
-    {
-     "archivo": "Digitaliza Tu Ciudad Barquisimeto 2025-255.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Digitaliza_Tu_Ciudad_Barquisimeto_2025-255.jpg/960px-Digitaliza_Tu_Ciudad_Barquisimeto_2025-255.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Tu_Ciudad_Barquisimeto_2025-255.jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Edo. Lara",
-     "via": "propia",
-     "segura": true
-    },
-    {
-     "archivo": "DigitalizaCabudare01.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/DigitalizaCabudare01.jpg/960px-DigitalizaCabudare01.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaCabudare01.jpg",
-     "autor": "Jluismendoza",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
-     "via": "propia",
-     "segura": true
-    }
-   ],
-   "tiene": 1,
-   "hay": 33
-  },
-  {
-   "id": "propia:692574",
-   "tipo": "propia",
-   "titulo": "Naguanagua",
-   "zona": "Carabobo",
-   "visitas": 357,
-   "editar": "https://es.wikipedia.org/wiki/Naguanagua?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 104357.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_104357.jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026",
-     "via": "propia",
-     "segura": true
-    },
-    {
-     "archivo": "DigitalizaNaguanagua01.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/DigitalizaNaguanagua01.jpg/960px-DigitalizaNaguanagua01.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaNaguanagua01.jpg",
-     "autor": "Jluismendoza",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Palmentum UC",
-     "via": "propia",
-     "segura": true
-    },
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6091 (66).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Digitaliza_Naguanagua_2026_IMG_6091_%2866%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6091_%2866%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6091_(66).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 Jardín Botánico de Naguanagua, Venezuela",
-     "via": "propia",
-     "segura": true
-    }
-   ],
-   "tiene": 2,
-   "hay": 185
   },
   {
    "id": "propia:293961",
