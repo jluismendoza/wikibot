@@ -1,68 +1,44 @@
 # Aportes del 29/12/2026
 
-## 1. Diclidurus albus
+## 1. Boana crepitans
 
-Foto de CLISI para este artículo · Especie · 178 visitas en 30 días
-
-El artículo ya tiene 2 foto(s): añade la tuya solo si muestra algo distinto.
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Digitaliza_Naguanagua_2026_IMG_6092_%28475%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28475%29.jpg" width="320" alt="">
-
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(475).jpg) · Lacamaradefran · CC BY-SA 4.0
-
-```
-Digitaliza Naguanagua 2026 IMG 6092 (475).jpg
-```
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Digitaliza_Naguanagua_2026_IMG_6092_%28476%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28476%29.jpg" width="320" alt="">
-
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(476).jpg) · Lacamaradefran · CC BY-SA 4.0
-
-```
-Digitaliza Naguanagua 2026 IMG 6092 (476).jpg
-```
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Digitaliza_Naguanagua_2026_IMG_6092_%28478%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28478%29.jpg" width="320" alt="">
-
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(478).jpg) · Lacamaradefran · CC BY-SA 4.0
-
-```
-Digitaliza Naguanagua 2026 IMG 6092 (478).jpg
-```
-
-**[Abrir el editor](https://es.wikipedia.org/wiki/Diclidurus_albus?veaction=edit)**
-
-## 2. Municipio Guaraque
-
-Foto de CLISI para este artículo · Mérida · 116 visitas en 30 días
+Foto de CLISI para este artículo · Especie · 103 visitas en 30 días
 
 El artículo ya tiene 2 foto(s): añade la tuya solo si muestra algo distinto.
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Monta%C3%B1as_de_Guaraque_03.jpg/960px-Monta%C3%B1as_de_Guaraque_03.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg" width="320" alt="">
 
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Monta%C3%B1as_de_Guaraque_03.jpg) · Luxbane · CC BY-SA 4.0
-
-```
-Montañas de Guaraque 03.jpg
-```
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Monta%C3%B1as_de_Guaraque_04.jpg/960px-Monta%C3%B1as_de_Guaraque_04.jpg" width="320" alt="">
-
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Monta%C3%B1as_de_Guaraque_04.jpg) · Luxbane · CC BY-SA 4.0
+Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg) · Lacamaradefran · CC BY-SA 4.0
 
 ```
-Montañas de Guaraque 04.jpg
+Digitaliza Naguanagua 2026 IMG 6092 (493).jpg
 ```
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Monta%C3%B1a_de_Guaraque.jpg/960px-Monta%C3%B1a_de_Guaraque.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg" width="320" alt="">
 
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Monta%C3%B1a_de_Guaraque.jpg) · Luxbane · CC BY-SA 4.0
+Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg) · Lacamaradefran · CC BY-SA 4.0
 
 ```
-Montaña de Guaraque.jpg
+Digitaliza Naguanagua 2026 IMG 6092 (493).jpg
 ```
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Municipio_Guaraque?veaction=edit)**
+**[Abrir el editor](https://es.wikipedia.org/wiki/Boana_crepitans?veaction=edit)**
+
+## 2. Crax daubentoni
+
+Foto de CLISI para este artículo · Especie · 94 visitas en 30 días
+
+El artículo ya tiene 2 foto(s): añade la tuya solo si muestra algo distinto.
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Digitaliza_Naguanagua_2026_IMG_6092_%28519%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28519%29.jpg" width="320" alt="">
+
+Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(519).jpg) · Lacamaradefran · CC BY-SA 4.0
+
+```
+Digitaliza Naguanagua 2026 IMG 6092 (519).jpg
+```
+
+**[Abrir el editor](https://es.wikipedia.org/wiki/Crax_daubentoni?veaction=edit)**
 
 ## 3. Tintorero (Venezuela)
 
@@ -94,17 +70,17 @@ Artesania venezolana cesteria 002.jpg
 
 **[Abrir el editor](https://es.wikipedia.org/wiki/Tintorero_(Venezuela)?veaction=edit)**
 
-## 4. Tequeño
+## 4. Isaías Medina Angarita
 
-Falta una cita · Venezuela · 1142 visitas en 30 días
+Falta una cita · Venezuela · 1160 visitas en 30 días
 
-Sección «Variedades»:
+Sección «Presidencia»:
 
-> Para 2025, empiezan a circular por redes sociales un tequeño con el relleno de los ingredientes de un pan de jamón, los cuales contienen jamón ahumado, aceituna y pasas.
+> El 13 de agosto de 1942 sanciona un nuevo Código Civil de Venezuela.
 
-Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Teque%C3%B1o%22+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Teque%C3%B1o%22+Venezuela) · [SciELO](https://search.scielo.org/?q=%22Teque%C3%B1o%22+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Teque%C3%B1o%22+Venezuela)
+Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [SciELO](https://search.scielo.org/?q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Isa%C3%ADas+Medina+Angarita%22+Venezuela)
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Teque%C3%B1o?veaction=edit)**
+**[Abrir el editor](https://es.wikipedia.org/wiki/Isa%C3%ADas_Medina_Angarita?veaction=edit)**
 
 ## 5. Digitaliza Mérida 2026
 
@@ -112,15 +88,15 @@ Buscar en: [Libros](https://www.google.com/search?tbm=bks&q=%22Teque%C3%B1o%22+V
 
 Si lo reconoces, escribe el lugar en la descripción de Commons.
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/WikiSendero_Venezuela_-_116.jpg/960px-WikiSendero_Venezuela_-_116.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/WikiSendero_Venezuela_-_183.jpg/960px-WikiSendero_Venezuela_-_183.jpg" width="320" alt="">
 
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_116.jpg) · Luxbane · CC BY-SA 4.0
+Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_183.jpg) · Luxbane · CC BY-SA 4.0
 
 ```
-WikiSendero Venezuela - 116.jpg
+WikiSendero Venezuela - 183.jpg
 ```
 
-**[Abrir en Commons](https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_116.jpg)**
+**[Abrir en Commons](https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_183.jpg)**
 
 ## Métricas
 
