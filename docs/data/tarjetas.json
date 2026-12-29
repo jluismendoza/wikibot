@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T03:26-04:00",
- "version": "0.1.1-beta",
+ "generado": "2026-12-29T03:36-04:00",
+ "version": "0.1.2-beta",
  "nombre": "Baquiano",
  "repositorio": "",
  "usuario": "Jluismendoza",
@@ -8,11 +8,499 @@
   "foto": 3,
   "cita": 2
  },
- "avisos": [
-  "Búsqueda de fotos interrumpida: https://commons.wikimedia.org/w/api.php: Search is currently too busy. Please try again later."
- ],
+ "avisos": [],
  "hechas": [],
  "tarjetas": [
+  {
+   "id": "foto:5457970",
+   "tipo": "foto",
+   "titulo": "Cerro El Café",
+   "zona": "Carabobo",
+   "visitas": 8,
+   "editar": "https://es.wikipedia.org/wiki/Cerro_El_Caf%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (564).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Digitaliza_Naguanagua_2026_IMG_6092_%28564%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28564%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(564).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:5464410",
+   "tipo": "foto",
+   "titulo": "Palmarito (Mérida)",
+   "zona": "Mérida",
+   "visitas": 236,
+   "editar": "https://es.wikipedia.org/wiki/Palmarito_(M%C3%A9rida)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Playa de Palmarito Estado Mérida Venezuela (cropped).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg/960px-Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_(cropped).jpg",
+     "autor": "Galahad",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
+     "via": "categoria",
+     "segura": true
+    },
+    {
+     "archivo": "Sunset at Palmarito.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sunset_at_Palmarito.jpg/960px-Sunset_at_Palmarito.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Sunset_at_Palmarito.jpg",
+     "autor": "Galahad",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
+     "via": "categoria",
+     "segura": true
+    },
+    {
+     "archivo": "Palmarito, Quebradillas PR.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Palmarito%2C_Quebradillas_PR.jpg/960px-Palmarito%2C_Quebradillas_PR.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Palmarito,_Quebradillas_PR.jpg",
+     "autor": "Guzqueb",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Los mejores atardeceres, solo en Palmarito!",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:784807",
+   "tipo": "foto",
+   "titulo": "Municipio Zamora (Aragua)",
+   "zona": "Aragua",
+   "visitas": 179,
+   "editar": "https://es.wikipedia.org/wiki/Municipio_Zamora_(Aragua)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Entrada a Magdaleno.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Entrada_a_Magdaleno.jpg/960px-Entrada_a_Magdaleno.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Entrada_a_Magdaleno.jpg",
+     "autor": "xolkanf",
+     "licencia": "CC BY 2.0",
+     "describe": "Magdaleno es la parroquia del Municipio Zamora, Estado Aragua. Entre Maracay y Güigüe. Tierra de carpinteros. Mucha artesanía.",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "SanFranciscodeAsisVenezuela.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/SanFranciscodeAsisVenezuela.jpg/960px-SanFranciscodeAsisVenezuela.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:SanFranciscodeAsisVenezuela.jpg",
+     "autor": "",
+     "licencia": "Public domain",
+     "describe": "",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:1419822",
+   "tipo": "foto",
+   "titulo": "Timotes",
+   "zona": "Mérida",
+   "visitas": 175,
+   "editar": "https://es.wikipedia.org/wiki/Timotes?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Agua, montañas, neblina.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Agua%2C_monta%C3%B1as%2C_neblina.JPG/960px-Agua%2C_monta%C3%B1as%2C_neblina.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Agua,_monta%C3%B1as,_neblina.JPG",
+     "autor": "Valentina velasquez r",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "timotes merida",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Camino a las montañas andinas..JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Camino_a_las_monta%C3%B1as_andinas..JPG/960px-Camino_a_las_monta%C3%B1as_andinas..JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Camino_a_las_monta%C3%B1as_andinas..JPG",
+     "autor": "Valentina velasquez r",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "timotes estado merida",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Los cultivos de brocoli.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Los_cultivos_de_brocoli.JPG/960px-Los_cultivos_de_brocoli.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Los_cultivos_de_brocoli.JPG",
+     "autor": "Valentina velasquez r",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "timotes estado merida",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:4243145",
+   "tipo": "foto",
+   "titulo": "Parroquia Madre María de San José",
+   "zona": "Aragua",
+   "visitas": 174,
+   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Logia Luz del Universo N° 123.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "autor": "Muago",
+     "licencia": "CC0",
+     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
+     "via": "cerca",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "foto:784765",
+   "tipo": "foto",
+   "titulo": "Municipio José Rafael Revenga",
+   "zona": "Aragua",
+   "visitas": 118,
+   "editar": "https://es.wikipedia.org/wiki/Municipio_Jos%C3%A9_Rafael_Revenga?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Antiguo Acueducto Hacienda Tiquire Flores Siglo XVII, El Consejo, Municipio Jose Rafael Revenga (file split).JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Antiguo_Acueducto_Hacienda_Tiquire_Flores_Siglo_XVII%2C_El_Consejo%2C_Municipio_Jose_Rafael_Revenga_%28file_split%29.JPG/960px-Antiguo_Acueducto_Hacienda_Tiquire_Flores_Siglo_XVII%2C_El_Consejo%2C_Municipio_Jose_Rafael_Revenga_%28file_split%29.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Antiguo_Acueducto_Hacienda_Tiquire_Flores_Siglo_XVII,_El_Consejo,_Municipio_Jose_Rafael_Revenga_(file_split).JPG",
+     "autor": "Lina U. Hernandez",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Antiguo Acueducto Hacienda Tiquire Flores se remonta al siglo XVII. Tiene acceso por la carretera nacional hacia La Victoria e igual a la población de El Consejo, en Paso Real de Tiquire Flores. Desde",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Antiguo Acueducto Hacienda Tiquire Flores Siglo XVII, El Consejo, Municipio Jose Rafael Revenga.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Antiguo_Acueducto_Hacienda_Tiquire_Flores_Siglo_XVII%2C_El_Consejo%2C_Municipio_Jose_Rafael_Revenga.JPG/960px-Antiguo_Acueducto_Hacienda_Tiquire_Flores_Siglo_XVII%2C_El_Consejo%2C_Municipio_Jose_Rafael_Revenga.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Antiguo_Acueducto_Hacienda_Tiquire_Flores_Siglo_XVII,_El_Consejo,_Municipio_Jose_Rafael_Revenga.JPG",
+     "autor": "Lina U. Hernandez",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Antiguo Acueducto Hacienda Tiquire Flores se remonta al siglo XVII. Tiene acceso por la carretera nacional hacia La Victoria e igual a la población de El Consejo, en Paso Real de Tiquire Flores. Desde",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Antiguo Trapiche del Medio Hacienda Tiquire Flores, El Consejo, Municipio Jose Rafael Revenga.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Antiguo_Trapiche_del_Medio_Hacienda_Tiquire_Flores%2C_El_Consejo%2C_Municipio_Jose_Rafael_Revenga.JPG/960px-Antiguo_Trapiche_del_Medio_Hacienda_Tiquire_Flores%2C_El_Consejo%2C_Municipio_Jose_Rafael_Revenga.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Antiguo_Trapiche_del_Medio_Hacienda_Tiquire_Flores,_El_Consejo,_Municipio_Jose_Rafael_Revenga.JPG",
+     "autor": "Lina U. Hernandez",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Antiguo Acueducto Hacienda Tiquire Flores se remonta al siglo XVII. Tiene acceso por la carretera nacional hacia La Victoria e igual a la población de El Consejo, en Paso Real de Tiquire Flores. Desde",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:5990742",
+   "tipo": "foto",
+   "titulo": "Canaguá (Mérida)",
+   "zona": "Mérida",
+   "visitas": 82,
+   "editar": "https://es.wikipedia.org/wiki/Canagu%C3%A1_(M%C3%A9rida)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Atardecer en el páramo.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Atardecer_en_el_p%C3%A1ramo.JPG/960px-Atardecer_en_el_p%C3%A1ramo.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Atardecer_en_el_p%C3%A1ramo.JPG",
+     "autor": "Mariifeer14",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Atardecer despejado en el Páramo vía Canagua - el Molino edo Mérida",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "FinacaCanagua.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/FinacaCanagua.JPG/960px-FinacaCanagua.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:FinacaCanagua.JPG",
+     "autor": "Mariifeer14",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Finca situada en Canagua edo Mérida",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Mar de nubes 3.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Mar_de_nubes_3.JPG/960px-Mar_de_nubes_3.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Mar_de_nubes_3.JPG",
+     "autor": "Paulzambrano",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Por encima de las nubes este bello paramo muestra la ascende oleada de las nubes, este lindo paraje en el paramo via Canagua",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:5936997",
+   "tipo": "foto",
+   "titulo": "Tintorero (Venezuela)",
+   "zona": "Lara",
+   "visitas": 58,
+   "editar": "https://es.wikipedia.org/wiki/Tintorero_(Venezuela)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Artesania venezolana cesteria 000.jpg",
+     "mini": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Artesania_venezolana_cesteria_000.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_000.jpg",
+     "autor": "Veronidae",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Artesanía venezolana cestería, Tintorero - Estado Lara -Venezuela",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Artesania venezolana cesteria 001.jpg",
+     "mini": "https://upload.wikimedia.org/wikipedia/commons/8/84/Artesania_venezolana_cesteria_001.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_001.jpg",
+     "autor": "Veronidae",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Artesanía venezolana cestería, Tintorero - Estado Lara -Venezuela",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Artesania venezolana cesteria 002.jpg",
+     "mini": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Artesania_venezolana_cesteria_002.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_002.jpg",
+     "autor": "Veronidae",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Artesanía venezolana cestería, Tintorero - Estado Lara -Venezuela",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:787849",
+   "tipo": "foto",
+   "titulo": "San Joaquín (Carabobo)",
+   "zona": "Carabobo",
+   "visitas": 51,
+   "editar": "https://es.wikipedia.org/wiki/San_Joaqu%C3%ADn_(Carabobo)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Cervecería Polar San Joaquín.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg/960px-Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg",
+     "autor": "Ibiza03",
+     "licencia": "CC0",
+     "describe": "Fachada de Cervecería Polar, empresa productora de cerveza y malta, ubicada en San Joaquín, Carabobo.",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Cerveza Polar en San Joaquín.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg/960px-Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg",
+     "autor": "Ibiza03",
+     "licencia": "CC0",
+     "describe": "Fachada de la fábrica de Cerveza Polar en San Joaquín",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Iglesia del municipio San Joaquín.jpg",
+     "mini": "https://upload.wikimedia.org/wikipedia/commons/4/42/Iglesia_del_municipio_San_Joaqu%C3%ADn.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Iglesia_del_municipio_San_Joaqu%C3%ADn.jpg",
+     "autor": "TheDante21",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Entradas principales de la iglesia del municipio San Joaquín",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:2340762",
+   "tipo": "foto",
+   "titulo": "Santa Apolonia (Mérida)",
+   "zona": "Mérida",
+   "visitas": 49,
+   "editar": "https://es.wikipedia.org/wiki/Santa_Apolonia_(M%C3%A9rida)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Bridge in Santa Apolonia.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Bridge_in_Santa_Apolonia.jpg/960px-Bridge_in_Santa_Apolonia.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Bridge_in_Santa_Apolonia.jpg",
+     "autor": "Wilfredo Rodríguez (Wilfredor)",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Puente en la población de Santa Apolonia, Estado Mérida, Venezuela.",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Cuida tu ambiente.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Cuida_tu_ambiente.JPG/960px-Cuida_tu_ambiente.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cuida_tu_ambiente.JPG",
+     "autor": "Wilfredo Rodríguez (Wilfredor)",
+     "licencia": "CC0",
+     "describe": "Sign Cuida tu ambiente (Take care of your environment), on the El Ron River in the town of Santa Apolonia, Mérida State, Venezuela.",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Puente de Guerra de Santa Polonia.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Puente_de_Guerra_de_Santa_Polonia.JPG/960px-Puente_de_Guerra_de_Santa_Polonia.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Puente_de_Guerra_de_Santa_Polonia.JPG",
+     "autor": "Wilfredo Rodríguez (Wilfredor)",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Puente en la población de Santa Apolonia, Estado Mérida, Venezuela.",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:7189368",
+   "tipo": "foto",
+   "titulo": "Aeropuerto General Bartolomé Salom",
+   "zona": "Carabobo",
+   "visitas": 32,
+   "editar": "https://es.wikipedia.org/wiki/Aeropuerto_General_Bartolom%C3%A9_Salom?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Venezuelan Navy Agusta AB-212AS AADPR-1.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg/960px-Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg",
+     "autor": "André Du-pont",
+     "licencia": "GFDL 1.2",
+     "describe": "Venezuelan Navy Agusta AB-212AS",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:5434196",
+   "tipo": "foto",
+   "titulo": "Pico El Toro",
+   "zona": "Mérida",
+   "visitas": 31,
+   "editar": "https://es.wikipedia.org/wiki/Pico_El_Toro?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "El Toro nevado.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/El_Toro_nevado.JPG/960px-El_Toro_nevado.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:El_Toro_nevado.JPG",
+     "autor": "Ymmer Vanegas",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Merideños. Pico “El Toro” después de una nevada y visto desde el sector “El Parque” en la ciudad de Mérida. Esta cumbre está ubicada en el “Parque Nacional Sierra Nevada” y es una de las cinco águilas",
+     "via": "wikidata",
+     "segura": true
+    },
+    {
+     "archivo": "Cordillerana.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cordillerana.JPG/960px-Cordillerana.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cordillerana.JPG",
+     "autor": "Nancy Pestana González",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Amanecer desde mi ventana, con parte del pico El Toro y la bella cordillera merideña.",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Pico El Toro.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pico_El_Toro.jpg/960px-Pico_El_Toro.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Pico_El_Toro.jpg",
+     "autor": "Samael Marco",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Vista de el pico El Toro desde la ciudad de Mérida",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "foto:5934868",
+   "tipo": "foto",
+   "titulo": "Plaza Jacinto Lara de Barquisimeto",
+   "zona": "Lara",
+   "visitas": 20,
+   "editar": "https://es.wikipedia.org/wiki/Plaza_Jacinto_Lara_de_Barquisimeto?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Fachadas Laranses.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Fachadas_Laranses.JPG/960px-Fachadas_Laranses.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Fachadas_Laranses.JPG",
+     "autor": "Samuelistok",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "El viejo Barquisimeto lleno de vida y recuerdos. Lara.",
+     "via": "cerca",
+     "segura": true
+    },
+    {
+     "archivo": "En Línea.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/En_L%C3%ADnea.JPG/960px-En_L%C3%ADnea.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:En_L%C3%ADnea.JPG",
+     "autor": "Samuelistok",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Calles del centro de Barquisimeto, Lara.",
+     "via": "cerca",
+     "segura": true
+    },
+    {
+     "archivo": "Techos de Lara.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Techos_de_Lara.JPG/960px-Techos_de_Lara.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Techos_de_Lara.JPG",
+     "autor": "Samuelistok",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "En el Centro de la ciudad de Barquisimeto, Lara.",
+     "via": "cerca",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "foto:6988732",
+   "tipo": "foto",
+   "titulo": "Pico Pan de Sal",
+   "zona": "Mérida",
+   "visitas": 7,
+   "editar": "https://es.wikipedia.org/wiki/Pico_Pan_de_Sal?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "La Sal pan (8968747683) (2).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/La_Sal_pan_%288968747683%29_%282%29.jpg/960px-La_Sal_pan_%288968747683%29_%282%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:La_Sal_pan_(8968747683)_(2).jpg",
+     "autor": "RichieB_pics",
+     "licencia": "CC BY 2.0",
+     "describe": "Pico Pan de Sal, Mérida, Venezuela",
+     "via": "wikidata",
+     "segura": true
+    }
+   ]
+  },
   {
    "id": "cita:38464",
    "tipo": "cita",
@@ -85,7 +573,7 @@
    "tipo": "cita",
    "titulo": "Choroní",
    "zona": "Aragua",
-   "visitas": 740,
+   "visitas": 710,
    "editar": "https://es.wikipedia.org/wiki/Choron%C3%AD?veaction=edit",
    "frase": "El cacao Chuao (o Porcelana), está considerado como el mejor del mundo, dadas sus características de aroma y sabor.",
    "seccion": "Economía",
@@ -205,7 +693,7 @@
    "tipo": "cita",
    "titulo": "Isla Multiespacio",
    "zona": "Carabobo",
-   "visitas": 190,
+   "visitas": 187,
    "editar": "https://es.wikipedia.org/wiki/Isla_Multiespacio?veaction=edit",
    "frase": "El mismo proyecta tener más 300 habitaciones;",
    "seccion": "Hotel Intercontinental",
@@ -235,7 +723,7 @@
    "tipo": "cita",
    "titulo": "Castillo San Felipe",
    "zona": "Carabobo",
-   "visitas": 169,
+   "visitas": 162,
    "editar": "https://es.wikipedia.org/wiki/Castillo_San_Felipe?veaction=edit",
    "frase": "Durante la guerra de Independencia de Venezuela, se puede destacar el alzamiento del subteniente Francisco Fernández Vinoni, cuando el 30 de junio de 1812, armó a los prisioneros españoles del castillo al mando del coronel Simón Bolívar, iza el pabellón real y bombardea la ciudad de Puerto Cabello ocasionando la pérdida de la Primera República.",
    "seccion": "Guerra de independencia",
@@ -415,7 +903,7 @@
    "tipo": "cita",
    "titulo": "Venezuela",
    "zona": "Venezuela",
-   "visitas": 35373,
+   "visitas": 33403,
    "editar": "https://es.wikipedia.org/wiki/Venezuela?veaction=edit",
    "frase": "En ambos casos representó casi un 10 % de la población del momento.",
    "seccion": "Caudillismo y Guerra Federal",
@@ -445,7 +933,7 @@
    "tipo": "cita",
    "titulo": "Hallaca",
    "zona": "Venezuela",
-   "visitas": 10780,
+   "visitas": 11053,
    "editar": "https://es.wikipedia.org/wiki/Hallaca?veaction=edit",
    "frase": "De esta práctica habría surgido la receta tradicional de la hallaca.",
    "seccion": "Origen",
@@ -561,7 +1049,7 @@
    "tipo": "cita",
    "titulo": "Carabobo Fútbol Club",
    "zona": "Venezuela",
-   "visitas": 4068,
+   "visitas": 4015,
    "editar": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club?veaction=edit",
    "frase": "Los Granadictos 24 son reconocidos a nivel nacional e internacional por los peculiares recibimientos que le realizan al equipo,",
    "seccion": "Afición",
@@ -591,7 +1079,7 @@
    "tipo": "cita",
    "titulo": "Rafael Caldera",
    "zona": "Venezuela",
-   "visitas": 3742,
+   "visitas": 3618,
    "editar": "https://es.wikipedia.org/wiki/Rafael_Caldera?veaction=edit",
    "frase": "Sus hermanas, Rosa Elena y Lola, fueron acogidas por otro tío materno, Plácido Rodríguez.",
    "seccion": "Infancia y juventud",
@@ -737,7 +1225,7 @@
    "tipo": "cita",
    "titulo": "Bolívar (moneda)",
    "zona": "Venezuela",
-   "visitas": 2176,
+   "visitas": 2114,
    "editar": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)?veaction=edit",
    "frase": "Posteriormente, después de varios cambios políticos, en 1876 se logró crear una moneda única para todo el país, que fue bautizada como el venezolano, y que duró poco tiempo, siendo sustituida por el Bolívar mediante la Ley de Monedas promulgada el 31 de marzo de 1879.",
    "seccion": "Historia",
@@ -887,7 +1375,7 @@
    "tipo": "cita",
    "titulo": "Independencia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1370,
+   "visitas": 1343,
    "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit",
    "frase": "La Batalla de Úrica fue una acción táctica militar de la Guerra de Independencia venezolana librada en el pueblo de Úrica en el actual estado de Estado Anzoátegui el 5 de diciembre de 1814, entre el mariscal de campo venezolano José Félix Ribas y José Tomás Boves quien fue reconocido por su extrema crueldad, tanto dentro como fuera del campo de batalla.",
    "seccion": "Caída de la Segunda República",
