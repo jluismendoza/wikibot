@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.2.1-beta"
+VERSION = "0.2.2-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))

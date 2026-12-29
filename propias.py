@@ -62,16 +62,22 @@ def coincide(titulo, lugar, foto, texto):
 def cruzar(cfg, fotos, lug, vac):
     """articulo -> fotos, de la mas a la menos especifica."""
     out, sin = {}, []
+    ciudades = {" ".join(bot.norm(e).split()[1:-1]) for e in cfg["ediciones"]}
     for n, f in fotos.items():
         if f["ancho"] < 800 or f["mime"] not in ("image/jpeg", "image/png"):
             continue
         zona = cfg["ediciones"].get(f["de"])
-        texto = bot.norm(" ".join([n.rsplit(".", 1)[0], f["texto"], *f["cats"]]))
+        texto = bot.norm(" | ".join([n.rsplit(".", 1)[0], f["texto"], *f["cats"]]))
+        for e in cfg["ediciones"]:  # el nombre del evento no ubica la foto
+            texto = texto.replace(bot.norm(e), " ").replace(bot.norm(e).replace("digitaliza", "wikisendero"), " ")
+        texto = " ".join(texto.split())
         alguna = False
         for t, l in lug.items():
             if zona and l["zona"] != zona:
                 continue
             g = coincide(t, l, f, texto)
+            if g == 2 and bot.norm(t) in ciudades:
+                g = 1  # nombra la ciudad, no un sitio
             if g:
                 alguna = True
                 extra = [w for w in informa(n + " " + f["texto"], vac) if w not in bot.norm(t).split()]
@@ -99,8 +105,8 @@ def taxones(red, cfg, fotos):
         for b in lote:
             t = va.get(b, b)
             if t in bien:
-                out.setdefault(t, []).extend((-2, 0, n) for n in por[b])
-    return out
+                out.setdefault(t, set()).update((-2, 0, n) for n in por[b])
+    return {t: sorted(v) for t, v in out.items()}
 
 
 def opciones(red, cfg, lista):
