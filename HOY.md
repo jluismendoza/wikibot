@@ -1,98 +1,78 @@
 # Aportes del 29/12/2026
 
-## 1. Crax daubentoni
+## 1. Obelisco de Barquisimeto
 
-Foto de CLISI para este artículo · Especie · 91 visitas en 30 días
+Foto de CLISI para este artículo · Lara · 225 visitas en 30 días
 
-El artículo ya tiene 2 foto(s): añade la tuya solo si muestra algo distinto.
+El artículo ya tiene 1 foto(s): añade la tuya solo si muestra algo distinto.
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Digitaliza_Naguanagua_2026_IMG_6092_%28519%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28519%29.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Barquisimeto14.jpg/960px-Barquisimeto14.jpg" width="320" alt="">
 
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(519).jpg) · Lacamaradefran · CC BY-SA 4.0
-
-```
-Digitaliza Naguanagua 2026 IMG 6092 (519).jpg
-```
-
-**[Abrir el editor](https://es.wikipedia.org/wiki/Crax_daubentoni?veaction=edit)**
-
-## 2. Boana crepitans
-
-Foto de CLISI para este artículo · Especie · 90 visitas en 30 días
-
-El artículo ya tiene 2 foto(s): añade la tuya solo si muestra algo distinto.
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg" width="320" alt="">
-
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg) · Lacamaradefran · CC BY-SA 4.0
+Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Barquisimeto14.jpg) · Carlifernandezt · CC BY-SA 4.0
 
 ```
-Digitaliza Naguanagua 2026 IMG 6092 (493).jpg
+Barquisimeto14.jpg
 ```
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Boana_crepitans?veaction=edit)**
+**[Abrir el editor](https://es.wikipedia.org/wiki/Obelisco_de_Barquisimeto?veaction=edit)**
 
-## 3. Tintorero (Venezuela)
+## 2. Aeropuerto General Bartolomé Salom
 
-Falta una foto · Lara · 56 visitas en 30 días
+Falta una foto · Carabobo · 32 visitas en 30 días
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Artesania_venezolana_cesteria_000.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg/960px-Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg" width="320" alt="">
 
-De la categoría del lugar en Commons. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_000.jpg) · Veronidae · CC BY-SA 3.0
-
-```
-Artesania venezolana cesteria 000.jpg
-```
-
-<img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Artesania_venezolana_cesteria_001.jpg" width="320" alt="">
-
-De la categoría del lugar en Commons. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_001.jpg) · Veronidae · CC BY-SA 3.0
+De la categoría del lugar en Commons. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg) · André Du-pont · GFDL 1.2
 
 ```
-Artesania venezolana cesteria 001.jpg
+Venezuelan Navy Agusta AB-212AS AADPR-1.jpg
 ```
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Artesania_venezolana_cesteria_002.jpg" width="320" alt="">
+**[Abrir el editor](https://es.wikipedia.org/wiki/Aeropuerto_General_Bartolom%C3%A9_Salom?veaction=edit)**
 
-De la categoría del lugar en Commons. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Artesania_venezolana_cesteria_002.jpg) · Veronidae · CC BY-SA 3.0
+## 3. Catedral de Mérida (Venezuela)
 
-```
-Artesania venezolana cesteria 002.jpg
-```
+Dato que falta en Wikidata · Mérida
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Tintorero_(Venezuela)?veaction=edit)**
+A este elemento le falta la descripción en español.
 
-## 4. Tequeño
+Propuesta: **catedral en Mérida, Venezuela** (El tipo y el lugar que ya figuran en Wikidata). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q5758503%7CDes%7C%22catedral%20en%20M%C3%A9rida%2C%20Venezuela%22)
 
-Frase de Wikipedia sin fuente · Venezuela · 1099 visitas en 30 días
+**[Abrir en Wikidata](https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q5758503/es)**
 
-Sección «Variedades»:
+## 4. Catedral de Nuestra Señora de la Asunción
 
-> Para 2025, empiezan a circular por redes sociales un tequeño con el relleno de los ingredientes de un pan de jamón, los cuales contienen jamón ahumado, aceituna y pasas.
+Dato que falta en Wikidata · Aragua
 
-1. [Ver la frase en el artículo](https://es.wikipedia.org/wiki/Teque%C3%B1o#:~:text=Para%202025%2C%20empiezan%20a%20circular,ahumado%2C%20aceituna%20y%20pasas.)
-2. Busca una fuente que diga lo mismo
-3. Añade la cita y borra el aviso «cita requerida»
+A este elemento le falta la descripción en español.
 
-Buscar en: [Web](https://www.google.com/search?q=%22Teque%C3%B1o%22+2025+Venezuela) · [Libros](https://www.google.com/search?tbm=bks&q=%22Teque%C3%B1o%22+2025+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Teque%C3%B1o%22+2025+Venezuela) · [SciELO](https://search.scielo.org/?q=Teque%C3%B1o+2025+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Teque%C3%B1o%22+2025+Venezuela)
+Propuesta: **catedral católica en Maracay, Venezuela** (El tipo y el lugar que ya figuran en Wikidata). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q25414252%7CDes%7C%22catedral%20cat%C3%B3lica%20en%20Maracay%2C%20Venezuela%22)
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Teque%C3%B1o?veaction=edit&section=2)**
+**[Abrir en Wikidata](https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q25414252/es)**
 
-## 5. Digitaliza Mérida 2026
+## 5. Esta semana: Romanian Orthodox Metropolia of the Americas
 
-¿Qué lugar es este? · Mérida
+Traducción corta · Desde el inglés
+
+Artículo original: [Romanian Orthodox Metropolia of the Americas](https://en.wikipedia.org/wiki/Romanian_Orthodox_Metropolia_of_the_Americas) · 144 palabras · 5 referencias.
+
+**[Abrir el traductor](https://es.wikipedia.org/wiki/Special:ContentTranslation?page=Romanian+Orthodox+Metropolia+of+the+Americas&from=en&to=es&targettitle=Romanian+Orthodox+Metropolia+of+the+Americas)**
+
+## 6. Esta semana: Digitaliza Naguanagua 2026
+
+¿Qué lugar es este? · Carabobo
 
 Si lo reconoces, escribe el lugar en la descripción de Commons.
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/WikiSendero_Venezuela_-_183.jpg/960px-WikiSendero_Venezuela_-_183.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg" width="320" alt="">
 
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:WikiSendero_Venezuela_-_183.jpg) · Luxbane · CC BY-SA 4.0
+Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg) · Lacamaradefran · CC BY-SA 4.0
 
 ```
-WikiSendero Venezuela - 183.jpg
+Digitaliza Naguanagua 2026 IMG 20260729 112148.jpg
 ```
 
-**[Abrir en Commons](https://commons.wikimedia.org/w/index.php?action=edit&title=File%3AWikiSendero_Venezuela_-_183.jpg)**
+**[Abrir en Commons](https://commons.wikimedia.org/w/index.php?action=edit&title=File%3ADigitaliza_Naguanagua_2026_IMG_20260729_112148.jpg)**
 
 ## Métricas
 
@@ -104,6 +84,10 @@ WikiSendero Venezuela - 183.jpg
 | De ellas, de CLISI | 0 |
 | Citas añadidas | 1 |
 | Lugares identificados en Commons | 0 |
+| Datos añadidos en Wikidata | 0 |
+| Artículos creados o traducidos | 0 |
+| Ediciones totales en Wikidata | 522 |
+| Ediciones totales en Commons | 3159 |
 | Fotos de CLISI usadas en Wikipedia | 4 de 4545 |
 | Visitas en 30 días a artículos con esas fotos | 3037 |
 
