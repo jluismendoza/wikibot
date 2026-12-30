@@ -132,14 +132,14 @@ class Pruebas(unittest.TestCase):
         import os
         visto = []
         resp = type("R", (), {"status_code": 200})
-        dia = [{"tipo": "cita", "titulo": "A <b> & C", "editar": "https://x/?a=1&b=2"}]
+        dia = [{"id": "cita:7", "tipo": "cita", "titulo": "A <b> & C", "editar": "https://x/?a=1&b=2"}]
         hoy = T0.date()
         self.assertFalse(bot.avisar(CFG, dia, hoy, lambda *a, **k: visto.append(k)))
         os.environ.update(TELEGRAM_TOKEN="t", TELEGRAM_CHAT_ID="1")
         try:
             for h in (3, 7): self.assertTrue(bot.avisar(CFG, dia, hoy, lambda *a, **k: visto.append(k) or resp, hora=h))
         finally: del os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
-        self.assertEqual([v["json"]["disable_notification"] for v in visto], [True, False]); self.assertIn("A &lt;b&gt; &amp; C", visto[0]["json"]["text"])
+        self.assertEqual([v["json"]["disable_notification"] for v in visto], [True, False]); self.assertIn("#cita:7\">A &lt;b&gt; &amp; C", visto[0]["json"]["text"])
 
     def test_reintenta_si_esta_ocupado(self):
         class S:

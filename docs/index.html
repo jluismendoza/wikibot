@@ -44,6 +44,8 @@ a{color:var(--agua)}
 .enlaces a{padding:6px 0}
 button,.boton{font:600 15px/1.2 Montserrat,system-ui,sans-serif;min-height:46px;border-radius:10px;border:1px solid var(--raya);background:#fff;color:var(--mar);padding:0 14px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
 .boton{background:var(--mar);color:#fff;border-color:var(--mar);width:100%}
+article.elegida{outline:3px solid #1fb5d5;outline-offset:2px}
+article{scroll-margin-top:12px}
 .motivos{display:grid;gap:8px;margin-top:8px}
 .dos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .copiar{width:100%;margin-bottom:8px;white-space:normal}
@@ -139,7 +141,7 @@ const VIA={propia:"Foto de Digitaliza Tu Ciudad",wikidata:"Foto que ya usa Wikid
 
 const ROTULO={propia:"Foto de CLISI para este artículo",foto:"Falta una foto",cita:"Esta frase de Wikipedia no tiene fuente",lugar:"¿Qué lugar es este?"};
 function tarjeta(c){
-  const abierta=mem.dia.abiertas.includes(c.id), a=el("article",{class:abierta?"lista":null}), cu=el("div",{class:"cuerpo"});
+  const abierta=mem.dia.abiertas.includes(c.id), a=el("article",{id:c.id,class:abierta?"lista":null}), cu=el("div",{class:"cuerpo"});
   const edita=el("a",{class:"boton",href:web(c.editar),target:"_blank",rel:"noopener",on:()=>{if(!abierta){mem.dia.abiertas.push(c.id);guarda();setTimeout(pinta,300)}}},(abierta?"Volver a abrir ":"Abrir ")+(c.tipo==="lugar"?"en Commons":"el editor"));
   cu.append(el("p",{class:"tipo"},ROTULO[c.tipo]+(c.zona?" · "+c.zona:"")),el("h3",{},c.titulo));
   const paso=(t,...h)=>el("li",{},el("p",{},t),...h), sale=(u,t,k)=>el("a",{class:"boton"+(k||""),href:web(u),target:"_blank",rel:"noopener"},t);
@@ -218,7 +220,14 @@ const lee=async f=>{const r=await fetch(`data/${f}?${Date.now()}`);if(!r.ok)thro
   $("#fecha").textContent="Actualizado el "+g.toLocaleDateString("es-VE",{day:"numeric",month:"long",timeZone:"America/Caracas"});
   if(!DEMO&&Date.now()-g>2*864e5)av.append(el("p",{class:"nota mal"},"El bot lleva más de dos días sin actualizar. Revisa la pestaña Actions en GitHub."));
   if(D.avisos.length)av.append(el("details",{class:"nota"},el("summary",{},`La última corrida dejó ${D.avisos.length===1?"un aviso":D.avisos.length+" avisos"}`),el("ul",{},...D.avisos.map(x=>el("li",{},x)))));
-  pinta();
+  // Los enlaces del aviso de Telegram traen la tarjeta en la dirección: panel#cita:123
+  const ir=()=>{
+    const i=decodeURIComponent(location.hash.slice(1)); if(!i)return;
+    const a=document.getElementById(i);
+    if(a){a.classList.add("elegida");a.scrollIntoView({block:"start"})}
+    else if(/^(propia|foto|cita|lugar):/.test(i))av.append(el("p",{class:"nota"},"Esa tarjeta ya no está en la lista: la resolviste, la descartaste o es de otro día."));
+  };
+  pinta();ir();addEventListener("hashchange",ir);
 })();
 </script>
 </body>

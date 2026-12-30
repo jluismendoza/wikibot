@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.3.1-beta"
+VERSION = "0.3.2-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
@@ -620,7 +620,7 @@ def avisar(cfg, dia, hoy, enviar=None, hora=None):
     e = html.escape
     txt = [f"<b>Baquiano · Aportes a Wikipedia · {hoy:%d/%m}</b>", ""]
     for c in dia:
-        txt.append(f"• {e(ROTULO[c['tipo']])}: <a href=\"{e(c['editar'])}\">{e(c['titulo'])}</a>")
+        txt.append(f"• {e(ROTULO[c['tipo']])}: <a href=\"{e(cfg['panel'])}#{e(c['id'])}\">{e(c['titulo'])}</a>")
     txt += ["", f"<a href=\"{e(cfg['panel'])}\">Abrir el panel</a> · <a href=\"{e(cfg['repositorio'])}/blob/main/HOY.md\">Ver las fotos</a>"]
     if enviar is None:
         import requests
