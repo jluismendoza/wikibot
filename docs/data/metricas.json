@@ -24,7 +24,11 @@
   "articulos": 2,
   "visitas_30d": 3037,
   "propias_puestas": 0,
-  "lugares": 0
+  "lugares": 0,
+  "ed_wikidata": 522,
+  "ed_commons": 3159,
+  "datos_puestos": 0,
+  "articulos_creados": 0
  },
  "base": {
   "fecha": "2026-12-29",
