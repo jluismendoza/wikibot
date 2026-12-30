@@ -3,10 +3,9 @@
   "generado": "2027-01-05T05:20-04:00",
   "nombre": "Baquiano",
   "por_dia": {
-   "propia": 2,
-   "foto": 1,
+   "propia": 1,
    "cita": 1,
-   "lugar": 1
+   "dato": 2
   },
   "avisos": [],
   "hechas": [],
@@ -217,7 +216,153 @@
     ],
     "ver": "https://es.wikipedia.org/",
     "con_ref": false
+   },
+   {
+    "visitas": null,
+    "editar": "https://www.wikidata.org/",
+    "fotos": [
+     {
+      "archivo": "Plaza de Ejemplo 01.jpg",
+      "mini": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20fill%3D%22%23cfeef6%22/%3E%3Cpath%20d%3D%22M0%20300L150%20180%20280%20270%20420%20140%20600%20280V400H0z%22%20fill%3D%22%237fc9dc%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2270%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20fill%3D%22%2318336c%22%20text-anchor%3D%22middle%22%3EFoto%20de%20ejemplo%3C/text%3E%3C/svg%3E",
+      "pagina": "https://commons.wikimedia.org/",
+      "autor": "Autoría de ejemplo",
+      "licencia": "CC BY-SA 4.0",
+      "describe": "Imagen de ejemplo",
+      "via": "propia",
+      "segura": true,
+      "rapido": "https://www.wikidata.org/"
+     },
+     {
+      "archivo": "Plaza de Ejemplo 02.jpg",
+      "mini": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20fill%3D%22%23e4eaf5%22/%3E%3Cpath%20d%3D%22M0%20300L150%20180%20280%20270%20420%20140%20600%20280V400H0z%22%20fill%3D%22%239db0d6%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2270%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20fill%3D%22%2318336c%22%20text-anchor%3D%22middle%22%3EFoto%20de%20ejemplo%3C/text%3E%3C/svg%3E",
+      "pagina": "https://commons.wikimedia.org/",
+      "autor": "Autoría de ejemplo",
+      "licencia": "CC BY-SA 4.0",
+      "describe": "Imagen de ejemplo",
+      "via": "propia",
+      "segura": true,
+      "rapido": "https://www.wikidata.org/"
+     }
+    ],
+    "rapido": "https://www.wikidata.org/",
+    "id": "dato:Q1-P18",
+    "tipo": "dato",
+    "clase": "imagen",
+    "q": "Q1",
+    "titulo": "Museo Imaginado",
+    "zona": "Aragua",
+    "valor": "x.jpg",
+    "fuente": "Foto de Digitaliza Tu Ciudad"
+   },
+   {
+    "visitas": null,
+    "editar": "https://www.wikidata.org/",
+    "fotos": [],
+    "rapido": "https://www.wikidata.org/",
+    "id": "dato:Q2-P625",
+    "tipo": "dato",
+    "clase": "coordenadas",
+    "q": "Q2",
+    "titulo": "Capilla de Prueba",
+    "zona": "Lara",
+    "valor": "10.0, -69.0",
+    "fuente": "Artículo de Wikipedia en español",
+    "mapa": "https://www.openstreetmap.org/",
+    "ver": "https://www.wikidata.org/"
+   },
+   {
+    "visitas": null,
+    "editar": "https://www.wikidata.org/",
+    "fotos": [],
+    "rapido": "https://www.wikidata.org/",
+    "id": "dato:Q3-Des",
+    "tipo": "dato",
+    "clase": "descripcion",
+    "q": "Q3",
+    "titulo": "Puente Supuesto",
+    "zona": "Mérida",
+    "valor": "puente en el municipio Supuesto, Venezuela",
+    "fuente": "El tipo y el lugar que ya figuran en Wikidata"
+   },
+   {
+    "visitas": null,
+    "editar": "https://www.wikidata.org/",
+    "fotos": [],
+    "rapido": "https://www.wikidata.org/",
+    "id": "traduccion:Q4",
+    "tipo": "traduccion",
+    "q": "Q4",
+    "titulo": "Laguna de Ejemplo",
+    "zona": "Desde el inglés",
+    "original": "Example Lagoon",
+    "palabras": 240,
+    "refs": 5,
+    "idiomas": 4,
+    "ver": "https://www.wikidata.org/"
+   },
+   {
+    "visitas": null,
+    "editar": "https://www.wikidata.org/",
+    "fotos": [
+     {
+      "archivo": "Plaza de Ejemplo 01.jpg",
+      "mini": "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20600%20400%22%3E%3Crect%20width%3D%22600%22%20height%3D%22400%22%20fill%3D%22%23cfeef6%22/%3E%3Cpath%20d%3D%22M0%20300L150%20180%20280%20270%20420%20140%20600%20280V400H0z%22%20fill%3D%22%237fc9dc%22/%3E%3Ctext%20x%3D%22300%22%20y%3D%2270%22%20font-family%3D%22sans-serif%22%20font-size%3D%2230%22%20fill%3D%22%2318336c%22%20text-anchor%3D%22middle%22%3EFoto%20de%20ejemplo%3C/text%3E%3C/svg%3E",
+      "pagina": "https://commons.wikimedia.org/",
+      "autor": "Autoría de ejemplo",
+      "licencia": "CC BY-SA 4.0",
+      "describe": "Imagen de ejemplo",
+      "via": "propia",
+      "segura": true
+     }
+    ],
+    "rapido": "https://www.wikidata.org/",
+    "id": "articulo:Q5",
+    "tipo": "articulo",
+    "q": "Q5",
+    "titulo": "Especie ficticia",
+    "zona": "Especie",
+    "ver": "https://www.wikidata.org/",
+    "secciones": [
+     "Introducción",
+     "Descripción",
+     "Distribución",
+     "Referencias"
+    ],
+    "fuentes": [
+     {
+      "titulo": "Estudio de ejemplo 1",
+      "url": "https://doi.org/",
+      "anio": 2001,
+      "medio": "Revista de ejemplo 1"
+     },
+     {
+      "titulo": "Estudio de ejemplo 2",
+      "url": "https://doi.org/",
+      "anio": 2002,
+      "medio": "Revista de ejemplo 2"
+     },
+     {
+      "titulo": "Estudio de ejemplo 3",
+      "url": "https://doi.org/",
+      "anio": 2003,
+      "medio": "Revista de ejemplo 3"
+     }
+    ]
    }
+  ],
+  "semanal": {
+   "traduccion": 1,
+   "lugar": 1
+  },
+  "mensual": {
+   "articulo": 1
+  },
+  "semana": [
+   "traduccion:Q4",
+   "lugar:1"
+  ],
+  "mes": [
+   "articulo:Q5"
   ]
  },
  "metricas": {
@@ -233,7 +378,11 @@
    "articulos": 35,
    "visitas_30d": 12500,
    "propias_puestas": 9,
-   "lugares": 6
+   "lugares": 6,
+   "ed_wikidata": 180,
+   "ed_commons": 3100,
+   "datos_puestos": 8,
+   "articulos_creados": 1
   },
   "semanas": [
    {

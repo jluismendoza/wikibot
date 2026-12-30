@@ -46,6 +46,9 @@ button,.boton{font:600 15px/1.2 Montserrat,system-ui,sans-serif;min-height:46px;
 .boton{background:var(--mar);color:#fff;border-color:var(--mar);width:100%}
 article.elegida{outline:3px solid #1fb5d5;outline-offset:2px}
 article{scroll-margin-top:12px}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px;text-align:center;font-size:13px;color:var(--gris)}
+.tres div{background:var(--velo);border-radius:10px;padding:10px 4px}
+.tres b{display:block;font-size:20px;color:var(--mar);font-variant-numeric:tabular-nums}
 .motivos{display:grid;gap:8px;margin-top:8px}
 .dos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .copiar{width:100%;margin-bottom:8px;white-space:normal}
@@ -72,6 +75,7 @@ footer{font-size:13px;color:var(--gris);padding-top:26px;padding-bottom:90px}
   <div id="avisos"></div>
   <section class="dia" aria-live="polite"><strong id="cuenta">Cargando…</strong><div class="pasos" id="pasos"></div></section>
   <section id="tarjetas"></section>
+  <section id="largas"></section>
   <section id="metricas"></section>
 </main>
 <footer><span id="codigo" hidden><a>Ver el código fuente</a>. </span>Desarrollado por el <a href="https://clisi.org">Centro Latinoamericano de Investigaciones sobre Internet (CLISI)</a>. Código abierto con licencia AGPL v3 y atribución obligatoria. No está afiliado a la Fundación Wikimedia. Cada foto conserva su autor y su licencia en Wikimedia Commons.</footer>
@@ -86,10 +90,27 @@ const hoy=()=>new Date().toLocaleDateString("en-CA",{timeZone:"America/Caracas"}
 const masDias=n=>new Date(Date.now()+n*864e5).toLocaleDateString("en-CA",{timeZone:"America/Caracas"});
 // Lo que decides aqui se guarda solo en este navegador
 const CLAVE=DEMO?"baquiano-ejemplo":"baquiano";
-let mem={descartadas:{},despues:{},vistas:{},hechas:{},motivos:{},dia:{}};
+let mem={descartadas:{},despues:{},vistas:{},hechas:{},motivos:{},largas:{},dia:{}};
 try{Object.assign(mem,JSON.parse(localStorage.getItem(CLAVE)||"{}"))}catch{}
 const guarda=()=>{try{localStorage.setItem(CLAVE,JSON.stringify(mem))}catch{}};
 let D,M;const sinVer=new Set();
+const tipoDe=i=>i.split(":")[0];
+const diaria=c=>c.tipo in D.por_dia||!(c.tipo in (D.semanal||{})||c.tipo in (D.mensual||{}));
+// Periodo en curso: el lunes de esta semana o el mes
+const periodo=t=>{const h=hoy();if(t in (D.mensual||{}))return h.slice(0,7);
+  const d=new Date(h+"T12:00:00Z");d.setUTCDate(d.getUTCDate()-(d.getUTCDay()+6)%7);return d.toISOString().slice(0,10)};
+// Una por semana o por mes: se queda hasta que la hagas, y si la descartas entra otra
+function elegirLargas(cual,ids){
+  const h=hoy(),hechas=new Set(D.hechas),out=[];
+  for(const [t,n] of Object.entries(cual||{})){
+    if(mem.largas[t]===periodo(t))continue;
+    const cs=[...[...sinVer].map(i=>D.tarjetas.find(c=>c.id===i)),...(ids||[]).map(i=>D.tarjetas.find(c=>c.id===i)),...D.tarjetas]
+      .filter(c=>c&&c.tipo===t&&!hechas.has(c.id)&&!mem.hechas[c.id]&&!mem.descartadas[c.id]&&!((mem.despues[c.id]||"")>h));
+    out.push(...[...new Set(cs)].slice(0,n));
+  }
+  out.forEach(c=>mem.vistas[c.id]=1);
+  return out;
+}
 
 function elegirDia(){
   const h=hoy(), hechas=new Set(D.hechas);
@@ -100,11 +121,12 @@ function elegirDia(){
   for(const [i,t] of Object.entries(mem.hechas)){
     if(t>=Date.parse(D.generado))continue;
     delete mem.hechas[i];
-    if(!hechas.has(i)&&porId[i])sinVer.add(i);
+    if(!hechas.has(i)&&porId[i]){sinVer.add(i);delete mem.largas[tipoDe(i)]}
     mem.dia.hechas=mem.dia.hechas.filter(x=>x!==i||hechas.has(i));
   }
   const libre=c=>c&&!mem.hechas[c.id]&&!mem.dia.hechas.includes(c.id)&&!mem.descartadas[c.id]&&!((mem.despues[c.id]||"")>h);
-  mem.dia.ids=mem.dia.ids.filter(i=>libre(porId[i])||(mem.dia.abiertas.includes(i)&&porId[i]));
+  mem.dia.ids=mem.dia.ids.filter(i=>tipoDe(i) in D.por_dia&&(libre(porId[i])||(mem.dia.abiertas.includes(i)&&porId[i])));
+  mem.dia.ids=mem.dia.ids.filter((i,k)=>mem.dia.ids.slice(0,k).filter(x=>tipoDe(x)===tipoDe(i)).length<D.por_dia[tipoDe(i)]);
   for(const [tipo,n] of Object.entries(D.por_dia)){
     let hay=[...mem.dia.ids,...mem.dia.hechas].filter(i=>i.startsWith(tipo+":")).length;
     for(const c of [...[...sinVer].map(i=>porId[i]),...(D.hoy||[]).map(i=>porId[i]).filter(Boolean),...D.tarjetas]){ if(hay>=n)break;
@@ -126,7 +148,7 @@ function pregunta(c,caja){
 }
 function quita(c,accion,motivo){
   const antes=JSON.stringify(mem);
-  if(accion==="descartar"){mem.descartadas[c.id]=hoy();mem.motivos[c.id]={m:motivo,tipo:c.tipo,zona:c.zona||"",titulo:c.titulo,fecha:hoy(),detalle:c.frase||(c.fotos&&c.fotos[0]?c.fotos[0].archivo:"")}} else if(accion==="hecha"){mem.hechas[c.id]=Date.now();mem.dia.hechas.push(c.id);sinVer.delete(c.id)} else mem.despues[c.id]=masDias(1);
+  if(accion==="descartar"){mem.descartadas[c.id]=hoy();mem.motivos[c.id]={m:motivo,tipo:c.tipo,zona:c.zona||"",titulo:c.titulo,fecha:hoy(),detalle:c.frase||(c.clase?c.clase+" ":"")+(c.valor||c.original||"")||(c.fotos&&c.fotos[0]?c.fotos[0].archivo:"")}} else if(accion==="hecha"){mem.hechas[c.id]=Date.now();if(diaria(c))mem.dia.hechas.push(c.id);else mem.largas[c.tipo]=periodo(c.tipo);sinVer.delete(c.id)} else mem.despues[c.id]=masDias(1);
   mem.dia.abiertas=mem.dia.abiertas.filter(i=>i!==c.id);
   guarda();pinta();
   const d=$("#deshacer");d.hidden=false;
@@ -139,15 +161,49 @@ async function copia(b,t){
 }
 const VIA={propia:"Foto de Digitaliza Tu Ciudad",wikidata:"Foto que ya usa Wikidata para este lugar",categoria:"De la categoría del lugar en Commons",cerca:"Tomada a menos de 150 m"};
 
-const ROTULO={propia:"Foto de CLISI para este artículo",foto:"Falta una foto",cita:"Esta frase de Wikipedia no tiene fuente",lugar:"¿Qué lugar es este?"};
+const ROTULO={propia:"Foto de CLISI para este artículo",foto:"Falta una foto",cita:"Esta frase de Wikipedia no tiene fuente",lugar:"¿Qué lugar es este?",dato:"Dato que falta en Wikidata",traduccion:"Traducción corta",articulo:"Artículo que falta"};
+const ABRE={lugar:"en Commons",dato:"en Wikidata",traduccion:"el traductor",articulo:"mi taller"};
+const FALTA={imagen:"una imagen",coordenadas:"las coordenadas",fecha:"la fecha de fundación",descripcion:"la descripción en español"};
 function tarjeta(c){
   const abierta=mem.dia.abiertas.includes(c.id), a=el("article",{id:c.id,class:abierta?"lista":null}), cu=el("div",{class:"cuerpo"});
-  const edita=el("a",{class:"boton",href:web(c.editar),target:"_blank",rel:"noopener",on:()=>{if(!abierta){mem.dia.abiertas.push(c.id);guarda();setTimeout(pinta,300)}}},(abierta?"Volver a abrir ":"Abrir ")+(c.tipo==="lugar"?"en Commons":"el editor"));
+  const edita=el("a",{class:"boton",href:web(c.editar),target:"_blank",rel:"noopener",on:()=>{if(!abierta){mem.dia.abiertas.push(c.id);guarda();setTimeout(pinta,300)}}},(abierta?"Volver a abrir ":"Abrir ")+(ABRE[c.tipo]||"el editor"));
   cu.append(el("p",{class:"tipo"},ROTULO[c.tipo]+(c.zona?" · "+c.zona:"")),el("h3",{},c.titulo));
   const paso=(t,...h)=>el("li",{},el("p",{},t),...h), sale=(u,t,k)=>el("a",{class:"boton"+(k||""),href:web(u),target:"_blank",rel:"noopener"},t);
   if(sinVer.has(c.id))cu.append(el("p",{class:"nota"},"Marcaste esta como hecha, pero el bot no encontró el cambio. Revisa si se publicó."));
   let guia;
-  if(c.tipo!=="cita"){
+  const abre=()=>{if(!abierta){mem.dia.abiertas.push(c.id);guarda()}};
+  if(c.tipo==="traduccion"){
+    pon2(cu,el("p",{},`Existe en ${c.idiomas} ${c.idiomas===1?"idioma":"idiomas"} y no en español. Tiene ${num(c.palabras)} palabras y ${c.refs} referencias.`));
+    guia=[paso("Lee el original y decide si te animas.",sale(c.ver,`Leer «${c.original}»`," claro")),
+      paso("Abre el traductor. Corrige cada párrafo con tus palabras: Wikipedia avisa si dejas la traducción automática casi igual.",edita),
+      paso("Comprueba que las referencias pasaron, revisa el título y publica.")];
+  }else if(c.tipo==="articulo"){
+    if(c.fotos.length){const x=c.fotos[0];a.append(el("img",{class:"foto",alt:x.describe||x.archivo,loading:"lazy",src:web(x.mini)}));
+      const b=el("button",{class:"copiar",on:()=>copia(b,x.archivo)},"Copiar el nombre de la foto de CLISI");cu.append(b)}
+    guia=[paso("Abre las fuentes y comprueba que hablen del tema a fondo. Si no alcanzan, descártala.",el("ul",{},...c.fuentes.map(f=>el("li",{},el("a",{href:web(f.url),target:"_blank",rel:"noopener"},f.titulo),` (${[f.medio,f.anio].filter(Boolean).join(", ")})`)))),
+      paso(c.secciones.length?"Usa estas secciones, que son las habituales en artículos parecidos.":"Mira cómo está hecho un artículo parecido y copia su orden.",c.secciones.length?el("ul",{},...c.secciones.map(s=>el("li",{},s))):null),
+      paso("Escríbelo con tus palabras en tu taller, sin texto de IA. Cuando esté listo, publícalo.",edita)];
+  }else if(c.tipo==="dato"){
+    cu.append(el("p",{},`En Wikidata le falta ${FALTA[c.clase]}.`));
+    let f=c.fotos[0];
+    const rapido=sale(f?f.rapido:c.rapido,"Cargarlo en QuickStatements");rapido.addEventListener("click",abre);
+    const mano=el("a",{href:web(c.editar),target:"_blank",rel:"noopener",on:abre},"abre el elemento en Wikidata"), final=el("p",{class:"menor"},"Si prefieres hacerlo a mano, ",mano,".");
+    if(f){
+      const img=el("img",{class:"foto",loading:"lazy"}),pie=el("p",{class:"menor"}),minis=el("div",{class:"minis"});
+      const pon=x=>{f=x;img.src=web(x.mini);img.alt=x.describe||x.archivo;rapido.href=web(x.rapido);
+        pie.replaceChildren(el("a",{href:web(x.pagina),target:"_blank",rel:"noopener"},"Ver en Commons"),` · ${x.autor||"Autor en Commons"} · ${x.licencia}`);
+        minis.querySelectorAll("button").forEach((m,i)=>m.setAttribute("aria-pressed",c.fotos[i]===x))};
+      minis.append(...(c.fotos.length>1?c.fotos.map((x,i)=>el("button",{"aria-label":"Foto "+(i+1),on:()=>pon(x)},el("img",{src:web(x.mini),alt:""}))):[]));
+      minis.hidden=c.fotos.length<2;pon(f);a.append(img);
+      guia=[paso(c.fotos.length>1?"Elige la foto que mejor lo muestre y comprueba que sea lo que dice el título.":"Comprueba que la foto sea lo que dice el título.",minis,pie)];
+    }else{
+      cu.append(el("blockquote",{},c.valor),el("p",{class:"menor"},"De dónde sale: "+c.fuente.charAt(0).toLowerCase()+c.fuente.slice(1)+"."));
+      guia=[c.clase==="coordenadas"?paso("Mira el punto en el mapa y comprueba que caiga en el lugar.",sale(c.mapa,"Ver el punto en el mapa"," claro"))
+        :c.clase==="fecha"?paso("Comprueba la fecha en el artículo.",sale(c.ver,"Ver el artículo"," claro"))
+        :paso("Lee la descripción: ¿dice bien qué es y dónde está?",sale("https://www.wikidata.org/wiki/"+c.q,"Ver el elemento"," claro"))];
+    }
+    guia.push(paso("Abre QuickStatements con el dato ya escrito y pulsa Ejecutar (Run).",rapido,final));
+  }else if(c.tipo!=="cita"){
     let f=c.fotos[0];
     const img=el("img",{class:"foto",alt:"",loading:"lazy"}),pie=el("p",{class:"menor"}),
       b=el("button",{class:"copiar",on:()=>copia(b,f.archivo)});
@@ -185,6 +241,8 @@ function pinta(){
   $("#cuenta").textContent=!total?"No hay tarjetas para hoy":!cs.length?"Listas las de hoy. El bot las comprobará en la próxima corrida.":`${n} de ${total} hechas hoy`;
   $("#pasos").replaceChildren(...Array.from({length:total},(_,i)=>el("i",{class:i<n?"si":null})));
   $("#tarjetas").replaceChildren(...cs.map(tarjeta));
+  const sem=elegirLargas(D.semanal,D.semana),mes=elegirLargas(D.mensual,D.mes);guarda();
+  $("#largas").replaceChildren(...(sem.length?[el("h2",{},"Para esta semana"),...sem.map(tarjeta)]:[]),...(mes.length?[el("h2",{},"Para este mes"),...mes.map(tarjeta)]:[]));
   metricas();
 }
 function metricas(){
@@ -194,12 +252,13 @@ function metricas(){
   const semana=M.semanas.length>1?m.ediciones-M.semanas[M.semanas.length-2].ediciones:null;
   const f=(a,b)=>el("tr",{},el("td",{},a),el("td",{},b));
   s.replaceChildren(el("h2",{},"Métricas"),
-    el("div",{},`${num(m.ediciones)} de ${num(M.meta)} ediciones`),
+    el("div",{class:"tres"},...[["Wikipedia",m.ediciones],["Wikidata",m.ed_wikidata],["Commons",m.ed_commons]].map(([a,b])=>el("div",{},el("b",{},num(b)),a))),
+    el("div",{},`Meta en Wikipedia: ${num(m.ediciones)} de ${num(M.meta)} ediciones`),
     el("div",{class:"barra"},el("i",{style:`width:${Math.min(100,m.ediciones/M.meta*100)}%`})),
     el("table",{},el("tbody",{},
-      semana==null?null:f("Ediciones desde el lunes anterior",num(semana)),
+      semana==null?null:f("Ediciones en Wikipedia desde el lunes anterior",num(semana)),
       f("Ediciones en artículos desde el inicio, sin revertir",m.desde_inicio?`${num(m.desde_inicio-m.revertidas)} de ${num(m.desde_inicio)}`:"—"),
-      f("Fotos añadidas",num(m.fotos_puestas)+(m.propias_puestas?` (${num(m.propias_puestas)} de CLISI)`:"")),Object.keys(mem.hechas).length?f("Hechas, por comprobar",num(Object.keys(mem.hechas).length)):null,f("Lugares identificados en Commons",num(m.lugares||0)),f("Citas añadidas",num(m.citas_puestas)),
+      f("Fotos añadidas",num(m.fotos_puestas)+(m.propias_puestas?` (${num(m.propias_puestas)} de CLISI)`:"")),Object.keys(mem.hechas).length?f("Hechas, por comprobar",num(Object.keys(mem.hechas).length)):null,f("Lugares identificados en Commons",num(m.lugares||0)),f("Citas añadidas",num(m.citas_puestas)),f("Datos añadidos en Wikidata",num(m.datos_puestos||0)),f("Artículos creados o traducidos",num(m.articulos_creados||0)),
       f("Fotos de CLISI usadas en Wikipedia",m.fotos_total==null?"—":`${num(m.fotos_en_uso)} de ${num(m.fotos_total)}`),
       f("Visitas en 30 días a los artículos con fotos de CLISI",num(m.visitas_30d)),
       f("Tarjetas descartadas en este navegador",vis?`${desc} de ${vis} (${pct} %)`:"—"),
@@ -225,7 +284,7 @@ const lee=async f=>{const r=await fetch(`data/${f}?${Date.now()}`);if(!r.ok)thro
     const i=decodeURIComponent(location.hash.slice(1)); if(!i)return;
     const a=document.getElementById(i);
     if(a){a.classList.add("elegida");a.scrollIntoView({block:"start"})}
-    else if(/^(propia|foto|cita|lugar):/.test(i))av.append(el("p",{class:"nota"},"Esa tarjeta ya no está en la lista: la resolviste, la descartaste o es de otro día."));
+    else if(/^(propia|foto|cita|lugar|dato|traduccion|articulo):/.test(i))av.append(el("p",{class:"nota"},"Esa tarjeta ya no está en la lista: la resolviste, la descartaste o es de otro día."));
   };
   pinta();ir();addEventListener("hashchange",ir);
 })();

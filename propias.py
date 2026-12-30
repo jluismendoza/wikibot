@@ -4,6 +4,19 @@ import bot
 import inventario as inv
 
 BINOMIO = re.compile(r"\b([A-Z][a-z]{3,} [a-z]{5,})\b")
+NO_MUESTRA = re.compile(r"frasco|disecci|muestra de|encargado|colecci[oó]n de|pieles", re.I)  # no se ve la especie
+DE_MUSEO = re.compile(r"disecad|taxidermi|museo de zoolog", re.I)  # sirve solo si no hay otra foto
+
+
+def binomios(fotos):
+    """Nombre cientifico -> fotos donde se ve la especie."""
+    por = {}
+    for n, f in fotos.items():
+        if f["ancho"] < 800 or f["mime"] not in ("image/jpeg", "image/png") or NO_MUESTRA.search(f["texto"]):
+            continue
+        for b in {m for t in (f["texto"], *f["cats"]) for m in BINOMIO.findall(t)}:
+            por.setdefault(b, []).append(n)
+    return por
 
 
 def vacias(cfg):
@@ -90,11 +103,7 @@ def cruzar(cfg, fotos, lug, vac):
 
 def taxones(red, cfg, fotos):
     """Especies nombradas en la descripcion que tienen articulo."""
-    por = {}
-    for n, f in fotos.items():
-        for b in {m for t in (f["texto"], *f["cats"]) for m in BINOMIO.findall(t)}:
-            por.setdefault(b, []).append(n)
-    out = {}
+    por, out = binomios(fotos), {}
     for lote in bot.lotes(sorted(por), 50):
         va, bien = {}, set()
         for q in red.wiki(cfg["wiki"], titles="|".join(lote), redirects=1, prop="templates", tllimit="max",
@@ -145,6 +154,10 @@ def cola_propias(red, cfg, estado, previas, lug, paginas, fotos, hoy):
         ya = bot.fotos_en(pg)
         if bot.excluido(cfg, t, pg) or len(ya) > cfg["max_fotos_en_articulo"] or any(bot.norm(x) in nombres for x in ya):
             continue
+        if t in tax and ya:  # un ejemplar disecado no mejora un articulo que ya tiene foto
+            cruce[t] = [x for x in cruce[t] if not DE_MUSEO.search(fotos[x[2]]["texto"])]
+            if not cruce[t]:
+                continue
         if bot.disponible(estado, cfg, f"propia:{pg['pageid']}", hoy):
             cand.append((len(ya) > 0, cruce[t][0][0], -bot.visitas(pg), t, len(ya)))
     cola = []

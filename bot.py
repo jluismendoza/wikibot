@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.3.2-beta"
+VERSION = "0.4.0-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
@@ -30,10 +30,10 @@ class Red:
         self.s.headers["User-Agent"] = f"BaquianoCLISI/{VERSION} (https://clisi.org; {contacto}) python-requests"
         self.pausa = pausa
 
-    def json(self, url, params):
+    def json(self, url, params, intentos=5):
         import requests
         espera, fallo = 5, ""
-        for _ in range(5):
+        for _ in range(intentos):
             time.sleep(self.pausa)
             try:
                 r = self.s.get(url, params=params, timeout=90)
@@ -60,7 +60,7 @@ class Red:
                     raise ErrorApi(f"{url}: HTTP {r.status_code}")
             time.sleep(espera)
             espera = min(espera * 2, 120)
-        raise ErrorApi(f"{url}: sin respuesta tras 5 intentos ({fallo})")
+        raise ErrorApi(f"{url}: sin respuesta tras {intentos} intentos ({fallo})")
 
     def wiki(self, host, **p):
         """Consulta la API de MediaWiki siguiendo la paginacion; devuelve cada bloque."""
@@ -74,7 +74,7 @@ class Red:
                 return
 
     def sparql(self, q):
-        d = self.json("https://query.wikidata.org/sparql", {"query": q, "format": "json"})
+        d = self.json("https://query.wikidata.org/sparql", {"query": q, "format": "json"}, 3)
         return [{k: v["value"] for k, v in f.items()} for f in d["results"]["bindings"]]
 
 
@@ -166,8 +166,8 @@ def excluido(cfg, titulo, pg):
 
 
 # ---------- articulos sin foto ----------
-def lugares(red, cfg, avisos):
-    """Articulos de lugares de cada zona, segun Wikidata."""
+def zonas(red, cfg, avisos):
+    """Elemento de Wikidata de cada zona."""
     out = {}
     for z in cfg["zonas"]:
         qid = None
@@ -180,18 +180,26 @@ def lugares(red, cfg, avisos):
         if not qid:
             avisos.append(f"No se encontró la zona «{z['nombre']}» en Wikipedia; revisar config.json")
             continue
+        out[z["nombre"]] = qid
+    return out
+
+
+def lugares(red, cfg, zon, avisos):
+    """Articulos de lugares de cada zona, segun Wikidata."""
+    out = {}
+    for z, qid in zon.items():
         filas = red.sparql(f"""SELECT ?item ?t (SAMPLE(?i) AS ?img) (SAMPLE(?c) AS ?cat) (SAMPLE(?p) AS ?pt) WHERE {{
   ?item wdt:P131* wd:{qid} ; wdt:P17 wd:{cfg['pais']['wikidata']} .
   ?a schema:about ?item ; schema:isPartOf <https://{cfg['wiki']}/> ; schema:name ?t .
   OPTIONAL {{ ?item wdt:P18 ?i }} OPTIONAL {{ ?item wdt:P373 ?c }} OPTIONAL {{ ?item wdt:P625 ?p }}
 }} GROUP BY ?item ?t""")
         if not filas:
-            avisos.append(f"Wikidata no devolvió artículos para «{z['nombre']}»")
+            avisos.append(f"Wikidata no devolvió artículos para «{z}»")
         for f in filas:
             pt = re.match(r"Point\(([-\d.]+) ([-\d.]+)\)", f.get("pt", ""))
             img = f.get("img", "")
             out.setdefault(f["t"], {
-                "zona": z["nombre"], "cat": f.get("cat"),
+                "zona": z, "cat": f.get("cat"),
                 "p18": unquote(img.rsplit("/", 1)[-1]).replace("_", " ") if img else None,
                 "punto": (float(pt[2]), float(pt[1])) if pt else None})
     return out
@@ -385,9 +393,10 @@ def disponible(estado, cfg, ident, hoy):
     if o.get("hecha"):
         return False
     edad = (hoy - datetime.fromisoformat(o["desde"]).date()).days
-    if edad < cfg["dias_en_cola"]:
+    dura = cfg.get("dias_en_cola_de", {}).get(ident.split(":")[0], cfg["dias_en_cola"])
+    if edad < dura:
         return True
-    if edad < cfg["dias_en_cola"] + cfg["dias_de_descanso"]:
+    if edad < dura + cfg["dias_de_descanso"]:
         return False
     del estado["ofrecidas"][ident]
     return True
@@ -490,7 +499,7 @@ def comprobar(red, cfg, estado, hoy, propias=(), editadas=None):
     for c in contribs:
         ultima[c["title"]] = max(c["timestamp"][:10], ultima.get(c["title"], ""))
     pend = {i: o for i, o in estado["ofrecidas"].items()
-            if not i.startswith("lugar:") and not o.get("hecha") and ultima.get(o["titulo"], "") >= o["desde"]}
+            if i.startswith(("foto:", "propia:", "cita:")) and not o.get("hecha") and ultima.get(o["titulo"], "") >= o["desde"]}
     if pend:
         tits = {o["titulo"] for o in pend.values()}
         img = paginas(red, cfg["wiki"], tits, prop="images", imlimit="max")
@@ -511,7 +520,7 @@ def comprobar(red, cfg, estado, hoy, propias=(), editadas=None):
     if "editcount" not in u:
         raise ErrorApi(f"El usuario «{cfg['usuario']}» no existe en {cfg['wiki']}")
     hechas = [i for i, o in estado["ofrecidas"].items() if o.get("hecha")]
-    return {"ediciones": u["editcount"], "desde_inicio": len(contribs), "revertidas": rev,
+    return {"ultima": ultima, "ediciones": u["editcount"], "desde_inicio": len(contribs), "revertidas": rev,
             "fotos_puestas": sum(i.startswith(("foto:", "propia:")) for i in hechas),
             "propias_puestas": sum(i.startswith("propia:") for i in hechas),
             "lugares": sum(i.startswith("lugar:") for i in hechas),
@@ -549,35 +558,66 @@ VIAS = {"propia": "Foto de Digitaliza Tu Ciudad", "wikidata": "Foto que ya usa W
         "categoria": "De la categoría del lugar en Commons", "cerca": "Tomada a menos de 150 m"}
 
 
+ABRIR = {"lugar": "Abrir en Commons", "dato": "Abrir en Wikidata", "traduccion": "Abrir el traductor", "articulo": "Escribirlo en mi taller"}
+
+
 def llano(t):
     """Texto de terceros sin efecto de formato en Markdown ni HTML."""
     return re.sub(r"([\\`*_\[\]<>|#])", r"\\\1", re.sub(r"\s+", " ", str(t or "")))
 
 
-ROTULO = {"propia": "Foto de CLISI para este artículo", "foto": "Falta una foto", "cita": "Frase de Wikipedia sin fuente", "lugar": "¿Qué lugar es este?"}
+ROTULO = {"propia": "Foto de CLISI para este artículo", "foto": "Falta una foto", "cita": "Frase de Wikipedia sin fuente", "lugar": "¿Qué lugar es este?",
+          "dato": "Dato que falta en Wikidata", "traduccion": "Traducción corta", "articulo": "Artículo que falta"}
+FALTA = {"imagen": "una imagen", "coordenadas": "las coordenadas", "fecha": "la fecha de fundación", "descripcion": "la descripción en español"}
+
+
+def plan(cfg, hoy):
+    """Cuantas tarjetas de cada tipo tocan hoy; una casilla se turna entre dos tipos."""
+    p, d = cfg["plan"], dict(cfg["plan"]["diario"])
+    turno = p["alternas"][hoy.toordinal() % len(p["alternas"])]
+    prim, *resto = d
+    return {prim: d[prim], turno: d.get(turno, 0) + 1, **{k: d[k] for k in resto}}
+
+
+def tomar(cola, tipo, n, vuelta):
+    cs = [c for c in cola if c["tipo"] == tipo]
+    ini = vuelta * n % len(cs) if cs else 0
+    return (cs[ini:] + cs[:ini])[:n]
 
 
 def las_de_hoy(cfg, cola, hoy):
     """Cada dia avanza en la cola para no repetir."""
-    dia = []
-    for tipo, n in cfg["tarjetas_por_dia"].items():
-        cs = [c for c in cola if c["tipo"] == tipo]
-        ini = hoy.toordinal() * n % len(cs) if cs else 0
-        dia += (cs[ini:] + cs[:ini])[:n]
-    return dia
+    alt = cfg["plan"]["alternas"]
+    return [c for tipo, n in plan(cfg, hoy).items() for c in tomar(cola, tipo, n, hoy.toordinal() // (len(alt) if tipo in alt else 1))]
 
 
-def pagina_del_dia(cfg, dia, met, avisos, hoy):
+def las_largas(cfg, cola, hoy):
+    """Las de la semana y la del mes: no cambian hasta que termina el periodo."""
+    lunes = (hoy.toordinal() - 1) // 7
+    return ([c for t, n in cfg["plan"]["semanal"].items() for c in tomar(cola, t, n, lunes)],
+            [c for t, n in cfg["plan"]["mensual"].items() for c in tomar(cola, t, n, hoy.year * 12 + hoy.month)])
+
+
+def pagina_del_dia(cfg, dia, met, avisos, hoy, semana=(), mes=()):
     out = [f"# Aportes del {hoy:%d/%m/%Y}", ""]
     if not dia:
         out += ["Hoy no hay tarjetas.", ""]
-    for i, c in enumerate(dia, 1):
-        out += [f"## {i}. {llano(c['titulo'])}", "",
+    for i, c in enumerate([*dia, *semana, *mes], 1):
+        plazo = "" if c in dia else "Esta semana: " if c in semana else "Este mes: "
+        out += [f"## {i}. {plazo}{llano(c['titulo'])}", "",
                 f"{ROTULO[c['tipo']]} · {llano(c['zona'])}" + (f" · {c['visitas']} visitas en 30 días" if c["visitas"] is not None else ""), ""]
         if c.get("tiene"):
             out += [f"El artículo ya tiene {c['tiene']} foto(s): añade la tuya solo si muestra algo distinto.", ""]
         if c["tipo"] == "lugar":
             out += ["Si lo reconoces, escribe el lugar en la descripción de Commons." + (f" [Ver el punto en el mapa]({c['mapa']})" if c["mapa"] else ""), ""]
+        if c["tipo"] == "dato":
+            out += [f"A este elemento le falta {FALTA[c['clase']]}.", ""] + ([] if c["fotos"] else [f"Propuesta: **{llano(c['valor'])}** ({llano(c['fuente'])}). [Cargar en QuickStatements]({c['rapido']})", ""])
+        elif c["tipo"] == "traduccion":
+            out += [f"Artículo original: [{llano(c['original'])}]({c['ver']}) · {c['palabras']} palabras · {c['refs']} referencias.", ""]
+        elif c["tipo"] == "articulo":
+            out += ["Fuentes encontradas:", ""] + [f"- [{llano(x['titulo'])}]({x['url']}) {x['anio'] or ''}" for x in c["fuentes"]] + [""]
+            if c["secciones"]:
+                out += ["Secciones habituales en artículos parecidos: " + ", ".join(llano(s) for s in c["secciones"]) + ".", ""]
         if c["tipo"] != "cita":
             for f in c["fotos"]:
                 duda = "" if f["segura"] else " **Comprueba que sea este lugar.**"
@@ -593,13 +633,15 @@ def pagina_del_dia(cfg, dia, met, avisos, hoy):
                 out += ["Posibles fuentes (confirma que respaldan la frase):", ""]
                 out += [f"- [{llano(x['titulo'])}]({x['url']}) {x['anio'] or ''}" for x in c["fuentes"]] + [""]
             out += ["Buscar en: " + " · ".join(f"[{b['sitio']}]({b['url']})" for b in c["busquedas"]), ""]
-        out += [f"**[{'Abrir en Commons' if c['tipo'] == 'lugar' else 'Abrir el editor'}]({c['editar']})**", ""]
+        out += [f"**[{ABRIR.get(c['tipo'], 'Abrir el editor')}]({c['editar']})**", ""]
     m = met.get("actual")
     if m:
         out += ["## Métricas", "", "| | |", "|---|---:|", f"| Ediciones en Wikipedia | {m['ediciones']} de {met['meta']} |",
                 f"| En artículos desde el inicio, sin revertir | {m['desde_inicio'] - m['revertidas']} de {m['desde_inicio']} |",
                 f"| Fotos añadidas | {m['fotos_puestas']} |", f"| De ellas, de CLISI | {m.get('propias_puestas', 0)} |", f"| Citas añadidas | {m['citas_puestas']} |",
-                f"| Lugares identificados en Commons | {m.get('lugares', 0)} |"]
+                f"| Lugares identificados en Commons | {m.get('lugares', 0)} |", f"| Datos añadidos en Wikidata | {m.get('datos_puestos', 0)} |",
+                f"| Artículos creados o traducidos | {m.get('articulos_creados', 0)} |", f"| Ediciones totales en Wikidata | {m.get('ed_wikidata', '—')} |",
+                f"| Ediciones totales en Commons | {m.get('ed_commons', '—')} |"]
         if "fotos_en_uso" in m:
             out += [f"| Fotos de CLISI usadas en Wikipedia | {m['fotos_en_uso']} de {m['fotos_total']} |",
                     f"| Visitas en 30 días a artículos con esas fotos | {m['visitas_30d']} |"]
@@ -610,7 +652,7 @@ def pagina_del_dia(cfg, dia, met, avisos, hoy):
 
 
 # ---------- aviso por Telegram ----------
-def avisar(cfg, dia, hoy, enviar=None, hora=None):
+def avisar(cfg, dia, hoy, enviar=None, hora=None, largas=()):
     """Mensaje privado con las tarjetas del dia, sin sonido antes de las 7 a. m. Sin credenciales no hace nada."""
     hora = datetime.now(CARACAS).hour if hora is None else hora
     clave, chat = os.environ.get("TELEGRAM_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
@@ -618,9 +660,11 @@ def avisar(cfg, dia, hoy, enviar=None, hora=None):
         print("Telegram: sin configurar" if dia else "Telegram: hoy no hay tarjetas")
         return False
     e = html.escape
-    txt = [f"<b>Baquiano · Aportes a Wikipedia · {hoy:%d/%m}</b>", ""]
-    for c in dia:
-        txt.append(f"• {e(ROTULO[c['tipo']])}: <a href=\"{e(cfg['panel'])}#{e(c['id'])}\">{e(c['titulo'])}</a>")
+    linea = lambda c: f"• {e(ROTULO[c['tipo']])}: <a href=\"{e(cfg['panel'])}#{e(c['id'])}\">{e(c['titulo'])}</a>"
+    txt = [f"<b>Baquiano · Aportes a Wikipedia · {hoy:%d/%m}</b>", ""] + [linea(c) for c in dia]
+    for nombre, cs in largas:
+        if cs:
+            txt += ["", f"<b>{nombre}</b>"] + [linea(c) for c in cs]
     txt += ["", f"<a href=\"{e(cfg['panel'])}\">Abrir el panel</a> · <a href=\"{e(cfg['repositorio'])}/blob/main/HOY.md\">Ver las fotos</a>"]
     if enviar is None:
         import requests
@@ -651,7 +695,7 @@ def guardar(nombre, d):
 
 
 def correr(red, cfg, ahora=None):
-    import propias as pr
+    import datos, nuevos, propias as pr
     ahora = ahora or datetime.now(CARACAS)
     hoy, avisos = ahora.date(), []
     estado = leer("estado.json", {"inicio": hoy.isoformat(), "ofrecidas": {}, "sin_foto": {}})
@@ -659,8 +703,12 @@ def correr(red, cfg, ahora=None):
     previas = leer("tarjetas.json", {}).get("tarjetas", [])
 
     def intenta(nombre, f, si_falla):
+        t0 = time.time()
         try:
-            return f()
+            r = f()
+            if time.time() - t0 > 20:
+                print(f"{nombre}: {time.time() - t0:.0f} s")
+            return r
         except (ErrorApi, KeyError, IndexError, StopIteration, TypeError, ValueError, AttributeError) as e:
             avisos.append(f"{nombre}: {type(e).__name__} {e}")
             return si_falla
@@ -670,7 +718,17 @@ def correr(red, cfg, ahora=None):
     propias = intenta("Inventario de fotos", lambda: pr.leer_inventario(red, cfg, hoy, recientes), None) \
         or leer("inventario.json", {}).get("fotos", {})
     act = intenta("Comprobación de ediciones", lambda: comprobar(red, cfg, estado, hoy, propias, editadas), None)
-    lug = intenta("Lista de artículos", lambda: lugares(red, cfg, avisos), {})
+    if act:
+        ultima = act.pop("ultima")
+        intenta("Comprobación de artículos nuevos", lambda: nuevos.comprobar_nuevos(red, cfg, estado, ultima, hoy), None)
+    intenta("Comprobación de datos en Wikidata", lambda: datos.comprobar_datos(red, cfg, estado, hoy), None)
+    mas = {f"ed_{k}": n for k, h in (("wikidata", datos.WD), ("commons", COMMONS))
+           if (n := intenta(f"Ediciones en {h}", lambda: next(red.wiki(h, list="users", ususers=cfg["usuario"], usprop="editcount"))["users"][0]["editcount"], None)) is not None}
+    lista = [i for i, o in estado["ofrecidas"].items() if o.get("hecha")]
+    mas["datos_puestos"] = sum(i.startswith("dato:") for i in lista)
+    mas["articulos_creados"] = sum(i.startswith(("traduccion:", "articulo:")) for i in lista)
+    zon = intenta("Zonas", lambda: zonas(red, cfg, avisos), {})
+    lug = intenta("Lista de artículos", lambda: lugares(red, cfg, zon, avisos), {}) if zon else {}
     vigentes = lambda tipo: [c for c in previas if c["tipo"] == tipo
                              and not estado["ofrecidas"].get(c["id"], {}).get("hecha")]
     # si algo falla se conserva la cola de ayer, nunca se vacia el panel
@@ -682,12 +740,16 @@ def correr(red, cfg, ahora=None):
     lugs = (vigentes("lugar") if sin is None else []) if lugs is None else lugs
     salvo = {c["titulo"] for c in mias}
     fotos = intenta("Fotos", lambda: cola_fotos(red, cfg, estado, previas, lug, pgs, salvo, hoy, avisos), None) if pgs else None
-    citas = intenta("Citas", lambda: cola_citas(red, cfg, estado, previas, lug, hoy), None)
+    citas = intenta("Citas", lambda: cola_citas(red, cfg, estado, previas, lug, hoy), None) if lug else None
     fotos = vigentes("foto") if fotos is None else fotos
     citas = vigentes("cita") if citas is None else citas
+    dats = intenta("Datos de Wikidata", lambda: datos.cola_datos(red, cfg, estado, previas, zon, propias, hoy), None) if zon else None
+    trad = intenta("Traducciones", lambda: nuevos.cola_traducciones(red, cfg, estado, previas, hoy, avisos), None)
+    arts = intenta("Artículos que faltan", lambda: nuevos.cola_articulos(red, cfg, estado, previas, zon, propias, hoy), None) if zon else None
+    dats, trad, arts = (vigentes(t) if x is None else x for t, x in (("dato", dats), ("traduccion", trad), ("articulo", arts)))
 
     if act:
-        met["actual"] = {**met.get("actual", {}), **act}
+        met["actual"] = {**met.get("actual", {}), **mas, **act}
         met.setdefault("base", {"fecha": hoy.isoformat(), "ediciones": act["ediciones"]})
     if hoy.weekday() == 0 or "fotos_en_uso" not in met.get("actual", {}):
         al = intenta("Uso de fotos en Commons", lambda: alcance(red, cfg), None)
@@ -697,20 +759,29 @@ def correr(red, cfg, ahora=None):
             met["semanas"].append({"fecha": hoy.isoformat(), **met["actual"]})
     met["meta"] = cfg["meta_ediciones"]
 
-    cola = mias + fotos + citas + lugs
+    cola = mias + fotos + citas + dats + trad + lugs + arts
+    semana, mes = las_largas(cfg, cola, hoy)
     dia = las_de_hoy(cfg, cola, hoy)
     guardar("estado.json", estado)
     guardar("metricas.json", met)
     guardar("tarjetas.json", {
         "generado": ahora.isoformat(timespec="minutes"), "version": VERSION, "nombre": cfg["nombre"],
         "repositorio": cfg.get("repositorio", ""),
-        "usuario": cfg["usuario"], "por_dia": cfg["tarjetas_por_dia"], "avisos": avisos,
+        "usuario": cfg["usuario"], "por_dia": plan(cfg, hoy), "semanal": cfg["plan"]["semanal"], "mensual": cfg["plan"]["mensual"],
+        "semana": [c["id"] for c in semana], "mes": [c["id"] for c in mes], "avisos": avisos,
         "hechas": [i for i, o in estado["ofrecidas"].items() if o.get("hecha")], "hoy": [c["id"] for c in dia], "tarjetas": cola})
-    (DATOS / "HOY.md").write_text(pagina_del_dia(cfg, dia, met, avisos, hoy), "utf-8")
-    print(f"{cfg['nombre']} {VERSION}: {len(mias)} con foto propia, {len(fotos)} sin foto, {len(citas)} de cita, {len(lugs)} por identificar")
+    (DATOS / "HOY.md").write_text(pagina_del_dia(cfg, dia, met, avisos, hoy, semana, mes), "utf-8")
+    print(f"{cfg['nombre']} {VERSION}: {len(mias)} con foto propia, {len(fotos)} sin foto, {len(citas)} de cita, {len(lugs)} por identificar, "
+          f"{len(dats)} de datos, {len(trad)} de traducción, {len(arts)} de artículo")
     for a in avisos:
         print("AVISO:", a)
-    avisar(cfg, dia, hoy)
+    largas = [("Para esta semana", semana)] if hoy.weekday() == 0 or not estado.get("largas") else []
+    if hoy.day == 1 or not estado.get("largas"):
+        largas.append(("Para este mes", mes))
+    avisar(cfg, dia, hoy, largas=largas)
+    if not estado.get("largas") and (semana or mes):
+        estado["largas"] = hoy.isoformat()  # la primera vez se anuncian aunque no sea lunes ni dia 1
+        guardar("estado.json", estado)
     return 0 if cola else 1
 
 

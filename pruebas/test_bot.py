@@ -16,7 +16,8 @@ class Falsa(bot.Red):
     def __init__(self):
         self.pausa = 0
         self.caida = set()
-        self.contribs, self.commons = [], []
+        self.contribs, self.commons, self.datos = [], [], []
+        self.wd, self.ents, self.otros = None, {}, {}
         self.propias = {"Digitaliza Cabudare 1.jpg": "Vista de la Iglesia Tres", "Digitaliza Cabudaré 1.jpg": "Vista de la Iglesia Tres", "Digitaliza Cabudare 2.jpg": "Digitaliza Cabudare 2025"}
         self.arts = {
             "Plaza Uno": {"pageid": 1, "v": 90, "images": ["Archivo:Mapa de Lara.png"], "txt": ""},
@@ -31,16 +32,35 @@ class Falsa(bot.Red):
 
     def sparql(self, q):
         if "wikidata" in self.caida: raise bot.ErrorApi("wikidata caida")
+        if self.wd is None and ("SAMPLE(?dd)" in q or "wikibase:sitelinks" in q or "VALUES" in q): return []
+        if "SAMPLE(?dd)" in q: return self.wd["elementos"] if "wd:Q1 " in q else []
+        if "wikibase:sitelinks" in q: return self.wd["faltan"] if "en.wikipedia" in q else []
+        if "P225 ?n . FILTER" in q: return [{"item": "http://e/Q30", "n": "Boana crepitans"}]
+        if "P183" in q: return []
+        if "P105" in q: return [{"item": "http://e/Q31", "n": "Boana crepitans"}]
+        if "VALUES ?g" in q or "DISTINCT ?t WHERE" in q: return []
         if "wd:Q1 " not in q: return []
         return [{"item": "x", "t": t, "pt": "Point(-69.3 10.06)", **({"img": "http://c/Plaza%20Uno%20vista.jpg"} if t == "Plaza Uno" else {})} for t in ("Plaza Uno", "Plaza Dos", "Universidad Yacambú", "Iglesia Tres")]
 
-    def json(self, url, p):
+    def json(self, url, p, intentos=5):
+        if "wikidata.org" in url:
+            if "wikidata" in self.caida: raise bot.ErrorApi("wikidata caida")
+            return {"entities": {q: self.ents.get(q, {}) for q in p["ids"].split("|")}}
+        if self.wd and "Boana" in p["query.bibliographic"]:
+            return {"message": {"items": [{"title": [f"Canto de Boana crepitans {i}"], "DOI": f"10.2/{i}", "container-title": [f"Revista {'ABCD'[i % 4]}"]} for i in range(5)]}}
         return {"message": {"items": [{"title": ["Iglesia Tres: un templo levantado por vecinos"], "DOI": "10.1/x", "issued": {"date-parts": [[2001]]}},
                                       {"title": ["Aves de la Iglesia Tres"], "DOI": "10.1/y"}]}}
 
     def wiki(self, host, **p):
         if host in self.caida: raise bot.ErrorApi("caida")
         l, pr = p.get("list"), p.get("prop", "")
+        if l == "users": yield {"users": [{"editcount": {bot.COMMONS: 3000, "www.wikidata.org": 170}.get(host, 90 + len(self.contribs))}]}; return
+        if host == "www.wikidata.org": yield {"usercontribs": self.datos}; return
+        if l == "logevents": yield {"logevents": [{}] if p["letitle"] == "Borrado" else []}; return
+        if pr == "info" and "inprop" in p: yield {"pages": [{"title": p["titles"], "missing": True}]}; return
+        if host == "en.wikipedia.org":
+            yield {"pages": [{"title": t, "length": 5000, "categories": [], "revisions": [{"slots": {"main": {"content": self.otros[t]}}}]} for t in p["titles"].split("|")]}; return
+        if pr == "coordinates" and host != bot.COMMONS: yield {"pages": [{"title": t, "coordinates": [{"lat": 10.123456, "lon": -69.5}]} for t in p["titles"].split("|")]}; return
         if host == bot.COMMONS:
             if l == "usercontribs":
                 yield {"usercontribs": self.commons}
@@ -62,7 +82,6 @@ class Falsa(bot.Red):
             return
         if l == "search": yield {"search": [{"title": x} for x in ("Iglesia Tres", "Persona", "Mérida (España)", "Chavismo", "Museo")]}
         elif l == "usercontribs": yield {"usercontribs": self.contribs}
-        elif l == "users": yield {"users": [{"editcount": 90 + len(self.contribs)}]}
         elif p.get("tltemplates"): yield {"pages": []}
         elif p.get("redirects"): yield {"pages": [{"title": "Lara", "pageprops": {"wikibase_item": "Q1" if "Lara" in p["titles"] else "Q2"}}]}
         else:
@@ -89,7 +108,7 @@ class Pruebas(unittest.TestCase):
         self.assertTrue(d["tarjetas"][1]["fotos"][0]["segura"])
         self.assertEqual(d["tarjetas"][0]["fotos"][0]["archivo"], "Digitaliza Cabudare 1.jpg")
         h = (bot.DATOS / "HOY.md").read_text("utf-8")
-        self.assertIn("## 1. Iglesia Tres", h); self.assertIn("¿Qué lugar es este?", h); self.assertEqual(len(d["hoy"]), 4)
+        self.assertIn("## 1. Iglesia Tres", h); self.assertIn("¿Qué lugar es este?", h); self.assertEqual(len(d["hoy"]), 2); self.assertEqual(d["semana"], [LUGAR])
         c = d["tarjetas"][2]
         self.assertEqual(d["tarjetas"][3]["frase"], "Tuvo su primera sede en una casona del centro.")
         self.assertEqual((c["frase"], c["seccion"]), ("Fue levantado en 1890 por los vecinos del pueblo.", "Historia"))
@@ -116,8 +135,50 @@ class Pruebas(unittest.TestCase):
         d = self.corre(1)
         self.assertEqual(self.ids(d), a); self.assertTrue(d["avisos"])
 
+    def con_wikidata(self):
+        self.r.propias["Digitaliza rana.jpg"] = "Rana platanera (Boana crepitans) en el río"
+        self.r.propias["Digitaliza frasco.jpg"] = "Frasco con muestra de Boana crepitans"
+        e = lambda q, l, **k: {"item": "http://e/" + q, "l": l, "tipo": "http://e/Q90", "mun": "http://e/Q91", **k}
+        self.r.arts["Capilla"] = {"pageid": 20, "v": 5, "images": ["Archivo:Capilla.jpg"], "txt": "{{Ficha\n| fundación = {{fecha|3|5|1890}}\n}} Se fundó en 1890."}
+        self.r.wd = {"elementos": [e("Q10", "Iglesia Tres", d="x", fecha="1", pt="Point(-69.3 10.06)"), e("Q11", "Capilla", art="Capilla", d="x"),
+                                   e("Q12", "Ermita", pt="Point(-69 10)"), e("Q13", "Universidad Yacambú")],
+                     "faltan": [{"item": "http://e/Q40", "t": "Good Lake", "n": "9"}, {"item": "http://e/Q41", "t": "Gone Lake", "n": "8"}, {"item": "http://e/Q42", "t": "2019 election", "n": "99"}, {"item": "http://e/Q43", "t": "Poor Lake", "n": "7"}]}
+        refs = "".join(f"<ref>https://s{i}.org/a</ref>" for i in range(4))
+        self.r.otros = {"Good Lake": "word " * 200 + refs, "Gone Lake": "word " * 200 + refs, "Poor Lake": "word " * 200}
+        et = lambda t: {"labels": {"es": {"value": t}}}
+        self.r.ents = {"Q90": et("iglesia"), "Q91": et("Municipio Iribarren"), "Q40": et("Lago Bueno"), "Q41": et("Borrado")}
+
+    def test_datos_y_nuevos(self):
+        self.con_wikidata(); d = self.corre(); por = {c["id"]: c for c in d["tarjetas"]}
+        self.assertEqual({i for i in por if i[:4] == "dato"}, {"dato:Q10-P18", "dato:Q30-P18", "dato:Q11-P625", "dato:Q11-P571", "dato:Q12-Des"})
+        self.assertEqual([f["archivo"] for f in por["dato:Q30-P18"]["fotos"]], ["Digitaliza rana.jpg"])  # el frasco no vale
+        self.assertIn("Q11%7CP571%7C%2B1890-05-03T00%3A00%3A00Z%2F11%7CS143%7CQ8449", por["dato:Q11-P571"]["rapido"])
+        self.assertIn("%4010.12346%2F-69.5", por["dato:Q11-P625"]["rapido"])
+        self.assertEqual(por["dato:Q12-Des"]["valor"], "iglesia en el municipio Iribarren, Venezuela")
+        self.assertEqual([c["titulo"] for c in d["tarjetas"] if c["tipo"] == "traduccion"], ["Lago Bueno"])  # sin el borrado, sin el pobre, sin elecciones
+        self.assertEqual(len(por["articulo:Q31"]["fuentes"]), 5)
+        self.assertEqual(list(d["por_dia"]), ["propia", CFG["plan"]["alternas"][T0.toordinal() % 2], "dato"])
+        self.assertEqual((d["semana"][0], d["mes"]), ("traduccion:Q40", ["articulo:Q31"]))
+        self.assertIn("Esta semana: Lago Bueno", (bot.DATOS / "HOY.md").read_text("utf-8"))
+        self.r.datos = [{"title": q, "timestamp": "2027-01-05T20:00:00Z"} for q in ("Q10", "Q12")]
+        self.r.contribs = [{"title": "Lago Bueno", "timestamp": "2027-01-05T20:00:00Z", "tags": []}]
+        self.r.ents.update(Q10={"claims": {"P18": [1]}}, Q12={"claims": {}, "descriptions": []})
+        d = self.corre(1); m = bot.leer("metricas.json", {})["actual"]
+        self.assertEqual(sorted(d["hechas"]), ["dato:Q10-P18", "traduccion:Q40"])
+        self.assertEqual((m["datos_puestos"], m["articulos_creados"], m["ed_wikidata"], m["ed_commons"]), (1, 1, 170, 3000))
+
+    def test_caida_conserva_lo_nuevo(self):
+        self.con_wikidata(); a = self.ids(self.corre()); self.r.caida = {"wikidata"}
+        self.assertEqual(self.ids(self.corre(1)), a)
+
+    def test_fechas(self):
+        import datos
+        f = lambda t: datos.fecha_de_ficha("{{Ficha\n| fundación = " + t + "\n}} Fundada en 1652, 1577 y 1700.")
+        self.assertEqual(f("[[1652]]<ref>de 1999</ref>"), ("1652", "+1652-00-00T00:00:00Z/9")); self.assertEqual(f("8 de enero de 1577")[1], "+1577-01-08T00:00:00Z/11")
+        for t in ("siglo XIX", "1890 o 1895", "hacia 1700", ""): self.assertIsNone(f(t))
+
     def test_descanso(self):
-        self.corre(); self.assertEqual(self.ids(self.corre(25)), []); self.assertIn("foto:1", self.ids(self.corre(120)))
+        self.corre(); self.assertEqual(self.ids(self.corre(25)), [LUGAR]); self.assertIn("foto:1", self.ids(self.corre(120)))
 
     def test_frase(self):
         t = "Intro.\n== Uno ==\nTexto.\n=== Dos ===\nEl 13 de agosto de 1942 sanciona un nuevo Código Civil de Venezuela.<ref name=a/>{{cita requerida}}"
