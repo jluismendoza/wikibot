@@ -1,54 +1,72 @@
-# Aportes del 29/12/2026
+# Aportes del 30/12/2026
 
-## 1. Obelisco de Barquisimeto
+## 1. Teatro Municipal de Valencia (Venezuela)
 
-Foto de CLISI para este artículo · Lara · 225 visitas en 30 días
+Foto de CLISI para este artículo · Carabobo · 107 visitas en 30 días
 
 El artículo ya tiene 1 foto(s): añade la tuya solo si muestra algo distinto.
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Barquisimeto14.jpg/960px-Barquisimeto14.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/DigitalizaTuCiudadValencia_%2853011430931%29.jpg/960px-DigitalizaTuCiudadValencia_%2853011430931%29.jpg" width="320" alt="">
 
-Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Barquisimeto14.jpg) · Carlifernandezt · CC BY-SA 4.0
-
-```
-Barquisimeto14.jpg
-```
-
-**[Abrir el editor](https://es.wikipedia.org/wiki/Obelisco_de_Barquisimeto?veaction=edit)**
-
-## 2. Aeropuerto General Bartolomé Salom
-
-Falta una foto · Carabobo · 32 visitas en 30 días
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg/960px-Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg" width="320" alt="">
-
-De la categoría del lugar en Commons. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg) · André Du-pont · GFDL 1.2
+Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:DigitalizaTuCiudadValencia_(53011430931).jpg) · Centro Latinoamericano de Investigaciones Sobre Interne · CC BY-SA 4.0
 
 ```
-Venezuelan Navy Agusta AB-212AS AADPR-1.jpg
+DigitalizaTuCiudadValencia (53011430931).jpg
 ```
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Aeropuerto_General_Bartolom%C3%A9_Salom?veaction=edit)**
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/DigitalizaTuCiudadValencia_%2853011921383%29.jpg/960px-DigitalizaTuCiudadValencia_%2853011921383%29.jpg" width="320" alt="">
 
-## 3. San Casimiro de Güiripa
+Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:DigitalizaTuCiudadValencia_(53011921383).jpg) · Centro Latinoamericano de Investigaciones Sobre Interne · CC BY-SA 4.0
+
+```
+DigitalizaTuCiudadValencia (53011921383).jpg
+```
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/DigitalizaValenciaCLISI_55.jpg/960px-DigitalizaValenciaCLISI_55.jpg" width="320" alt="">
+
+Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_55.jpg) · Jluismendoza · CC BY-SA 4.0
+
+```
+DigitalizaValenciaCLISI 55.jpg
+```
+
+**[Abrir el editor](https://es.wikipedia.org/wiki/Teatro_Municipal_de_Valencia_(Venezuela)?veaction=edit)**
+
+## 2. Valencia (Venezuela)
+
+Frase de Wikipedia sin fuente · Carabobo · 2837 visitas en 30 días
+
+Sección «Fundación»:
+
+> Uno de dichos ataques sufridos en Borburata ocurrió el 17 de abril de 1555, de la mano de piratas franceses
+
+1. [Ver la frase en el artículo](https://es.wikipedia.org/wiki/Valencia_(Venezuela)#:~:text=Uno%20de%20dichos%20ataques%20sufridos,mano%20de%20piratas%20franceses)
+2. Busca una fuente que diga lo mismo
+3. Añade la cita y borra el aviso «cita requerida»
+
+Buscar en: [Web](https://www.google.com/search?q=%22Borburata%22+%22Valencia%22+%2217+de+abril+de+1555%22+Venezuela) · [Libros](https://www.google.com/search?tbm=bks&q=%22Borburata%22+%22Valencia%22+1555+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Borburata%22+%22Valencia%22+1555+Venezuela) · [SciELO](https://search.scielo.org/?q=Borburata+Valencia+1555+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Borburata%22+%22Valencia%22+1555+Venezuela)
+
+**[Abrir el editor](https://es.wikipedia.org/wiki/Valencia_(Venezuela)?veaction=edit&section=4)**
+
+## 3. Región natural Lago de Maracaibo
+
+Dato que falta en Wikidata · Mérida
+
+A este elemento le falta la descripción en español.
+
+Propuesta: **cuenca hidrográfica en el estado Mérida, Venezuela** (El tipo y el lugar que ya figuran en Wikidata). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q1996660%7CDes%7C%22cuenca%20hidrogr%C3%A1fica%20en%20el%20estado%20M%C3%A9rida%2C%20Venezuela%22)
+
+**[Abrir en Wikidata](https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q1996660/es)**
+
+## 4. Cagua
 
 Dato que falta en Wikidata · Aragua
 
 A este elemento le falta la fecha de fundación.
 
-Propuesta: **1783** (Artículo de Wikipedia en español). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q3068584%7CP571%7C%2B1783-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449)
+Propuesta: **20 de enero de 1620** (Artículo de Wikipedia en español). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q979808%7CP571%7C%2B1620-01-20T00%3A00%3A00Z%2F11%7CS143%7CQ8449)
 
-**[Abrir en Wikidata](https://www.wikidata.org/wiki/Q3068584)**
-
-## 4. Museo de Arte Contemporáneo Mario Abreu
-
-Dato que falta en Wikidata · Aragua
-
-A este elemento le falta la descripción en español.
-
-Propuesta: **museo de arte en Maracay, Venezuela** (El tipo y el lugar que ya figuran en Wikidata). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q18417000%7CDes%7C%22museo%20de%20arte%20en%20Maracay%2C%20Venezuela%22)
-
-**[Abrir en Wikidata](https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q18417000/es)**
+**[Abrir en Wikidata](https://www.wikidata.org/wiki/Q979808)**
 
 ## 5. Esta semana: Helímenas de Jesús Rojo Paredes
 
@@ -90,5 +108,10 @@ Digitaliza Naguanagua 2026 IMG 20260729 112148.jpg
 | Ediciones totales en Commons | 3159 |
 | Fotos de CLISI usadas en Wikipedia | 4 de 4545 |
 | Visitas en 30 días a artículos con esas fotos | 3037 |
+
+## Avisos de la corrida
+
+- Comprobación de artículos nuevos: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)
+- Comprobación de datos en Wikidata: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)
 
 Desarrollado por [CLISI](https://clisi.org).

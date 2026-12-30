@@ -961,6 +961,21 @@
    "titulo": "American Confederation of Venezuela",
    "desde": "2026-12-29",
    "avisos": null
+  },
+  "dato:Q1033503-P571": {
+   "titulo": "Canoabo",
+   "desde": "2026-12-30",
+   "avisos": null
+  },
+  "dato:Q814976-P571": {
+   "titulo": "Bejuma",
+   "desde": "2026-12-30",
+   "avisos": null
+  },
+  "dato:Q2935816-P571": {
+   "titulo": "Canaguá (Mérida)",
+   "desde": "2026-12-30",
+   "avisos": null
   }
  },
  "sin_foto": {
@@ -1151,7 +1166,47 @@
   "articulo:Q3004403": "2026-12-29 Croton grossedentatus: 0 fuentes",
   "articulo:Q3004406": "2026-12-29 Croton guaiquinimae: 0 fuentes",
   "articulo:Q3004427": "2026-12-29 Croton heliaster: 0 fuentes",
-  "articulo:Q3004467": "2026-12-29 Croton huberi: 0 fuentes"
+  "articulo:Q3004467": "2026-12-29 Croton huberi: 0 fuentes",
+  "articulo:Q3004545": "2026-12-30 Croton kaloae: 0 fuentes",
+  "articulo:Q3004722": "2026-12-30 Croton megalodendron: 0 fuentes",
+  "articulo:Q3004807": "2026-12-30 Croton neblinae: 0 fuentes",
+  "articulo:Q4042947": "2026-12-30 Lindmania candelabriformis: 0 fuentes",
+  "articulo:Q15480069": "2026-12-30 Alternanthera pulchella: 0 fuentes",
+  "articulo:Q15568348": "2026-12-30 Achnopogon steyermarkii: 0 fuentes",
+  "articulo:Q15568443": "2026-12-30 Achnopogon virgatus: 0 fuentes",
+  "articulo:Q15548624": "2026-12-30 Coespeletia elongata: 0 fuentes",
+  "articulo:Q15548687": "2026-12-30 Coespeletia timotensis: 2 fuentes",
+  "articulo:Q3338139": "2026-12-30 Neochactas panarei: 0 fuentes",
+  "articulo:Q15548634": "2026-12-30 Coespeletia marcana: 0 fuentes",
+  "articulo:Q15641983": "2026-12-30 Oregocerata colossa: 0 fuentes",
+  "articulo:Q106449891": "2026-12-30 Ummidia neblina: 0 fuentes",
+  "articulo:Q3182676": "2026-12-30 Hemispingus goeringi: 0 fuentes",
+  "articulo:Q3182680": "2026-12-30 Hemispingus reyi: 0 fuentes",
+  "articulo:Q3528471": "2026-12-30 Tillandsia lineatifolia: 0 fuentes",
+  "articulo:Q131440507": "2026-12-30 Palpita esmeralda: 0 fuentes",
+  "articulo:Q15548648": "2026-12-30 Coespeletia moritziana: 2 fuentes",
+  "articulo:Q15548660": "2026-12-30 Coespeletia spicata: 0 fuentes",
+  "articulo:Q15548673": "2026-12-30 Coespeletia thyrsiformis: 0 fuentes",
+  "articulo:Q42976746": "2026-12-30 Casa de la familia Valera: 0 fuentes",
+  "articulo:Q42976763": "2026-12-30 Estadio Don Antonio Herrera Gutiérrez: 0 fuentes",
+  "articulo:Q42976782": "2026-12-30 Iglesia Evangélica Bethania: 0 fuentes",
+  "articulo:Q42976800": "2026-12-30 Museo Arquidiocesano Divina Pastora: 0 fuentes",
+  "articulo:Q42976821": "2026-12-30 Parque Ayacucho: 0 fuentes",
+  "articulo:Q42976845": "2026-12-30 Plaza Pablo Acosta Ortiz o Plaza Altagracia: 0 fuentes",
+  "articulo:Q42976867": "2026-12-30 Plaza Monseñor Aguedo Felipe Alvarado: 0 fuentes",
+  "articulo:Q42976879": "2026-12-30 Fondo Documental del Concejo Legislativo del Estado Lara: 0 fuentes",
+  "articulo:Q42976896": "2026-12-30 Casa del Escritorio Jurídico Florencio Jiménez: 0 fuentes",
+  "articulo:Q42976917": "2026-12-30 Iglesia San Antonio de Padua: 1 fuentes",
+  "articulo:Q42976929": "2026-12-30 Plaza Domingo Méndez o La Estación: 0 fuentes",
+  "articulo:Q42976949": "2026-12-30 Puente sobre el Río Turbio: 0 fuentes",
+  "articulo:Q42976974": "2026-12-30 Centro Histórico de Santa Rosa: 0 fuentes",
+  "articulo:Q42977000": "2026-12-30 Sede de la Sociedad de Artesanos: 0 fuentes",
+  "articulo:Q42977033": "2026-12-30 Sede de la Sociedad de la Divina Pastora: 0 fuentes",
+  "articulo:Q42977083": "2026-12-30 Tarima principal de El Cercado: 0 fuentes",
+  "articulo:Q42977127": "2026-12-30 Bodega Coromoto: 0 fuentes",
+  "articulo:Q42977156": "2026-12-30 Lomas de la Loyera: 0 fuentes",
+  "articulo:Q42977187": "2026-12-30 Capilla José Gregorio Hernández: 0 fuentes",
+  "articulo:Q42977215": "2026-12-30 Casa Chiossone: 0 fuentes"
  },
  "largas": "2026-12-29"
 }
