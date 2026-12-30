@@ -1,24 +1,8 @@
 # Aportes del 29/12/2026
 
-## 1. Boana crepitans
+## 1. Crax daubentoni
 
-Foto de CLISI para este artículo · Especie · 103 visitas en 30 días
-
-El artículo ya tiene 2 foto(s): añade la tuya solo si muestra algo distinto.
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg" width="320" alt="">
-
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg) · Lacamaradefran · CC BY-SA 4.0
-
-```
-Digitaliza Naguanagua 2026 IMG 6092 (493).jpg
-```
-
-**[Abrir el editor](https://es.wikipedia.org/wiki/Boana_crepitans?veaction=edit)**
-
-## 2. Crax daubentoni
-
-Foto de CLISI para este artículo · Especie · 94 visitas en 30 días
+Foto de CLISI para este artículo · Especie · 91 visitas en 30 días
 
 El artículo ya tiene 2 foto(s): añade la tuya solo si muestra algo distinto.
 
@@ -32,9 +16,25 @@ Digitaliza Naguanagua 2026 IMG 6092 (519).jpg
 
 **[Abrir el editor](https://es.wikipedia.org/wiki/Crax_daubentoni?veaction=edit)**
 
+## 2. Boana crepitans
+
+Foto de CLISI para este artículo · Especie · 90 visitas en 30 días
+
+El artículo ya tiene 2 foto(s): añade la tuya solo si muestra algo distinto.
+
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg" width="320" alt="">
+
+Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg) · Lacamaradefran · CC BY-SA 4.0
+
+```
+Digitaliza Naguanagua 2026 IMG 6092 (493).jpg
+```
+
+**[Abrir el editor](https://es.wikipedia.org/wiki/Boana_crepitans?veaction=edit)**
+
 ## 3. Tintorero (Venezuela)
 
-Falta una foto · Lara · 58 visitas en 30 días
+Falta una foto · Lara · 56 visitas en 30 días
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Artesania_venezolana_cesteria_000.jpg" width="320" alt="">
 
@@ -64,7 +64,7 @@ Artesania venezolana cesteria 002.jpg
 
 ## 4. Tequeño
 
-Frase de Wikipedia sin fuente · Venezuela · 1142 visitas en 30 días
+Frase de Wikipedia sin fuente · Venezuela · 1099 visitas en 30 días
 
 Sección «Variedades»:
 
@@ -98,7 +98,7 @@ WikiSendero Venezuela - 183.jpg
 
 | | |
 |---|---:|
-| Ediciones en Wikipedia | 93 de 500 |
+| Ediciones en Wikipedia | 103 de 500 |
 | En artículos desde el inicio, sin revertir | 1 de 1 |
 | Fotos añadidas | 0 |
 | De ellas, de CLISI | 0 |

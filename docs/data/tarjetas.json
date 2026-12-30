@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-29T17:56-04:00",
- "version": "0.3.0-beta",
+ "generado": "2026-12-29T20:16-04:00",
+ "version": "0.3.1-beta",
  "nombre": "Baquiano",
  "repositorio": "https://github.com/jluismendoza/wikibot",
  "usuario": "Jluismendoza",
@@ -15,8 +15,8 @@
   "cita:166652"
  ],
  "hoy": [
-  "propia:2573442",
   "propia:1194190",
+  "propia:2573442",
   "foto:5936997",
   "cita:282264",
   "lugar:2c7b7801688f"
@@ -69,7 +69,7 @@
    "tipo": "propia",
    "titulo": "Flor de Venezuela",
    "zona": "Lara",
-   "visitas": 213,
+   "visitas": 207,
    "editar": "https://es.wikipedia.org/wiki/Flor_de_Venezuela?veaction=edit",
    "fotos": [
     {
@@ -111,7 +111,7 @@
    "tipo": "propia",
    "titulo": "Diclidurus albus",
    "zona": "Especie",
-   "visitas": 178,
+   "visitas": 165,
    "editar": "https://es.wikipedia.org/wiki/Diclidurus_albus?veaction=edit",
    "fotos": [
     {
@@ -153,7 +153,7 @@
    "tipo": "propia",
    "titulo": "Municipio Guaraque",
    "zona": "Mérida",
-   "visitas": 116,
+   "visitas": 115,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Guaraque?veaction=edit",
    "fotos": [
     {
@@ -191,33 +191,11 @@
    "hay": 5
   },
   {
-   "id": "propia:2573442",
-   "tipo": "propia",
-   "titulo": "Boana crepitans",
-   "zona": "Especie",
-   "visitas": 103,
-   "editar": "https://es.wikipedia.org/wiki/Boana_crepitans?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (493).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Frasco con muestra de Hypsiboas crepitans (actualmente conocido como Boana crepitans). Museo de Zoología de la Universidad de Carabobo, Venezuela",
-     "via": "propia",
-     "segura": true
-    }
-   ],
-   "tiene": 2,
-   "hay": 1
-  },
-  {
    "id": "propia:1194190",
    "tipo": "propia",
    "titulo": "Crax daubentoni",
    "zona": "Especie",
-   "visitas": 94,
+   "visitas": 91,
    "editar": "https://es.wikipedia.org/wiki/Crax_daubentoni?veaction=edit",
    "fotos": [
     {
@@ -235,11 +213,33 @@
    "hay": 1
   },
   {
+   "id": "propia:2573442",
+   "tipo": "propia",
+   "titulo": "Boana crepitans",
+   "zona": "Especie",
+   "visitas": 90,
+   "editar": "https://es.wikipedia.org/wiki/Boana_crepitans?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (493).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28493%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(493).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Frasco con muestra de Hypsiboas crepitans (actualmente conocido como Boana crepitans). Museo de Zoología de la Universidad de Carabobo, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 2,
+   "hay": 1
+  },
+  {
    "id": "propia:2166054",
    "tipo": "propia",
    "titulo": "Teatro Ateneo de Maracay",
    "zona": "Aragua",
-   "visitas": 47,
+   "visitas": 42,
    "editar": "https://es.wikipedia.org/wiki/Teatro_Ateneo_de_Maracay?veaction=edit",
    "fotos": [
     {
@@ -281,7 +281,7 @@
    "tipo": "propia",
    "titulo": "Catedral de Maracay",
    "zona": "Aragua",
-   "visitas": 39,
+   "visitas": 36,
    "editar": "https://es.wikipedia.org/wiki/Catedral_de_Maracay?veaction=edit",
    "fotos": [
     {
@@ -323,7 +323,7 @@
    "tipo": "propia",
    "titulo": "Trachops cirrhosus",
    "zona": "Especie",
-   "visitas": 29,
+   "visitas": 28,
    "editar": "https://es.wikipedia.org/wiki/Trachops_cirrhosus?veaction=edit",
    "fotos": [
     {
@@ -407,7 +407,7 @@
    "tipo": "propia",
    "titulo": "Cynomops planirostris",
    "zona": "Especie",
-   "visitas": 19,
+   "visitas": 17,
    "editar": "https://es.wikipedia.org/wiki/Cynomops_planirostris?veaction=edit",
    "fotos": [
     {
@@ -439,7 +439,7 @@
    "tipo": "propia",
    "titulo": "Jardín Botánico de Naguanagua",
    "zona": "Carabobo",
-   "visitas": 16,
+   "visitas": 14,
    "editar": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_Naguanagua?veaction=edit",
    "fotos": [
     {
@@ -481,7 +481,7 @@
    "tipo": "propia",
    "titulo": "Myotis albescens",
    "zona": "Especie",
-   "visitas": 14,
+   "visitas": 13,
    "editar": "https://es.wikipedia.org/wiki/Myotis_albescens?veaction=edit",
    "fotos": [
     {
@@ -565,7 +565,7 @@
    "tipo": "propia",
    "titulo": "Cabudare",
    "zona": "Lara",
-   "visitas": 387,
+   "visitas": 365,
    "editar": "https://es.wikipedia.org/wiki/Cabudare?veaction=edit",
    "fotos": [
     {
@@ -607,7 +607,7 @@
    "tipo": "propia",
    "titulo": "Naguanagua",
    "zona": "Carabobo",
-   "visitas": 357,
+   "visitas": 346,
    "editar": "https://es.wikipedia.org/wiki/Naguanagua?veaction=edit",
    "fotos": [
     {
@@ -649,7 +649,7 @@
    "tipo": "propia",
    "titulo": "Obelisco de Barquisimeto",
    "zona": "Lara",
-   "visitas": 235,
+   "visitas": 225,
    "editar": "https://es.wikipedia.org/wiki/Obelisco_de_Barquisimeto?veaction=edit",
    "fotos": [
     {
@@ -671,7 +671,7 @@
    "tipo": "propia",
    "titulo": "Teatro Municipal de Valencia (Venezuela)",
    "zona": "Carabobo",
-   "visitas": 110,
+   "visitas": 107,
    "editar": "https://es.wikipedia.org/wiki/Teatro_Municipal_de_Valencia_(Venezuela)?veaction=edit",
    "fotos": [
     {
@@ -713,7 +713,7 @@
    "tipo": "propia",
    "titulo": "Catedral basílica de Nuestra Señora del Socorro (Valencia)",
    "zona": "Carabobo",
-   "visitas": 83,
+   "visitas": 79,
    "editar": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Socorro_(Valencia)?veaction=edit",
    "fotos": [
     {
@@ -839,7 +839,7 @@
    "tipo": "foto",
    "titulo": "Palmarito (Mérida)",
    "zona": "Mérida",
-   "visitas": 236,
+   "visitas": 228,
    "editar": "https://es.wikipedia.org/wiki/Palmarito_(M%C3%A9rida)?veaction=edit",
    "fotos": [
     {
@@ -875,11 +875,31 @@
    ]
   },
   {
+   "id": "foto:4243145",
+   "tipo": "foto",
+   "titulo": "Parroquia Madre María de San José",
+   "zona": "Aragua",
+   "visitas": 177,
+   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Logia Luz del Universo N° 123.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "autor": "Muago",
+     "licencia": "CC0",
+     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
+     "via": "cerca",
+     "segura": false
+    }
+   ]
+  },
+  {
    "id": "foto:784807",
    "tipo": "foto",
    "titulo": "Municipio Zamora (Aragua)",
    "zona": "Aragua",
-   "visitas": 179,
+   "visitas": 176,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Zamora_(Aragua)?veaction=edit",
    "fotos": [
     {
@@ -905,31 +925,11 @@
    ]
   },
   {
-   "id": "foto:4243145",
-   "tipo": "foto",
-   "titulo": "Parroquia Madre María de San José",
-   "zona": "Aragua",
-   "visitas": 178,
-   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Logia Luz del Universo N° 123.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "autor": "Muago",
-     "licencia": "CC0",
-     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
-     "via": "cerca",
-     "segura": false
-    }
-   ]
-  },
-  {
    "id": "foto:1419822",
    "tipo": "foto",
    "titulo": "Timotes",
    "zona": "Mérida",
-   "visitas": 175,
+   "visitas": 163,
    "editar": "https://es.wikipedia.org/wiki/Timotes?veaction=edit",
    "fotos": [
     {
@@ -969,7 +969,7 @@
    "tipo": "foto",
    "titulo": "Municipio José Rafael Revenga",
    "zona": "Aragua",
-   "visitas": 118,
+   "visitas": 115,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Jos%C3%A9_Rafael_Revenga?veaction=edit",
    "fotos": [
     {
@@ -1009,7 +1009,7 @@
    "tipo": "foto",
    "titulo": "Canaguá (Mérida)",
    "zona": "Mérida",
-   "visitas": 82,
+   "visitas": 81,
    "editar": "https://es.wikipedia.org/wiki/Canagu%C3%A1_(M%C3%A9rida)?veaction=edit",
    "fotos": [
     {
@@ -1049,7 +1049,7 @@
    "tipo": "foto",
    "titulo": "Tintorero (Venezuela)",
    "zona": "Lara",
-   "visitas": 58,
+   "visitas": 56,
    "editar": "https://es.wikipedia.org/wiki/Tintorero_(Venezuela)?veaction=edit",
    "fotos": [
     {
@@ -1089,7 +1089,7 @@
    "tipo": "foto",
    "titulo": "San Joaquín (Carabobo)",
    "zona": "Carabobo",
-   "visitas": 51,
+   "visitas": 47,
    "editar": "https://es.wikipedia.org/wiki/San_Joaqu%C3%ADn_(Carabobo)?veaction=edit",
    "fotos": [
     {
@@ -1129,7 +1129,7 @@
    "tipo": "foto",
    "titulo": "Santa Apolonia (Mérida)",
    "zona": "Mérida",
-   "visitas": 49,
+   "visitas": 46,
    "editar": "https://es.wikipedia.org/wiki/Santa_Apolonia_(M%C3%A9rida)?veaction=edit",
    "fotos": [
     {
@@ -1189,7 +1189,7 @@
    "tipo": "foto",
    "titulo": "Pico El Toro",
    "zona": "Mérida",
-   "visitas": 31,
+   "visitas": 30,
    "editar": "https://es.wikipedia.org/wiki/Pico_El_Toro?veaction=edit",
    "fotos": [
     {
@@ -1289,7 +1289,7 @@
    "tipo": "cita",
    "titulo": "Valencia (Venezuela)",
    "zona": "Carabobo",
-   "visitas": 2937,
+   "visitas": 2837,
    "editar": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)?veaction=edit&section=4",
    "ver": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)#:~:text=Uno%20de%20dichos%20ataques%20sufridos,mano%20de%20piratas%20franceses",
    "regla": 2,
@@ -1327,7 +1327,7 @@
    "tipo": "cita",
    "titulo": "Mérida (Venezuela)",
    "zona": "Mérida",
-   "visitas": 2344,
+   "visitas": 2275,
    "editar": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)?veaction=edit&section=3",
    "ver": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)#:~:text=Sin%20embargo%2C%20los%20alrededores%20de,Sierra%20de%20La%20Culata.",
    "regla": 2,
@@ -1384,7 +1384,7 @@
    "tipo": "cita",
    "titulo": "Choroní",
    "zona": "Aragua",
-   "visitas": 740,
+   "visitas": 715,
    "editar": "https://es.wikipedia.org/wiki/Choron%C3%AD?veaction=edit&section=6",
    "ver": "https://es.wikipedia.org/wiki/Choron%C3%AD#:~:text=El%20cacao%20Chuao%20%28o%20Porcelana%29%2C,de%20aroma%20y%20sabor.",
    "regla": 2,
@@ -1429,7 +1429,7 @@
    "tipo": "cita",
    "titulo": "Cagua",
    "zona": "Aragua",
-   "visitas": 504,
+   "visitas": 463,
    "editar": "https://es.wikipedia.org/wiki/Cagua?veaction=edit&section=5",
    "ver": "https://es.wikipedia.org/wiki/Cagua#:~:text=Adem%C3%A1s%20por%20su%20cercan%C3%ADa%20a,entre%20las%20dos%20ciudades.",
    "regla": 2,
@@ -1474,7 +1474,7 @@
    "tipo": "cita",
    "titulo": "Municipio San Diego (Carabobo)",
    "zona": "Carabobo",
-   "visitas": 325,
+   "visitas": 320,
    "editar": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)?veaction=edit&section=20",
    "ver": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)#:~:text=El%20Himno%20es%20aquel%20que,de%20agosto%20de%201998.",
    "regla": 2,
@@ -1512,7 +1512,7 @@
    "tipo": "cita",
    "titulo": "Municipio Puerto Cabello",
    "zona": "Carabobo",
-   "visitas": 217,
+   "visitas": 211,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello?veaction=edit&section=8",
    "ver": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello#:~:text=En%20la%20Urbanizaci%C3%B3n%20San%20Esteban%2C,cada%2031%20de%20diciembre.",
    "regla": 2,
@@ -1557,7 +1557,7 @@
    "tipo": "cita",
    "titulo": "Isla Multiespacio",
    "zona": "Carabobo",
-   "visitas": 190,
+   "visitas": 187,
    "editar": "https://es.wikipedia.org/wiki/Isla_Multiespacio?veaction=edit&section=3",
    "ver": "https://es.wikipedia.org/wiki/Isla_Multiespacio#:~:text=El%20mismo%20proyecta%20tener%20m%C3%A1s%20300%20habitaciones%3B",
    "regla": 2,
@@ -1595,7 +1595,7 @@
    "tipo": "cita",
    "titulo": "Castillo San Felipe",
    "zona": "Carabobo",
-   "visitas": 169,
+   "visitas": 161,
    "editar": "https://es.wikipedia.org/wiki/Castillo_San_Felipe?veaction=edit&section=3",
    "ver": "https://es.wikipedia.org/wiki/Castillo_San_Felipe#:~:text=Durante%20la%20guerra%20de%20Independencia,de%20la%20Primera%20Rep%C3%BAblica.",
    "regla": 2,
@@ -1640,7 +1640,7 @@
    "tipo": "cita",
    "titulo": "Tragedia de El Limón",
    "zona": "Aragua",
-   "visitas": 117,
+   "visitas": 111,
    "editar": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n#:~:text=Ese%20a%C3%B1o%2C%20200%20alumnos%20de,Acuarios%20de%20El%20Lim%C3%B3n.",
    "regla": 2,
@@ -1678,7 +1678,7 @@
    "tipo": "cita",
    "titulo": "Parque Zoológico y Botánico Bararida",
    "zona": "Lara",
-   "visitas": 108,
+   "visitas": 106,
    "editar": "https://es.wikipedia.org/wiki/Parque_Zool%C3%B3gico_y_Bot%C3%A1nico_Bararida?veaction=edit",
    "ver": "https://es.wikipedia.org/wiki/Parque_Zool%C3%B3gico_y_Bot%C3%A1nico_Bararida#:~:text=En%20el%20parque%20se%20exhibe,en%20peligro%20de%20extinci%C3%B3n.",
    "regla": 2,
@@ -1716,7 +1716,7 @@
    "tipo": "cita",
    "titulo": "Trolmérida",
    "zona": "Mérida",
-   "visitas": 93,
+   "visitas": 87,
    "editar": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida?veaction=edit&section=10",
    "ver": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida#:~:text=Pero%20el%20proyecto%20fue%20modificado,hasta%20la%20capital%20meride%C3%B1a.",
    "regla": 2,
@@ -1830,7 +1830,7 @@
    "tipo": "cita",
    "titulo": "Venezuela",
    "zona": "Venezuela",
-   "visitas": 35373,
+   "visitas": 34093,
    "editar": "https://es.wikipedia.org/wiki/Venezuela?veaction=edit&section=11",
    "ver": "https://es.wikipedia.org/wiki/Venezuela#:~:text=En%20ambos%20casos%20represent%C3%B3%20casi,la%20poblaci%C3%B3n%20del%20momento.",
    "regla": 2,
@@ -1868,7 +1868,7 @@
    "tipo": "cita",
    "titulo": "Hallaca",
    "zona": "Venezuela",
-   "visitas": 10780,
+   "visitas": 10735,
    "editar": "https://es.wikipedia.org/wiki/Hallaca?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Hallaca#:~:text=De%20esta%20pr%C3%A1ctica%20habr%C3%ADa%20surgido,tradicional%20de%20la%20hallaca.",
    "regla": 2,
@@ -1913,7 +1913,7 @@
    "tipo": "cita",
    "titulo": "Tremarctos ornatus",
    "zona": "Venezuela",
-   "visitas": 4436,
+   "visitas": 4246,
    "editar": "https://es.wikipedia.org/wiki/Tremarctos_ornatus?veaction=edit&section=8",
    "ver": "https://es.wikipedia.org/wiki/Tremarctos_ornatus#:~:text=El%20proyecto%20de%20recuperaci%C3%B3n%20y,de%20trabajo%20y%20preparaci%C3%B3n.",
    "regla": 2,
@@ -1970,7 +1970,7 @@
    "tipo": "cita",
    "titulo": "Isla de Margarita",
    "zona": "Venezuela",
-   "visitas": 4317,
+   "visitas": 4178,
    "editar": "https://es.wikipedia.org/wiki/Isla_de_Margarita?veaction=edit&section=9",
    "ver": "https://es.wikipedia.org/wiki/Isla_de_Margarita#:~:text=La%20isla%20de%20Margarita%20posee,un%20peligro%20de%20extinci%C3%B3n.",
    "regla": 2,
@@ -2008,7 +2008,7 @@
    "tipo": "cita",
    "titulo": "Carabobo Fútbol Club",
    "zona": "Venezuela",
-   "visitas": 4068,
+   "visitas": 3925,
    "editar": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club?veaction=edit&section=13",
    "ver": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club#:~:text=Los%20Granadictos%2024%20son%20reconocidos,le%20realizan%20al%20equipo%2C",
    "regla": 2,
@@ -2046,7 +2046,7 @@
    "tipo": "cita",
    "titulo": "Rafael Caldera",
    "zona": "Venezuela",
-   "visitas": 3742,
+   "visitas": 3594,
    "editar": "https://es.wikipedia.org/wiki/Rafael_Caldera?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Rafael_Caldera#:~:text=Sus%20hermanas%2C%20Rosa%20Elena%20y,t%C3%ADo%20materno%2C%20Pl%C3%A1cido%20Rodr%C3%ADguez.",
    "regla": 2,
@@ -2084,7 +2084,7 @@
    "tipo": "cita",
    "titulo": "José Antonio Páez",
    "zona": "Venezuela",
-   "visitas": 2718,
+   "visitas": 2558,
    "editar": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez?veaction=edit&section=6",
    "ver": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez#:~:text=Bol%C3%ADvar%20asciende%20a%20P%C3%A1ez%20en,primera%20lanza%20del%20mundo%22.",
    "regla": 2,
@@ -2141,7 +2141,7 @@
    "tipo": "cita",
    "titulo": "Gloria al Bravo Pueblo",
    "zona": "Venezuela",
-   "visitas": 2428,
+   "visitas": 2289,
    "editar": "https://es.wikipedia.org/wiki/Gloria_al_Bravo_Pueblo?veaction=edit&section=5",
    "ver": "https://es.wikipedia.org/wiki/Gloria_al_Bravo_Pueblo#:~:text=Escrito%20y%20editado%20por%3A%20Samuel%20Joander%20Ariza%20Longa",
    "regla": 2,
@@ -2179,7 +2179,7 @@
    "tipo": "cita",
    "titulo": "La Guaira",
    "zona": "Venezuela",
-   "visitas": 2239,
+   "visitas": 2174,
    "editar": "https://es.wikipedia.org/wiki/La_Guaira?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/La_Guaira#:~:text=La%20ciudad%20era%20antiguamente%20conocida,Puerto%20de%20La%20Guaira.",
    "regla": 2,
@@ -2224,7 +2224,7 @@
    "tipo": "cita",
    "titulo": "Bolívar (moneda)",
    "zona": "Venezuela",
-   "visitas": 2176,
+   "visitas": 2109,
    "editar": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)#:~:text=Posteriormente%2C%20despu%C3%A9s%20de%20varios%20cambios,de%20marzo%20de%201879.",
    "regla": 2,
@@ -2262,7 +2262,7 @@
    "tipo": "cita",
    "titulo": "Billo Frómeta",
    "zona": "Venezuela",
-   "visitas": 1752,
+   "visitas": 1715,
    "editar": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta?veaction=edit",
    "ver": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta#:~:text=Fue%20el%20fundador%20de%20la,Caracas%20Boys%2C%20en%201940.",
    "regla": 2,
@@ -2307,7 +2307,7 @@
    "tipo": "cita",
    "titulo": "Historia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1490,
+   "visitas": 1401,
    "editar": "https://es.wikipedia.org/wiki/Historia_de_Venezuela?veaction=edit&section=16",
    "ver": "https://es.wikipedia.org/wiki/Historia_de_Venezuela#:~:text=Constitu%C3%ADan%20un%20grupo%20social%20caracterizado,conocer%20las%20ideas%20revolucionarias.",
    "regla": 2,
@@ -2345,7 +2345,7 @@
    "tipo": "cita",
    "titulo": "Dependencias federales de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1460,
+   "visitas": 1363,
    "editar": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela?veaction=edit&section=16",
    "ver": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela#:~:text=Cuando%20desembarcaron%20las%20tropas%20venezolanas,Himno%20Nacional%20de%20Venezuela.",
    "regla": 2,
@@ -2383,7 +2383,7 @@
    "tipo": "cita",
    "titulo": "Metro de Caracas",
    "zona": "Venezuela",
-   "visitas": 1390,
+   "visitas": 1347,
    "editar": "https://es.wikipedia.org/wiki/Metro_de_Caracas?veaction=edit&section=16",
    "ver": "https://es.wikipedia.org/wiki/Metro_de_Caracas#:~:text=Finalmente%2C%20el%2022%20de%20octubre,Metro%20de%20Los%20Teques.",
    "regla": 2,
@@ -2421,7 +2421,7 @@
    "tipo": "cita",
    "titulo": "Independencia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1370,
+   "visitas": 1271,
    "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit&section=14",
    "ver": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela#:~:text=La%20Batalla%20de%20%C3%9Arica%20fue,del%20campo%20de%20batalla.",
    "regla": 2,
@@ -2459,7 +2459,7 @@
    "tipo": "cita",
    "titulo": "Puerto Ordaz",
    "zona": "Venezuela",
-   "visitas": 1281,
+   "visitas": 1230,
    "editar": "https://es.wikipedia.org/wiki/Puerto_Ordaz?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Puerto_Ordaz#:~:text=Puerto%20Ordaz%20representa%20uno%20de,de%20una%20gran%20ciudad.",
    "regla": 2,
@@ -2504,7 +2504,7 @@
    "tipo": "cita",
    "titulo": "Tequeño",
    "zona": "Venezuela",
-   "visitas": 1142,
+   "visitas": 1099,
    "editar": "https://es.wikipedia.org/wiki/Teque%C3%B1o?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Teque%C3%B1o#:~:text=Para%202025%2C%20empiezan%20a%20circular,ahumado%2C%20aceituna%20y%20pasas.",
    "regla": 2,
