@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.3.0-beta"
+VERSION = "0.3.1-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
@@ -610,14 +610,15 @@ def pagina_del_dia(cfg, dia, met, avisos, hoy):
 
 
 # ---------- aviso por Telegram ----------
-def avisar(cfg, dia, hoy, enviar=None):
-    """Mensaje privado con las tarjetas del dia. Sin credenciales no hace nada."""
+def avisar(cfg, dia, hoy, enviar=None, hora=None):
+    """Mensaje privado con las tarjetas del dia, sin sonido antes de las 7 a. m. Sin credenciales no hace nada."""
+    hora = datetime.now(CARACAS).hour if hora is None else hora
     clave, chat = os.environ.get("TELEGRAM_TOKEN", "").strip(), os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not (clave and chat and dia):
         print("Telegram: sin configurar" if dia else "Telegram: hoy no hay tarjetas")
         return False
     e = html.escape
-    txt = [f"<b>Aportes a Wikipedia · {hoy:%d/%m}</b>", ""]
+    txt = [f"<b>Baquiano · Aportes a Wikipedia · {hoy:%d/%m}</b>", ""]
     for c in dia:
         txt.append(f"• {e(ROTULO[c['tipo']])}: <a href=\"{e(c['editar'])}\">{e(c['titulo'])}</a>")
     txt += ["", f"<a href=\"{e(cfg['panel'])}\">Abrir el panel</a> · <a href=\"{e(cfg['repositorio'])}/blob/main/HOY.md\">Ver las fotos</a>"]
@@ -626,7 +627,8 @@ def avisar(cfg, dia, hoy, enviar=None):
         enviar = requests.post
     try:
         r = enviar(f"https://api.telegram.org/bot{clave}/sendMessage", timeout=30, json={
-            "chat_id": chat, "text": "\n".join(txt), "parse_mode": "HTML", "link_preview_options": {"is_disabled": True}})
+            "chat_id": chat, "text": "\n".join(txt), "parse_mode": "HTML", "disable_notification": hora < 7,
+            "link_preview_options": {"is_disabled": True}})
         ok = r.status_code == 200
         print("Telegram: enviado" if ok else f"Telegram: rechazado (HTTP {r.status_code})")
     except Exception as x:  # nunca mostrar la direccion: contiene la clave

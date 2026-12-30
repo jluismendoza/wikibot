@@ -1,7 +1,9 @@
 name: Baquiano diario
 on:
   schedule:
-    - cron: "17 6 * * *"   # 2:17 a. m. en Caracas (GitHub suele retrasarla)
+    # GitHub retrasa estas corridas varias horas: se pide pasada la medianoche de Caracas para tenerla en la mañana
+    - cron: "7 4 * * *"    # 0:07 en Caracas
+    - cron: "43 8 * * *"   # 4:43 en Caracas, respaldo: si la primera ya corrió hoy, no hace nada
   workflow_dispatch:
 permissions:
   contents: write
@@ -12,17 +14,30 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Una sola corrida automática por día
+        id: guardia
+        run: |
+          ultima=$(grep -o '"generado": "[0-9-]*' docs/data/tarjetas.json | cut -d'"' -f4)
+          if [ "${{ github.event_name }}" = schedule ] && [ "$ultima" = "$(TZ=America/Caracas date +%F)" ]; then
+            echo "Hoy ya corrió"; echo "hacer=no" >> "$GITHUB_OUTPUT"
+          else echo "hacer=si" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-python@v6
+        if: steps.guardia.outputs.hacer == 'si'
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+        if: steps.guardia.outputs.hacer == 'si'
       - run: python -m unittest discover pruebas
+        if: steps.guardia.outputs.hacer == 'si'
       - run: python bot.py
+        if: steps.guardia.outputs.hacer == 'si'
         env:
           TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Guardar datos
-        if: always()
+        if: always() && steps.guardia.outputs.hacer == 'si'
         run: |
           git config user.name "baquiano-bot"
           git config user.email "info@clisi.org"

@@ -136,9 +136,10 @@ class Pruebas(unittest.TestCase):
         hoy = T0.date()
         self.assertFalse(bot.avisar(CFG, dia, hoy, lambda *a, **k: visto.append(k)))
         os.environ.update(TELEGRAM_TOKEN="t", TELEGRAM_CHAT_ID="1")
-        try: self.assertTrue(bot.avisar(CFG, dia, hoy, lambda *a, **k: visto.append(k) or resp))
+        try:
+            for h in (3, 7): self.assertTrue(bot.avisar(CFG, dia, hoy, lambda *a, **k: visto.append(k) or resp, hora=h))
         finally: del os.environ["TELEGRAM_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
-        self.assertEqual(len(visto), 1); self.assertIn("A &lt;b&gt; &amp; C", visto[0]["json"]["text"])
+        self.assertEqual([v["json"]["disable_notification"] for v in visto], [True, False]); self.assertIn("A &lt;b&gt; &amp; C", visto[0]["json"]["text"])
 
     def test_reintenta_si_esta_ocupado(self):
         class S:

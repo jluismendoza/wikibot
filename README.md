@@ -8,7 +8,7 @@ En **Actions**, abrir «Baquiano diario» y pulsar **Run workflow**. Las tarjeta
 
 Si el repositorio pasa a ser público, el panel web se activa en **Settings › Pages**, con la rama `main` y la carpeta `/docs`.
 
-Después corre solo cada día. Está programado a las 2:17 a. m., hora de Caracas, pero GitHub puede retrasarlo varias horas. Con `?ejemplo` al final de la dirección, el panel web muestra datos ficticios.
+Después corre solo cada día. Está programado pasada la medianoche de Caracas, con un respaldo a las 4:43 a. m., porque GitHub suele retrasarlo varias horas. Corre una sola vez al día y el aviso llega sin sonido si es antes de las 7 a. m. Con `?ejemplo` al final de la dirección, el panel web muestra datos ficticios.
 
 ## Aviso por Telegram
 
