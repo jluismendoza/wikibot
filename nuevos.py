@@ -29,11 +29,11 @@ def faltantes(red, cfg, idioma):
     """Temas del pais con articulo en otro idioma y no en este."""
     p = cfg["pais"]["wikidata"]
     return red.sparql(f"""SELECT DISTINCT ?item ?t ?n WHERE {{
-  {{ ?item wdt:P17 wd:{p} }} UNION {{ ?item wdt:P27 wd:{p} ; wdt:P570 ?m }}
+  {{ ?item wdt:P17 wd:{p} FILTER NOT EXISTS {{ ?item wdt:P17 ?otro . FILTER(?otro != wd:{p}) }} }} UNION {{ ?item wdt:P27 wd:{p} ; wdt:P570 ?m }}
   ?a schema:about ?item ; schema:isPartOf <https://{idioma}.wikipedia.org/> ; schema:name ?t .
   ?item wikibase:sitelinks ?n .
   FILTER NOT EXISTS {{ ?b schema:about ?item ; schema:isPartOf <https://{cfg['wiki']}/> }}
-}} ORDER BY DESC(?n) LIMIT 400""")
+}} ORDER BY DESC(?n) LIMIT 1200""")
 
 
 def cola_traducciones(red, cfg, estado, previas, hoy, avisos):
@@ -134,6 +134,10 @@ def cola_articulos(red, cfg, estado, previas, zonas, fotos, hoy):
         for f in red.sparql(f"""SELECT ?item ?n WHERE {{ VALUES ?n {{ {vals} }} ?item wdt:P225 ?n ; wdt:P105 wd:Q7432 .
   FILTER NOT EXISTS {{ ?b schema:about ?item ; schema:isPartOf <https://{cfg['wiki']}/> }} }}"""):
             cand.append((f["item"].rsplit("/", 1)[-1], f["n"], "Especie", "", por[f["n"]]))
+    pais = cfg["pais"]["wikidata"]
+    for f in red.sparql(f"""SELECT ?item ?n ?k WHERE {{ ?item wdt:P183 wd:{pais} ; wdt:P225 ?n ; wdt:P105 wd:Q7432 ; wikibase:sitelinks ?k .
+  FILTER NOT EXISTS {{ ?b schema:about ?item ; schema:isPartOf <https://{cfg['wiki']}/> }} }} ORDER BY DESC(?k) LIMIT 80"""):
+        cand.append((f["item"].rsplit("/", 1)[-1], f["n"], f"Especie endémica de {cfg['pais']['nombre']}", "", []))
     for z, qid in zonas.items():
         tipos = " ".join("wd:" + t for t in cfg["articulo"]["tipos"])
         for f in red.sparql(f"""SELECT ?item ?l (SAMPLE(?t) AS ?tipo) WHERE {{ ?item wdt:P131* wd:{qid} ; wdt:P17 wd:{cfg['pais']['wikidata']} ; rdfs:label ?l ; wdt:P31 ?t .
@@ -152,7 +156,7 @@ def cola_articulos(red, cfg, estado, previas, zonas, fotos, hoy):
         if not fue or borrados(red, cfg, n):
             malos[i] = hoy.isoformat()
             continue
-        if fs:
+        if not tipo:
             modelos = sorted(con)
         else:
             modelos = [f["t"] for f in red.sparql(f"""SELECT DISTINCT ?t WHERE {{ ?x wdt:P31 wd:{tipo} ; wdt:P17 wd:{cfg['pais']['wikidata']} .

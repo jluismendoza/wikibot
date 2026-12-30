@@ -125,7 +125,7 @@
   },
   "articulo": {
     "min_fuentes": 3,
-    "por_corrida": 25,
+    "por_corrida": 40,
     "tipos": [
       "Q33506",
       "Q16970",

@@ -36,6 +36,7 @@ class Falsa(bot.Red):
         if "SAMPLE(?dd)" in q: return self.wd["elementos"] if "wd:Q1 " in q else []
         if "wikibase:sitelinks" in q: return self.wd["faltan"] if "en.wikipedia" in q else []
         if "P225 ?n . FILTER" in q: return [{"item": "http://e/Q30", "n": "Boana crepitans"}]
+        if "P183" in q: return []
         if "P105" in q: return [{"item": "http://e/Q31", "n": "Boana crepitans"}]
         if "VALUES ?g" in q or "DISTINCT ?t WHERE" in q: return []
         if "wd:Q1 " not in q: return []
@@ -138,7 +139,7 @@ class Pruebas(unittest.TestCase):
         self.r.propias["Digitaliza rana.jpg"] = "Rana platanera (Boana crepitans) en el río"
         self.r.propias["Digitaliza frasco.jpg"] = "Frasco con muestra de Boana crepitans"
         e = lambda q, l, **k: {"item": "http://e/" + q, "l": l, "tipo": "http://e/Q90", "mun": "http://e/Q91", **k}
-        self.r.arts["Capilla"] = {"pageid": 20, "v": 5, "images": ["Archivo:Capilla.jpg"], "txt": "{{Ficha\n| fundación = {{fecha|3|5|1890}}\n}}"}
+        self.r.arts["Capilla"] = {"pageid": 20, "v": 5, "images": ["Archivo:Capilla.jpg"], "txt": "{{Ficha\n| fundación = {{fecha|3|5|1890}}\n}} Se fundó en 1890."}
         self.r.wd = {"elementos": [e("Q10", "Iglesia Tres", d="x", fecha="1", pt="Point(-69.3 10.06)"), e("Q11", "Capilla", art="Capilla", d="x"),
                                    e("Q12", "Ermita", pt="Point(-69 10)"), e("Q13", "Universidad Yacambú")],
                      "faltan": [{"item": "http://e/Q40", "t": "Good Lake", "n": "9"}, {"item": "http://e/Q41", "t": "Gone Lake", "n": "8"}, {"item": "http://e/Q42", "t": "2019 election", "n": "99"}, {"item": "http://e/Q43", "t": "Poor Lake", "n": "7"}]}
@@ -172,7 +173,7 @@ class Pruebas(unittest.TestCase):
 
     def test_fechas(self):
         import datos
-        f = lambda t: datos.fecha_de_ficha("{{Ficha\n| fundación = " + t + "\n}}")
+        f = lambda t: datos.fecha_de_ficha("{{Ficha\n| fundación = " + t + "\n}} Fundada en 1652, 1577 y 1700.")
         self.assertEqual(f("[[1652]]<ref>de 1999</ref>"), ("1652", "+1652-00-00T00:00:00Z/9")); self.assertEqual(f("8 de enero de 1577")[1], "+1577-01-08T00:00:00Z/11")
         for t in ("siglo XIX", "1890 o 1895", "hacia 1700", ""): self.assertIsNone(f(t))
 

@@ -6,6 +6,10 @@ import propias as pr
 WD = "www.wikidata.org"
 QS = "https://quickstatements.toolforge.org/#/v1="
 CLASES = {"imagen": "P18", "coordenadas": "P625", "fecha": "P571", "descripcion": "Des"}
+SITIO = re.compile(r"(plaza|cerro|pico|museo|teatro|ateneo|catedral|iglesia|capilla|bas[ií]lica|santuario|parque|jard[ií]n|monumento|obelisco|puente|castillo|"
+                   r"palacio|casa|quinta|hotel|estadio|universidad|liceo|colegio|biblioteca|herbario|zool[oó]gico|laguna|embalse|r[ií]o|playa|torre|mercado|"
+                   r"terminal|estaci[oó]n|avenida|paseo|bulevar|boulevard|hospital|cementerio|maestranza|flor|manto|centro|edificio)\b", re.I)  # un pueblo no se retrata con un local
+TIPO_RARO = re.compile(r"wikimedia|desambig|lista|art[ií]culo|concepto|de una|de un\b|clase|entidad|objeto|t[ée]rmino", re.I)
 FICHA_FECHA = re.compile(r"^\s*\|\s*(?:fecha[ _]de[ _])?(?:fundaci[oó]n|creaci[oó]n|fecha_fundaci[oó]n)\s*=\s*([^\n]*)", re.I | re.M)
 
 
@@ -58,11 +62,13 @@ def donde(lugar):
     return "en " + l
 
 
-def descripcion(cfg, tipo, lugar):
+def descripcion(cfg, tipo, lugar, es_estado=False):
     """«iglesia en Barquisimeto, Venezuela», a partir de lo que ya dice Wikidata."""
     pais = cfg["pais"]["nombre"]
     t = re.sub(rf"\s+(?:de|en) {pais}$", "", tipo.strip())
     t = t if t[:2].isupper() else t[0].lower() + t[1:]
+    if es_estado and not re.match("estado", lugar, re.I):
+        lugar = "estado " + lugar
     return f"{t} {donde(lugar)}, {pais}"
 
 
@@ -74,7 +80,7 @@ def fecha_de_ficha(texto):
     v = bot.limpiar_wiki(re.sub(r"\{\{\s*fecha\s*\|\s*(\d+)\s*\|\s*(\d+)\s*\|\s*(\d+)[^}]*\}\}",
                                 lambda x: f"{int(x[1])} de {bot.MESES.split('|')[int(x[2]) - 1]} de {x[3]}" if 1 <= int(x[2]) <= 12 else "", m[1]))
     anios = set(re.findall(r"\b(?:1[5-9]\d\d|20[0-2]\d)\b", v))
-    if len(anios) != 1 or re.search(r"siglo|década|hacia|aprox|circa|a\. ?c|\?", v, re.I):
+    if len(anios) != 1 or len(re.findall(rf"\b{next(iter(anios))}\b", re.sub(r"<ref.*?</ref>|\[\[(?:Archivo|File):[^\]]*", "", texto, flags=re.S))) < 2 or re.search(r"siglo|década|hacia|aprox|circa|a\. ?c|\?", v, re.I):
         return None
     a = anios.pop()
     d = re.search(rf"\b(\d{{1,2}}) de ({bot.MESES}) (?:de |del )?{a}\b", v, re.I)
@@ -120,7 +126,7 @@ def cola_datos(red, cfg, estado, previas, zonas, fotos, hoy):
     # 1. fotos propias para elementos sin imagen; un nombre repetido no identifica el lugar
     uno = {e["nombre"]: q for q, e in todos.items() if veces[bot.norm(e["nombre"])] == 1 and not e["img"]}
     cruce, _ = pr.cruzar(cfg, fotos, {n: todos[q] for n, q in uno.items()}, pr.vacias(cfg)) if fotos else ({}, [])
-    fuertes = sorted((t for t in cruce if cruce[t][0][0] == -2), key=lambda t: (not todos[uno[t]]["art"], t))
+    fuertes = sorted((t for t in cruce if cruce[t][0][0] == -2 and SITIO.match(t)), key=lambda t: (not todos[uno[t]]["art"], t))
     imagenes = [(uno[t], t, todos[uno[t]]["zona"], cruce[t], False) for t in fuertes]
     if fotos:
         imagenes += [(q, n, "Especie", [(-2, 0, x) for x in fs], True) for q, (n, fs) in especies_sin_imagen(red, cfg, fotos).items()]
@@ -156,12 +162,14 @@ def cola_datos(red, cfg, estado, previas, zonas, fotos, hoy):
 
     # 4. descripcion en espanol, compuesta con el tipo y el lugar que ya dice Wikidata
     sin_d = sorted((q for q, e in todos.items() if not e["d"] and e["tipo"] and e["mun"] and libre(q, "descripcion")),
-                   key=lambda q: (not todos[q]["art"], todos[q]["nombre"]))[:tope]
+                   key=lambda q: (not todos[q]["art"], q[::-1]))[:tope * 2]
     et = nombres(red, {todos[q][k] for q in sin_d for k in ("tipo", "mun")}) if sin_d else {}
     for q in sin_d:
         e = todos[q]
-        if e["tipo"] in et and e["mun"] in et and et[e["mun"]] != e["nombre"]:
-            d = descripcion(cfg, et[e["tipo"]], et[e["mun"]])
+        if len(pilas["descripcion"]) >= tope // 3:
+            break
+        if e["tipo"] in et and e["mun"] in et and et[e["mun"]] != e["nombre"] and not TIPO_RARO.search(et[e["tipo"]]):
+            d = descripcion(cfg, et[e["tipo"]], et[e["mun"]], e["mun"] in zonas.values())
             pilas["descripcion"].append(tarjeta(q, "descripcion", e["nombre"], e["zona"], d, comando(q, "Des", '"' + d + '"'), fuente="El tipo y el lugar que ya figuran en Wikidata"))
 
     cola = []
