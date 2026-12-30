@@ -41,17 +41,14 @@
   ],
   "commons_prioridad": "Digitaliza Tu Ciudad",
   "commons_metricas": "Centro Latinoamericano de Investigaciones Sobre Internet",
-  "tarjetas_por_dia": {
-    "propia": 2,
-    "foto": 1,
-    "cita": 1,
-    "lugar": 1
-  },
   "en_cola": {
     "propia": 40,
     "foto": 40,
     "cita": 30,
-    "lugar": 60
+    "lugar": 12,
+    "dato": 36,
+    "traduccion": 6,
+    "articulo": 3
   },
   "dias_en_cola": 21,
   "dias_de_descanso": 90,
@@ -89,5 +86,56 @@
     "Luis Felipe Hernández laimagenhabla",
     "dejado",
     "UNY"
-  ]
+  ],
+  "plan": {
+    "diario": {
+      "propia": 1,
+      "dato": 2
+    },
+    "alternas": [
+      "cita",
+      "foto"
+    ],
+    "semanal": {
+      "traduccion": 1,
+      "lugar": 1
+    },
+    "mensual": {
+      "articulo": 1
+    }
+  },
+  "dias_en_cola_de": {
+    "lugar": 84,
+    "traduccion": 60,
+    "articulo": 120
+  },
+  "wikipedia_qid": "Q8449",
+  "traduccion": {
+    "idiomas": [
+      "en",
+      "pt",
+      "it",
+      "fr",
+      "ca"
+    ],
+    "min_bytes": 2000,
+    "max_bytes": 14000,
+    "min_palabras": 120,
+    "max_palabras": 600
+  },
+  "articulo": {
+    "min_fuentes": 3,
+    "por_corrida": 25,
+    "tipos": [
+      "Q33506",
+      "Q16970",
+      "Q24354",
+      "Q7075",
+      "Q46169",
+      "Q4989906",
+      "Q23413",
+      "Q12280"
+    ]
+  },
+  "omitir_temas_idiomas": "politic|política|politiqu|election|eleiç|elezion|party|partido|coup|protest|ch[aá]vez|maduro|guaid|crisis|militar|sanction|murder|kidnap|crime|criminal|massacre|attack|prison|scandal|pageant|\\bmiss\\b|president|minister|governor|gobernador|diplomat|embassy|ambassador|bolivarian|guerr|\\bwar\\b"
 }

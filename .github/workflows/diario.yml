@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
-concurrency: baquiano
+concurrency: baquiano-${{ github.ref_name }}
 jobs:
   buscar:
     runs-on: ubuntu-latest
@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
-          ref: main
+          ref: ${{ github.ref_name }}   # en otra rama: corrida de prueba, sin avisos
       - name: Una sola corrida automática por día
         id: guardia
         run: |
@@ -34,7 +34,7 @@ jobs:
       - run: python bot.py
         if: steps.guardia.outputs.hacer == 'si'
         env:
-          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_TOKEN: ${{ github.ref_name == 'main' && secrets.TELEGRAM_TOKEN || '' }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
       - name: Guardar datos
         if: always() && steps.guardia.outputs.hacer == 'si'
@@ -48,7 +48,7 @@ jobs:
       - name: Avisar si algo fallo
         if: failure()
         env:
-          TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TOKEN: ${{ github.ref_name == 'main' && secrets.TELEGRAM_TOKEN || '' }}
           CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           [ -z "$TOKEN" ] || curl -s -o /dev/null "https://api.telegram.org/bot$TOKEN/sendMessage" -d chat_id="$CHAT" -d text="Baquiano fallo hoy. Revisa Actions en GitHub."
