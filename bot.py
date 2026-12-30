@@ -30,10 +30,10 @@ class Red:
         self.s.headers["User-Agent"] = f"BaquianoCLISI/{VERSION} (https://clisi.org; {contacto}) python-requests"
         self.pausa = pausa
 
-    def json(self, url, params):
+    def json(self, url, params, intentos=5):
         import requests
         espera, fallo = 5, ""
-        for _ in range(5):
+        for _ in range(intentos):
             time.sleep(self.pausa)
             try:
                 r = self.s.get(url, params=params, timeout=90)
@@ -60,7 +60,7 @@ class Red:
                     raise ErrorApi(f"{url}: HTTP {r.status_code}")
             time.sleep(espera)
             espera = min(espera * 2, 120)
-        raise ErrorApi(f"{url}: sin respuesta tras 5 intentos ({fallo})")
+        raise ErrorApi(f"{url}: sin respuesta tras {intentos} intentos ({fallo})")
 
     def wiki(self, host, **p):
         """Consulta la API de MediaWiki siguiendo la paginacion; devuelve cada bloque."""
@@ -74,7 +74,7 @@ class Red:
                 return
 
     def sparql(self, q):
-        d = self.json("https://query.wikidata.org/sparql", {"query": q, "format": "json"})
+        d = self.json("https://query.wikidata.org/sparql", {"query": q, "format": "json"}, 3)
         return [{k: v["value"] for k, v in f.items()} for f in d["results"]["bindings"]]
 
 
@@ -703,8 +703,12 @@ def correr(red, cfg, ahora=None):
     previas = leer("tarjetas.json", {}).get("tarjetas", [])
 
     def intenta(nombre, f, si_falla):
+        t0 = time.time()
         try:
-            return f()
+            r = f()
+            if time.time() - t0 > 20:
+                print(f"{nombre}: {time.time() - t0:.0f} s")
+            return r
         except (ErrorApi, KeyError, IndexError, StopIteration, TypeError, ValueError, AttributeError) as e:
             avisos.append(f"{nombre}: {type(e).__name__} {e}")
             return si_falla

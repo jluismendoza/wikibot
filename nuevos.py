@@ -29,7 +29,7 @@ def faltantes(red, cfg, idioma):
     """Temas del pais con articulo en otro idioma y no en este."""
     p = cfg["pais"]["wikidata"]
     return red.sparql(f"""SELECT DISTINCT ?item ?t ?n WHERE {{
-  {{ ?item wdt:P17 wd:{p} FILTER NOT EXISTS {{ ?item wdt:P17 ?otro . FILTER(?otro != wd:{p}) }} }} UNION {{ ?item wdt:P27 wd:{p} ; wdt:P570 ?m }}
+  {{ ?item wdt:P17 wd:{p} }} UNION {{ ?item wdt:P27 wd:{p} ; wdt:P570 ?m }}
   ?a schema:about ?item ; schema:isPartOf <https://{idioma}.wikipedia.org/> ; schema:name ?t .
   ?item wikibase:sitelinks ?n .
   FILTER NOT EXISTS {{ ?b schema:about ?item ; schema:isPartOf <https://{cfg['wiki']}/> }}
@@ -59,6 +59,11 @@ def cola_traducciones(red, cfg, estado, previas, hoy, avisos):
                 and not re.search("living people|pessoas vivas|personnes vivantes|persones vives|viventi", " ".join(c["title"] for c in p.get("categories", [])), re.I)
                 and not omite.search(" ".join(c["title"] for c in p.get("categories", [])))]
         bien.sort(key=lambda t: -por[t][1])
+        solo = {}  # lo compartido con otros paises (paralelos, idiomas, organismos) no es un tema del pais
+        for q, e in datos.entidades(red, [por[t][0] for t in bien[:300]], "claims").items():
+            paises = [c["mainsnak"].get("datavalue", {}).get("value", {}).get("id") for c in e.get("claims", {}).get("P17", [])]
+            solo[q] = not paises or set(paises) == {cfg["pais"]["wikidata"]}
+        bien = [t for t in bien[:300] if solo.get(por[t][0])]
         textos = bot.paginas(red, host, bien[:80], tam=20, prop="revisions", rvprop="content", rvslots="main") if bien else {}
         for t in bien[:80]:
             rev = textos.get(t, {}).get("revisions")

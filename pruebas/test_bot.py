@@ -42,7 +42,7 @@ class Falsa(bot.Red):
         if "wd:Q1 " not in q: return []
         return [{"item": "x", "t": t, "pt": "Point(-69.3 10.06)", **({"img": "http://c/Plaza%20Uno%20vista.jpg"} if t == "Plaza Uno" else {})} for t in ("Plaza Uno", "Plaza Dos", "Universidad Yacambú", "Iglesia Tres")]
 
-    def json(self, url, p):
+    def json(self, url, p, intentos=5):
         if "wikidata.org" in url:
             if "wikidata" in self.caida: raise bot.ErrorApi("wikidata caida")
             return {"entities": {q: self.ents.get(q, {}) for q in p["ids"].split("|")}}
