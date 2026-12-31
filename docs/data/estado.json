@@ -976,6 +976,21 @@
    "titulo": "Canaguá (Mérida)",
    "desde": "2026-12-30",
    "avisos": null
+  },
+  "cita:1550244": {
+   "titulo": "Telesur",
+   "desde": "2026-12-31",
+   "avisos": 4
+  },
+  "dato:Q986159-P571": {
+   "titulo": "Duaca",
+   "desde": "2026-12-31",
+   "avisos": null
+  },
+  "dato:Q42900070-P571": {
+   "titulo": "Conservatorio de Música de Maracay",
+   "desde": "2026-12-31",
+   "avisos": null
   }
  },
  "sin_foto": {
@@ -1206,7 +1221,47 @@
   "articulo:Q42977127": "2026-12-30 Bodega Coromoto: 0 fuentes",
   "articulo:Q42977156": "2026-12-30 Lomas de la Loyera: 0 fuentes",
   "articulo:Q42977187": "2026-12-30 Capilla José Gregorio Hernández: 0 fuentes",
-  "articulo:Q42977215": "2026-12-30 Casa Chiossone: 0 fuentes"
+  "articulo:Q42977215": "2026-12-30 Casa Chiossone: 0 fuentes",
+  "articulo:Q42977244": "2026-12-31 Estadio de Béisbol Menor Daniel Canónico, el chino Canónico: 0 fuentes",
+  "articulo:Q42977284": "2026-12-31 Barrio El Japón: 0 fuentes",
+  "articulo:Q42977321": "2026-12-31 Cerro Gordo: ya existe o fue borrado",
+  "articulo:Q42977353": "2026-12-31 Sitio de batalla Cerritos Blancos: 0 fuentes",
+  "articulo:Q42977392": "2026-12-31 Cerro La Lima: 0 fuentes",
+  "articulo:Q42977429": "2026-12-31 Santa Iglesia Catedral Metropolitana, Catedral de Barquisimeto: 0 fuentes",
+  "articulo:Q42977466": "2026-12-31 Casa de la familia Briceño Albizu: 0 fuentes",
+  "articulo:Q42977499": "2026-12-31 Cementerio parroquial de Bobare: 0 fuentes",
+  "articulo:Q42977530": "2026-12-31 Casona Sede del Escritorio Villegas y Villegas: 0 fuentes",
+  "articulo:Q42977565": "2026-12-31 Casa de la Hacienda La Nueva Gracia o Buena Vista: 0 fuentes",
+  "articulo:Q42977597": "2026-12-31 Casa de las Silveira: 0 fuentes",
+  "articulo:Q42977640": "2026-12-31 Iglesia de San Francisco: ya existe o fue borrado",
+  "articulo:Q42977787": "2026-12-31 Centro Histórico de Barquisimeto: 0 fuentes",
+  "articulo:Q42977827": "2026-12-31 Casa de la familia Garmendia: 0 fuentes",
+  "articulo:Q42977864": "2026-12-31 Grupo Escolar Departamento Libertador: 0 fuentes",
+  "articulo:Q42977898": "2026-12-31 Antiguo Cuartel General Jacinto Lara: 0 fuentes",
+  "articulo:Q42977933": "2026-12-31 Iglesia Sagrada Familia: 0 fuentes",
+  "articulo:Q42977966": "2026-12-31 Iglesia Nuestra Señora de Guadalupe de Barquisimeto: 0 fuentes",
+  "articulo:Q42977997": "2026-12-31 Iglesia Villa Rosa: 0 fuentes",
+  "articulo:Q42978034": "2026-12-31 La piedra pará: 0 fuentes",
+  "articulo:Q42978068": "2026-12-31 Capilla Nuestra Señora de Fátima: 0 fuentes",
+  "articulo:Q42978096": "2026-12-31 Quinta Maira: 0 fuentes",
+  "articulo:Q42978130": "2026-12-31 Plaza Bolívar de Buena Vista: 0 fuentes",
+  "articulo:Q42978155": "2026-12-31 Túneles del ferrocarril Barquisimeto-Puerto Cabello: 0 fuentes",
+  "articulo:Q42978185": "2026-12-31 Plazoleta Antonio Carrillo: 0 fuentes",
+  "articulo:Q42978261": "2026-12-31 Plaza Macario Yépez: 0 fuentes",
+  "articulo:Q42978299": "2026-12-31 Sitio arqueológico Cerro Manzano: 0 fuentes",
+  "articulo:Q42978329": "2026-12-31 Casa de la familia Reina Fiore: 0 fuentes",
+  "articulo:Q42978367": "2026-12-31 Monumento Loma de León: 0 fuentes",
+  "articulo:Q42978431": "2026-12-31 Sede del Centro de Historia Larense: 0 fuentes",
+  "articulo:Q42978468": "2026-12-31 Antigua casa del hermano Nectario María: 0 fuentes",
+  "articulo:Q42978506": "2026-12-31 U.E. Egidio Montesinos: 0 fuentes",
+  "articulo:Q42978544": "2026-12-31 Monumento a la Batalla de Los Horcones: 0 fuentes",
+  "articulo:Q42978582": "2026-12-31 El Obelisco: ya existe o fue borrado",
+  "articulo:Q42978626": "2026-12-31 Sitio arqueológico Cerro El Muerto: 0 fuentes",
+  "articulo:Q42978669": "2026-12-31 Plaza Francisco de Miranda: 0 fuentes",
+  "articulo:Q42978712": "2026-12-31 Casa de la familia Tamayo Rodríguez: 0 fuentes",
+  "articulo:Q42978745": "2026-12-31 Mamón de la Plaza Bolívar: 0 fuentes",
+  "articulo:Q42978782": "2026-12-31 Casa del Maestro: 2 fuentes",
+  "articulo:Q42978819": "2026-12-31 Liceo Coto Paúl: 0 fuentes"
  },
  "largas": "2026-12-29"
 }

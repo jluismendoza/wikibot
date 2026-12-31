@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-30T07:43-04:00",
+ "generado": "2026-12-31T08:07-04:00",
  "version": "0.4.0-beta",
  "nombre": "Baquiano",
  "repositorio": "https://github.com/jluismendoza/wikibot",
  "usuario": "Jluismendoza",
  "por_dia": {
   "propia": 1,
-  "cita": 1,
+  "foto": 1,
   "dato": 2
  },
  "semanal": {
@@ -21,18 +21,15 @@
   "lugar:02ee79ff795b"
  ],
  "mes": [],
- "avisos": [
-  "Comprobación de artículos nuevos: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)",
-  "Comprobación de datos en Wikidata: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)"
- ],
+ "avisos": [],
  "hechas": [
   "cita:166652"
  ],
  "hoy": [
-  "propia:375064",
-  "cita:38464",
-  "dato:Q1996660-Des",
-  "dato:Q979808-P571"
+  "propia:5989900",
+  "foto:5434196",
+  "dato:Q13369298-P18",
+  "dato:Q814976-P571"
  ],
  "tarjetas": [
   {
@@ -82,7 +79,7 @@
    "tipo": "propia",
    "titulo": "Flor de Venezuela",
    "zona": "Lara",
-   "visitas": 207,
+   "visitas": 213,
    "editar": "https://es.wikipedia.org/wiki/Flor_de_Venezuela?veaction=edit",
    "fotos": [
     {
@@ -124,7 +121,7 @@
    "tipo": "propia",
    "titulo": "Municipio Guaraque",
    "zona": "Mérida",
-   "visitas": 115,
+   "visitas": 107,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Guaraque?veaction=edit",
    "fotos": [
     {
@@ -208,7 +205,7 @@
    "tipo": "propia",
    "titulo": "Catedral de Maracay",
    "zona": "Aragua",
-   "visitas": 36,
+   "visitas": 35,
    "editar": "https://es.wikipedia.org/wiki/Catedral_de_Maracay?veaction=edit",
    "fotos": [
     {
@@ -292,7 +289,7 @@
    "tipo": "propia",
    "titulo": "Jardín Botánico de Naguanagua",
    "zona": "Carabobo",
-   "visitas": 14,
+   "visitas": 15,
    "editar": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_Naguanagua?veaction=edit",
    "fotos": [
     {
@@ -334,7 +331,7 @@
    "tipo": "propia",
    "titulo": "Cabudare",
    "zona": "Lara",
-   "visitas": 365,
+   "visitas": 359,
    "editar": "https://es.wikipedia.org/wiki/Cabudare?veaction=edit",
    "fotos": [
     {
@@ -376,7 +373,7 @@
    "tipo": "propia",
    "titulo": "Naguanagua",
    "zona": "Carabobo",
-   "visitas": 346,
+   "visitas": 348,
    "editar": "https://es.wikipedia.org/wiki/Naguanagua?veaction=edit",
    "fotos": [
     {
@@ -418,7 +415,7 @@
    "tipo": "propia",
    "titulo": "Obelisco de Barquisimeto",
    "zona": "Lara",
-   "visitas": 225,
+   "visitas": 216,
    "editar": "https://es.wikipedia.org/wiki/Obelisco_de_Barquisimeto?veaction=edit",
    "fotos": [
     {
@@ -482,7 +479,7 @@
    "tipo": "propia",
    "titulo": "Catedral basílica de Nuestra Señora del Socorro (Valencia)",
    "zona": "Carabobo",
-   "visitas": 79,
+   "visitas": 83,
    "editar": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Socorro_(Valencia)?veaction=edit",
    "fotos": [
     {
@@ -524,7 +521,7 @@
    "tipo": "propia",
    "titulo": "Cuatro de Barquisimeto",
    "zona": "Lara",
-   "visitas": 28,
+   "visitas": 29,
    "editar": "https://es.wikipedia.org/wiki/Cuatro_de_Barquisimeto?veaction=edit",
    "fotos": [
     {
@@ -608,7 +605,7 @@
    "tipo": "foto",
    "titulo": "Palmarito (Mérida)",
    "zona": "Mérida",
-   "visitas": 228,
+   "visitas": 233,
    "editar": "https://es.wikipedia.org/wiki/Palmarito_(M%C3%A9rida)?veaction=edit",
    "fotos": [
     {
@@ -648,7 +645,7 @@
    "tipo": "foto",
    "titulo": "Parroquia Madre María de San José",
    "zona": "Aragua",
-   "visitas": 177,
+   "visitas": 182,
    "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
    "fotos": [
     {
@@ -668,7 +665,7 @@
    "tipo": "foto",
    "titulo": "Municipio Zamora (Aragua)",
    "zona": "Aragua",
-   "visitas": 176,
+   "visitas": 178,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Zamora_(Aragua)?veaction=edit",
    "fotos": [
     {
@@ -698,7 +695,7 @@
    "tipo": "foto",
    "titulo": "Timotes",
    "zona": "Mérida",
-   "visitas": 163,
+   "visitas": 168,
    "editar": "https://es.wikipedia.org/wiki/Timotes?veaction=edit",
    "fotos": [
     {
@@ -738,7 +735,7 @@
    "tipo": "foto",
    "titulo": "Municipio José Rafael Revenga",
    "zona": "Aragua",
-   "visitas": 115,
+   "visitas": 112,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Jos%C3%A9_Rafael_Revenga?veaction=edit",
    "fotos": [
     {
@@ -778,7 +775,7 @@
    "tipo": "foto",
    "titulo": "Canaguá (Mérida)",
    "zona": "Mérida",
-   "visitas": 81,
+   "visitas": 89,
    "editar": "https://es.wikipedia.org/wiki/Canagu%C3%A1_(M%C3%A9rida)?veaction=edit",
    "fotos": [
     {
@@ -854,51 +851,11 @@
    ]
   },
   {
-   "id": "foto:787849",
-   "tipo": "foto",
-   "titulo": "San Joaquín (Carabobo)",
-   "zona": "Carabobo",
-   "visitas": 47,
-   "editar": "https://es.wikipedia.org/wiki/San_Joaqu%C3%ADn_(Carabobo)?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Cervecería Polar San Joaquín.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg/960px-Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg",
-     "autor": "Ibiza03",
-     "licencia": "CC0",
-     "describe": "Fachada de Cervecería Polar, empresa productora de cerveza y malta, ubicada en San Joaquín, Carabobo.",
-     "via": "categoria",
-     "segura": false
-    },
-    {
-     "archivo": "Cerveza Polar en San Joaquín.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg/960px-Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg",
-     "autor": "Ibiza03",
-     "licencia": "CC0",
-     "describe": "Fachada de la fábrica de Cerveza Polar en San Joaquín",
-     "via": "categoria",
-     "segura": false
-    },
-    {
-     "archivo": "Iglesia del municipio San Joaquín.jpg",
-     "mini": "https://upload.wikimedia.org/wikipedia/commons/4/42/Iglesia_del_municipio_San_Joaqu%C3%ADn.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Iglesia_del_municipio_San_Joaqu%C3%ADn.jpg",
-     "autor": "TheDante21",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Entradas principales de la iglesia del municipio San Joaquín",
-     "via": "categoria",
-     "segura": false
-    }
-   ]
-  },
-  {
    "id": "foto:2340762",
    "tipo": "foto",
    "titulo": "Santa Apolonia (Mérida)",
    "zona": "Mérida",
-   "visitas": 46,
+   "visitas": 51,
    "editar": "https://es.wikipedia.org/wiki/Santa_Apolonia_(M%C3%A9rida)?veaction=edit",
    "fotos": [
     {
@@ -934,11 +891,51 @@
    ]
   },
   {
+   "id": "foto:787849",
+   "tipo": "foto",
+   "titulo": "San Joaquín (Carabobo)",
+   "zona": "Carabobo",
+   "visitas": 50,
+   "editar": "https://es.wikipedia.org/wiki/San_Joaqu%C3%ADn_(Carabobo)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Cervecería Polar San Joaquín.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg/960px-Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cervecer%C3%ADa_Polar_San_Joaqu%C3%ADn.jpg",
+     "autor": "Ibiza03",
+     "licencia": "CC0",
+     "describe": "Fachada de Cervecería Polar, empresa productora de cerveza y malta, ubicada en San Joaquín, Carabobo.",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Cerveza Polar en San Joaquín.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg/960px-Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cerveza_Polar_en_San_Joaqu%C3%ADn.jpg",
+     "autor": "Ibiza03",
+     "licencia": "CC0",
+     "describe": "Fachada de la fábrica de Cerveza Polar en San Joaquín",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Iglesia del municipio San Joaquín.jpg",
+     "mini": "https://upload.wikimedia.org/wikipedia/commons/4/42/Iglesia_del_municipio_San_Joaqu%C3%ADn.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Iglesia_del_municipio_San_Joaqu%C3%ADn.jpg",
+     "autor": "TheDante21",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Entradas principales de la iglesia del municipio San Joaquín",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
    "id": "foto:7189368",
    "tipo": "foto",
    "titulo": "Aeropuerto General Bartolomé Salom",
    "zona": "Carabobo",
-   "visitas": 32,
+   "visitas": 37,
    "editar": "https://es.wikipedia.org/wiki/Aeropuerto_General_Bartolom%C3%A9_Salom?veaction=edit",
    "fotos": [
     {
@@ -958,7 +955,7 @@
    "tipo": "foto",
    "titulo": "Pico El Toro",
    "zona": "Mérida",
-   "visitas": 30,
+   "visitas": 32,
    "editar": "https://es.wikipedia.org/wiki/Pico_El_Toro?veaction=edit",
    "fotos": [
     {
@@ -1058,7 +1055,7 @@
    "tipo": "cita",
    "titulo": "Valencia (Venezuela)",
    "zona": "Carabobo",
-   "visitas": 2837,
+   "visitas": 2901,
    "editar": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)?veaction=edit&section=4",
    "ver": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)#:~:text=Uno%20de%20dichos%20ataques%20sufridos,mano%20de%20piratas%20franceses",
    "regla": 2,
@@ -1096,7 +1093,7 @@
    "tipo": "cita",
    "titulo": "Mérida (Venezuela)",
    "zona": "Mérida",
-   "visitas": 2275,
+   "visitas": 2349,
    "editar": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)?veaction=edit&section=3",
    "ver": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)#:~:text=Sin%20embargo%2C%20los%20alrededores%20de,Sierra%20de%20La%20Culata.",
    "regla": 2,
@@ -1153,7 +1150,7 @@
    "tipo": "cita",
    "titulo": "Choroní",
    "zona": "Aragua",
-   "visitas": 715,
+   "visitas": 716,
    "editar": "https://es.wikipedia.org/wiki/Choron%C3%AD?veaction=edit&section=6",
    "ver": "https://es.wikipedia.org/wiki/Choron%C3%AD#:~:text=El%20cacao%20Chuao%20%28o%20Porcelana%29%2C,de%20aroma%20y%20sabor.",
    "regla": 2,
@@ -1198,7 +1195,7 @@
    "tipo": "cita",
    "titulo": "Cagua",
    "zona": "Aragua",
-   "visitas": 463,
+   "visitas": 466,
    "editar": "https://es.wikipedia.org/wiki/Cagua?veaction=edit&section=5",
    "ver": "https://es.wikipedia.org/wiki/Cagua#:~:text=Adem%C3%A1s%20por%20su%20cercan%C3%ADa%20a,entre%20las%20dos%20ciudades.",
    "regla": 2,
@@ -1243,7 +1240,7 @@
    "tipo": "cita",
    "titulo": "Municipio San Diego (Carabobo)",
    "zona": "Carabobo",
-   "visitas": 320,
+   "visitas": 324,
    "editar": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)?veaction=edit&section=20",
    "ver": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)#:~:text=El%20Himno%20es%20aquel%20que,de%20agosto%20de%201998.",
    "regla": 2,
@@ -1281,7 +1278,7 @@
    "tipo": "cita",
    "titulo": "Municipio Puerto Cabello",
    "zona": "Carabobo",
-   "visitas": 211,
+   "visitas": 219,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello?veaction=edit&section=8",
    "ver": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello#:~:text=En%20la%20Urbanizaci%C3%B3n%20San%20Esteban%2C,cada%2031%20de%20diciembre.",
    "regla": 2,
@@ -1326,7 +1323,7 @@
    "tipo": "cita",
    "titulo": "Isla Multiespacio",
    "zona": "Carabobo",
-   "visitas": 187,
+   "visitas": 189,
    "editar": "https://es.wikipedia.org/wiki/Isla_Multiespacio?veaction=edit&section=3",
    "ver": "https://es.wikipedia.org/wiki/Isla_Multiespacio#:~:text=El%20mismo%20proyecta%20tener%20m%C3%A1s%20300%20habitaciones%3B",
    "regla": 2,
@@ -1364,7 +1361,7 @@
    "tipo": "cita",
    "titulo": "Castillo San Felipe",
    "zona": "Carabobo",
-   "visitas": 161,
+   "visitas": 168,
    "editar": "https://es.wikipedia.org/wiki/Castillo_San_Felipe?veaction=edit&section=3",
    "ver": "https://es.wikipedia.org/wiki/Castillo_San_Felipe#:~:text=Durante%20la%20guerra%20de%20Independencia,de%20la%20Primera%20Rep%C3%BAblica.",
    "regla": 2,
@@ -1409,7 +1406,7 @@
    "tipo": "cita",
    "titulo": "Tragedia de El Limón",
    "zona": "Aragua",
-   "visitas": 111,
+   "visitas": 118,
    "editar": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n#:~:text=Ese%20a%C3%B1o%2C%20200%20alumnos%20de,Acuarios%20de%20El%20Lim%C3%B3n.",
    "regla": 2,
@@ -1447,7 +1444,7 @@
    "tipo": "cita",
    "titulo": "Parque Zoológico y Botánico Bararida",
    "zona": "Lara",
-   "visitas": 106,
+   "visitas": 108,
    "editar": "https://es.wikipedia.org/wiki/Parque_Zool%C3%B3gico_y_Bot%C3%A1nico_Bararida?veaction=edit",
    "ver": "https://es.wikipedia.org/wiki/Parque_Zool%C3%B3gico_y_Bot%C3%A1nico_Bararida#:~:text=En%20el%20parque%20se%20exhibe,en%20peligro%20de%20extinci%C3%B3n.",
    "regla": 2,
@@ -1481,49 +1478,11 @@
    ]
   },
   {
-   "id": "cita:144890",
-   "tipo": "cita",
-   "titulo": "Trolmérida",
-   "zona": "Mérida",
-   "visitas": 87,
-   "editar": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida?veaction=edit&section=10",
-   "ver": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida#:~:text=Pero%20el%20proyecto%20fue%20modificado,hasta%20la%20capital%20meride%C3%B1a.",
-   "regla": 2,
-   "frase": "Pero el proyecto fue modificado al incorporar un sistema de buses exclusivo de la compañía estatal TROMERCA denominado BUS-Mérida, con rutas intermunicipales dotadas de sensibilidad social que permitirán mejorar la movilización de los viajeros frecuentes desde todas las poblaciones regionales hasta la capital merideña.",
-   "seccion": "Terminal de Rutas Alimentadoras",
-   "n_seccion": 10,
-   "con_ref": false,
-   "total": 2,
-   "fuentes": [],
-   "busquedas": [
-    {
-     "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
-    },
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=TROMERCA+Trolm%C3%A9rida+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
-    }
-   ]
-  },
-  {
    "id": "cita:1556559",
    "tipo": "cita",
    "titulo": "Chirgua",
    "zona": "Carabobo",
-   "visitas": 83,
+   "visitas": 89,
    "editar": "https://es.wikipedia.org/wiki/Chirgua?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Chirgua#:~:text=Chirgua%20conserva%20el%20nombre%20desde,barro%20de%20aguas%20cristalinas%29",
    "regla": 2,
@@ -1553,6 +1512,44 @@
     {
      "sitio": "Prensa",
      "url": "https://news.google.com/search?hl=es-419&q=%22Chirigua%22+%22Chirgua%22+Venezuela"
+    }
+   ]
+  },
+  {
+   "id": "cita:144890",
+   "tipo": "cita",
+   "titulo": "Trolmérida",
+   "zona": "Mérida",
+   "visitas": 89,
+   "editar": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida?veaction=edit&section=10",
+   "ver": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida#:~:text=Pero%20el%20proyecto%20fue%20modificado,hasta%20la%20capital%20meride%C3%B1a.",
+   "regla": 2,
+   "frase": "Pero el proyecto fue modificado al incorporar un sistema de buses exclusivo de la compañía estatal TROMERCA denominado BUS-Mérida, con rutas intermunicipales dotadas de sensibilidad social que permitirán mejorar la movilización de los viajeros frecuentes desde todas las poblaciones regionales hasta la capital merideña.",
+   "seccion": "Terminal de Rutas Alimentadoras",
+   "n_seccion": 10,
+   "con_ref": false,
+   "total": 2,
+   "fuentes": [],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=TROMERCA+Trolm%C3%A9rida+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
     }
    ]
   },
@@ -1599,7 +1596,7 @@
    "tipo": "cita",
    "titulo": "Venezuela",
    "zona": "Venezuela",
-   "visitas": 34093,
+   "visitas": 34312,
    "editar": "https://es.wikipedia.org/wiki/Venezuela?veaction=edit&section=11",
    "ver": "https://es.wikipedia.org/wiki/Venezuela#:~:text=En%20ambos%20casos%20represent%C3%B3%20casi,la%20poblaci%C3%B3n%20del%20momento.",
    "regla": 2,
@@ -1637,7 +1634,7 @@
    "tipo": "cita",
    "titulo": "Hallaca",
    "zona": "Venezuela",
-   "visitas": 10735,
+   "visitas": 10590,
    "editar": "https://es.wikipedia.org/wiki/Hallaca?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Hallaca#:~:text=De%20esta%20pr%C3%A1ctica%20habr%C3%ADa%20surgido,tradicional%20de%20la%20hallaca.",
    "regla": 2,
@@ -1678,11 +1675,49 @@
    ]
   },
   {
+   "id": "cita:228601",
+   "tipo": "cita",
+   "titulo": "Isla de Margarita",
+   "zona": "Venezuela",
+   "visitas": 4348,
+   "editar": "https://es.wikipedia.org/wiki/Isla_de_Margarita?veaction=edit&section=9",
+   "ver": "https://es.wikipedia.org/wiki/Isla_de_Margarita#:~:text=La%20isla%20de%20Margarita%20posee,un%20peligro%20de%20extinci%C3%B3n.",
+   "regla": 2,
+   "frase": "La isla de Margarita posee una gran variedad de animales; una importante cantidad de los animales de la isla de Margarita se encuentra en un peligro de extinción.",
+   "seccion": "Fauna",
+   "n_seccion": 9,
+   "con_ref": false,
+   "total": 2,
+   "fuentes": [],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Isla+de+Margarita%22+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Isla+de+Margarita%22+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Isla+de+Margarita%22+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=Isla+de+Margarita+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Isla+de+Margarita%22+Venezuela"
+    }
+   ]
+  },
+  {
    "id": "cita:240143",
    "tipo": "cita",
    "titulo": "Tremarctos ornatus",
    "zona": "Venezuela",
-   "visitas": 4246,
+   "visitas": 4293,
    "editar": "https://es.wikipedia.org/wiki/Tremarctos_ornatus?veaction=edit&section=8",
    "ver": "https://es.wikipedia.org/wiki/Tremarctos_ornatus#:~:text=El%20proyecto%20de%20recuperaci%C3%B3n%20y,de%20trabajo%20y%20preparaci%C3%B3n.",
    "regla": 2,
@@ -1735,49 +1770,11 @@
    ]
   },
   {
-   "id": "cita:228601",
-   "tipo": "cita",
-   "titulo": "Isla de Margarita",
-   "zona": "Venezuela",
-   "visitas": 4178,
-   "editar": "https://es.wikipedia.org/wiki/Isla_de_Margarita?veaction=edit&section=9",
-   "ver": "https://es.wikipedia.org/wiki/Isla_de_Margarita#:~:text=La%20isla%20de%20Margarita%20posee,un%20peligro%20de%20extinci%C3%B3n.",
-   "regla": 2,
-   "frase": "La isla de Margarita posee una gran variedad de animales; una importante cantidad de los animales de la isla de Margarita se encuentra en un peligro de extinción.",
-   "seccion": "Fauna",
-   "n_seccion": 9,
-   "con_ref": false,
-   "total": 2,
-   "fuentes": [],
-   "busquedas": [
-    {
-     "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22Isla+de+Margarita%22+Venezuela"
-    },
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Isla+de+Margarita%22+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Isla+de+Margarita%22+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=Isla+de+Margarita+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Isla+de+Margarita%22+Venezuela"
-    }
-   ]
-  },
-  {
    "id": "cita:1774122",
    "tipo": "cita",
    "titulo": "Carabobo Fútbol Club",
    "zona": "Venezuela",
-   "visitas": 3925,
+   "visitas": 3913,
    "editar": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club?veaction=edit&section=13",
    "ver": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club#:~:text=Los%20Granadictos%2024%20son%20reconocidos,le%20realizan%20al%20equipo%2C",
    "regla": 2,
@@ -1815,7 +1812,7 @@
    "tipo": "cita",
    "titulo": "Rafael Caldera",
    "zona": "Venezuela",
-   "visitas": 3594,
+   "visitas": 3680,
    "editar": "https://es.wikipedia.org/wiki/Rafael_Caldera?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Rafael_Caldera#:~:text=Sus%20hermanas%2C%20Rosa%20Elena%20y,t%C3%ADo%20materno%2C%20Pl%C3%A1cido%20Rodr%C3%ADguez.",
    "regla": 2,
@@ -1853,7 +1850,7 @@
    "tipo": "cita",
    "titulo": "José Antonio Páez",
    "zona": "Venezuela",
-   "visitas": 2558,
+   "visitas": 2591,
    "editar": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez?veaction=edit&section=6",
    "ver": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez#:~:text=Bol%C3%ADvar%20asciende%20a%20P%C3%A1ez%20en,primera%20lanza%20del%20mundo%22.",
    "regla": 2,
@@ -1910,7 +1907,7 @@
    "tipo": "cita",
    "titulo": "La Guaira",
    "zona": "Venezuela",
-   "visitas": 2174,
+   "visitas": 2219,
    "editar": "https://es.wikipedia.org/wiki/La_Guaira?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/La_Guaira#:~:text=La%20ciudad%20era%20antiguamente%20conocida,Puerto%20de%20La%20Guaira.",
    "regla": 2,
@@ -1955,7 +1952,7 @@
    "tipo": "cita",
    "titulo": "Bolívar (moneda)",
    "zona": "Venezuela",
-   "visitas": 2109,
+   "visitas": 2171,
    "editar": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)#:~:text=Posteriormente%2C%20despu%C3%A9s%20de%20varios%20cambios,de%20marzo%20de%201879.",
    "regla": 2,
@@ -1993,7 +1990,7 @@
    "tipo": "cita",
    "titulo": "Billo Frómeta",
    "zona": "Venezuela",
-   "visitas": 1715,
+   "visitas": 1900,
    "editar": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta?veaction=edit",
    "ver": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta#:~:text=Fue%20el%20fundador%20de%20la,Caracas%20Boys%2C%20en%201940.",
    "regla": 2,
@@ -2034,11 +2031,49 @@
    ]
   },
   {
+   "id": "cita:73315",
+   "tipo": "cita",
+   "titulo": "Metro de Caracas",
+   "zona": "Venezuela",
+   "visitas": 1397,
+   "editar": "https://es.wikipedia.org/wiki/Metro_de_Caracas?veaction=edit&section=16",
+   "ver": "https://es.wikipedia.org/wiki/Metro_de_Caracas#:~:text=Finalmente%2C%20el%2022%20de%20octubre,Metro%20de%20Los%20Teques.",
+   "regla": 2,
+   "frase": "Finalmente, el 22 de octubre de 2007, el Ministerio de Infraestructura inauguró la segunda vía de la primera línea del Metro de Los Teques.",
+   "seccion": "Metro de Los Teques",
+   "n_seccion": 16,
+   "con_ref": false,
+   "total": 2,
+   "fuentes": [],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+%2222+de+octubre+de+2007%22+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=Metro+de+Los+Teques+Ministerio+de+Infraestructura+2007+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
+    }
+   ]
+  },
+  {
    "id": "cita:4664",
    "tipo": "cita",
    "titulo": "Historia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1401,
+   "visitas": 1359,
    "editar": "https://es.wikipedia.org/wiki/Historia_de_Venezuela?veaction=edit&section=16",
    "ver": "https://es.wikipedia.org/wiki/Historia_de_Venezuela#:~:text=Constitu%C3%ADan%20un%20grupo%20social%20caracterizado,conocer%20las%20ideas%20revolucionarias.",
    "regla": 2,
@@ -2076,7 +2111,7 @@
    "tipo": "cita",
    "titulo": "Dependencias federales de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1363,
+   "visitas": 1329,
    "editar": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela?veaction=edit&section=16",
    "ver": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela#:~:text=Cuando%20desembarcaron%20las%20tropas%20venezolanas,Himno%20Nacional%20de%20Venezuela.",
    "regla": 2,
@@ -2106,82 +2141,6 @@
     {
      "sitio": "Prensa",
      "url": "https://news.google.com/search?hl=es-419&q=%22Himno+Nacional%22+%22Venezolana%22+Venezuela"
-    }
-   ]
-  },
-  {
-   "id": "cita:73315",
-   "tipo": "cita",
-   "titulo": "Metro de Caracas",
-   "zona": "Venezuela",
-   "visitas": 1347,
-   "editar": "https://es.wikipedia.org/wiki/Metro_de_Caracas?veaction=edit&section=16",
-   "ver": "https://es.wikipedia.org/wiki/Metro_de_Caracas#:~:text=Finalmente%2C%20el%2022%20de%20octubre,Metro%20de%20Los%20Teques.",
-   "regla": 2,
-   "frase": "Finalmente, el 22 de octubre de 2007, el Ministerio de Infraestructura inauguró la segunda vía de la primera línea del Metro de Los Teques.",
-   "seccion": "Metro de Los Teques",
-   "n_seccion": 16,
-   "con_ref": false,
-   "total": 2,
-   "fuentes": [],
-   "busquedas": [
-    {
-     "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+%2222+de+octubre+de+2007%22+Venezuela"
-    },
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=Metro+de+Los+Teques+Ministerio+de+Infraestructura+2007+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Metro+de+Los+Teques%22+%22Ministerio+de+Infraestructura%22+2007+Venezuela"
-    }
-   ]
-  },
-  {
-   "id": "cita:131180",
-   "tipo": "cita",
-   "titulo": "Independencia de Venezuela",
-   "zona": "Venezuela",
-   "visitas": 1271,
-   "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit&section=14",
-   "ver": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela#:~:text=La%20Batalla%20de%20%C3%9Arica%20fue,del%20campo%20de%20batalla.",
-   "regla": 2,
-   "frase": "La Batalla de Úrica fue una acción táctica militar de la Guerra de Independencia venezolana librada en el pueblo de Úrica en el actual estado de Estado Anzoátegui el 5 de diciembre de 1814, entre el mariscal de campo venezolano José Félix Ribas y José Tomás Boves quien fue reconocido por su extrema crueldad, tanto dentro como fuera del campo de batalla.",
-   "seccion": "Caída de la Segunda República",
-   "n_seccion": 14,
-   "con_ref": false,
-   "total": 1,
-   "fuentes": [],
-   "busquedas": [
-    {
-     "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+%225+de+diciembre+de+1814%22+Venezuela"
-    },
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves+Batalla+de+%C3%9Arica+1814+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
     }
    ]
   },
@@ -2231,11 +2190,49 @@
    ]
   },
   {
+   "id": "cita:131180",
+   "tipo": "cita",
+   "titulo": "Independencia de Venezuela",
+   "zona": "Venezuela",
+   "visitas": 1221,
+   "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit&section=14",
+   "ver": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela#:~:text=La%20Batalla%20de%20%C3%9Arica%20fue,del%20campo%20de%20batalla.",
+   "regla": 2,
+   "frase": "La Batalla de Úrica fue una acción táctica militar de la Guerra de Independencia venezolana librada en el pueblo de Úrica en el actual estado de Estado Anzoátegui el 5 de diciembre de 1814, entre el mariscal de campo venezolano José Félix Ribas y José Tomás Boves quien fue reconocido por su extrema crueldad, tanto dentro como fuera del campo de batalla.",
+   "seccion": "Caída de la Segunda República",
+   "n_seccion": 14,
+   "con_ref": false,
+   "total": 1,
+   "fuentes": [],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+%225+de+diciembre+de+1814%22+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves+Batalla+de+%C3%9Arica+1814+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Jos%C3%A9+F%C3%A9lix+Ribas+y+Jos%C3%A9+Tom%C3%A1s+Boves%22+%22Batalla+de+%C3%9Arica%22+1814+Venezuela"
+    }
+   ]
+  },
+  {
    "id": "cita:282264",
    "tipo": "cita",
    "titulo": "Tequeño",
    "zona": "Venezuela",
-   "visitas": 1099,
+   "visitas": 1138,
    "editar": "https://es.wikipedia.org/wiki/Teque%C3%B1o?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Teque%C3%B1o#:~:text=Para%202025%2C%20empiezan%20a%20circular,ahumado%2C%20aceituna%20y%20pasas.",
    "regla": 2,
@@ -2269,40 +2266,40 @@
    ]
   },
   {
-   "id": "cita:328004",
+   "id": "cita:1550244",
    "tipo": "cita",
-   "titulo": "Armada Bolivariana",
+   "titulo": "Telesur",
    "zona": "Venezuela",
-   "visitas": 878,
-   "editar": "https://es.wikipedia.org/wiki/Armada_Bolivariana?veaction=edit&section=6",
-   "ver": "https://es.wikipedia.org/wiki/Armada_Bolivariana#:~:text=Desde%202012%20el%20gobierno%20de,20%20a%C3%B1os%20de%20servicio.",
+   "visitas": 945,
+   "editar": "https://es.wikipedia.org/wiki/Telesur?veaction=edit&section=9",
+   "ver": "https://es.wikipedia.org/wiki/Telesur#:~:text=A%20inicios%20de%20enero%20de,contenido%20hasta%20quedar%20inactiva.",
    "regla": 2,
-   "frase": "Desde 2012 el gobierno de Venezuela anunció un plan de compra de armamento para el periodo 2018-2028 que contemplaba la compra de 6 destructores, 8 fragatas, 9 submarinos, 8 corbetas, 8 patrulleros, 6 buques anfibios, 3 buques de logística, 3 buques remolcadores, y la desincorporación de embarcaciones menores como los patrulleros guardacostas con más de 20 años de servicio.",
-   "seccion": "Actualidad",
-   "n_seccion": 6,
+   "frase": "A inicios de enero de 2022, la plataforma fue abandonada progresivamente en cada red social, dejando de publicar contenido hasta quedar inactiva.",
+   "seccion": "TeleSur Libre",
+   "n_seccion": 9,
    "con_ref": false,
-   "total": 1,
+   "total": 4,
    "fuentes": [],
    "busquedas": [
     {
      "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22Armada+Bolivariana%22+2012+Venezuela"
+     "url": "https://www.google.com/search?q=%22Telesur%22+2022+Venezuela"
     },
     {
      "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Armada+Bolivariana%22+2012+Venezuela"
+     "url": "https://www.google.com/search?tbm=bks&q=%22Telesur%22+2022+Venezuela"
     },
     {
      "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Armada+Bolivariana%22+2012+Venezuela"
+     "url": "https://scholar.google.com/scholar?q=%22Telesur%22+2022+Venezuela"
     },
     {
      "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=Armada+Bolivariana+2012+Venezuela"
+     "url": "https://search.scielo.org/?q=Telesur+2022+Venezuela"
     },
     {
      "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Armada+Bolivariana%22+2012+Venezuela"
+     "url": "https://news.google.com/search?hl=es-419&q=%22Telesur%22+2022+Venezuela"
     }
    ]
   },
@@ -2355,19 +2352,19 @@
    "fuente": "Foto de Digitaliza Tu Ciudad"
   },
   {
-   "id": "dato:Q2882735-P571",
+   "id": "dato:Q2883879-P571",
    "tipo": "dato",
    "clase": "fecha",
-   "q": "Q2882735",
-   "titulo": "Tovar",
-   "zona": "Mérida",
+   "q": "Q2883879",
+   "titulo": "Barbacoas (Aragua)",
+   "zona": "Aragua",
    "visitas": null,
-   "valor": "19 de abril de 1850",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q2882735%7CP571%7C%2B1850-04-19T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q2882735",
+   "valor": "1712",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q2883879%7CP571%7C%2B1712-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q2883879",
    "fotos": [],
    "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Tovar"
+   "ver": "https://es.wikipedia.org/wiki/Barbacoas_(Aragua)"
   },
   {
    "id": "dato:Q18417000-Des",
@@ -2432,19 +2429,19 @@
    "fuente": "Foto de Digitaliza Tu Ciudad"
   },
   {
-   "id": "dato:Q442095-P571",
+   "id": "dato:Q61731585-P571",
    "tipo": "dato",
    "clase": "fecha",
-   "q": "Q442095",
-   "titulo": "Timotes",
-   "zona": "Mérida",
+   "q": "Q61731585",
+   "titulo": "Arenales (Venezuela)",
+   "zona": "Lara",
    "visitas": null,
-   "valor": "1619",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q442095%7CP571%7C%2B1619-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q442095",
+   "valor": "20 de septiembre de 1569",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q61731585%7CP571%7C%2B1569-09-20T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q61731585",
    "fotos": [],
    "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Timotes"
+   "ver": "https://es.wikipedia.org/wiki/Arenales_(Venezuela)"
   },
   {
    "id": "dato:Q17462500-Des",
@@ -2509,19 +2506,19 @@
    "fuente": "Foto de Digitaliza Tu Ciudad"
   },
   {
-   "id": "dato:Q3575046-P571",
+   "id": "dato:Q979808-P571",
    "tipo": "dato",
    "clase": "fecha",
-   "q": "Q3575046",
-   "titulo": "Zea (Venezuela)",
-   "zona": "Mérida",
+   "q": "Q979808",
+   "titulo": "Cagua",
+   "zona": "Aragua",
    "visitas": null,
-   "valor": "1992",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q3575046%7CP571%7C%2B1992-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q3575046",
+   "valor": "20 de enero de 1620",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q979808%7CP571%7C%2B1620-01-20T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q979808",
    "fotos": [],
    "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Zea_(Venezuela)"
+   "ver": "https://es.wikipedia.org/wiki/Cagua"
   },
   {
    "id": "dato:Q21007120-Des",
@@ -2564,19 +2561,19 @@
    "fuente": "Foto de Digitaliza Tu Ciudad"
   },
   {
-   "id": "dato:Q2883879-P571",
+   "id": "dato:Q1033503-P571",
    "tipo": "dato",
    "clase": "fecha",
-   "q": "Q2883879",
-   "titulo": "Barbacoas (Aragua)",
-   "zona": "Aragua",
+   "q": "Q1033503",
+   "titulo": "Canoabo",
+   "zona": "Carabobo",
    "visitas": null,
-   "valor": "1712",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q2883879%7CP571%7C%2B1712-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q2883879",
+   "valor": "19 de marzo de 1711",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q1033503%7CP571%7C%2B1711-03-19T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q1033503",
    "fotos": [],
    "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Barbacoas_(Aragua)"
+   "ver": "https://es.wikipedia.org/wiki/Canoabo"
   },
   {
    "id": "dato:Q3895420-Des",
@@ -2619,93 +2616,6 @@
    "fuente": "Foto de Digitaliza Tu Ciudad"
   },
   {
-   "id": "dato:Q61731585-P571",
-   "tipo": "dato",
-   "clase": "fecha",
-   "q": "Q61731585",
-   "titulo": "Arenales (Venezuela)",
-   "zona": "Lara",
-   "visitas": null,
-   "valor": "20 de septiembre de 1569",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q61731585%7CP571%7C%2B1569-09-20T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q61731585",
-   "fotos": [],
-   "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Arenales_(Venezuela)"
-  },
-  {
-   "id": "dato:Q1996660-Des",
-   "tipo": "dato",
-   "clase": "descripcion",
-   "q": "Q1996660",
-   "titulo": "Región natural Lago de Maracaibo",
-   "zona": "Mérida",
-   "visitas": null,
-   "valor": "cuenca hidrográfica en el estado Mérida, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q1996660%7CDes%7C%22cuenca%20hidrogr%C3%A1fica%20en%20el%20estado%20M%C3%A9rida%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q1996660/es",
-   "fotos": [],
-   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
-  },
-  {
-   "id": "dato:Q979808-P571",
-   "tipo": "dato",
-   "clase": "fecha",
-   "q": "Q979808",
-   "titulo": "Cagua",
-   "zona": "Aragua",
-   "visitas": null,
-   "valor": "20 de enero de 1620",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q979808%7CP571%7C%2B1620-01-20T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q979808",
-   "fotos": [],
-   "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Cagua"
-  },
-  {
-   "id": "dato:Q25406780-Des",
-   "tipo": "dato",
-   "clase": "descripcion",
-   "q": "Q25406780",
-   "titulo": "Cumbre Pica de los Silva",
-   "zona": "Carabobo",
-   "visitas": null,
-   "valor": "cumbre en el municipio Mora, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q25406780%7CDes%7C%22cumbre%20en%20el%20municipio%20Mora%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q25406780/es",
-   "fotos": [],
-   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
-  },
-  {
-   "id": "dato:Q1033503-P571",
-   "tipo": "dato",
-   "clase": "fecha",
-   "q": "Q1033503",
-   "titulo": "Canoabo",
-   "zona": "Carabobo",
-   "visitas": null,
-   "valor": "19 de marzo de 1711",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q1033503%7CP571%7C%2B1711-03-19T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q1033503",
-   "fotos": [],
-   "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Canoabo"
-  },
-  {
-   "id": "dato:Q21006980-Des",
-   "tipo": "dato",
-   "clase": "descripcion",
-   "q": "Q21006980",
-   "titulo": "Alto del Totumo",
-   "zona": "Mérida",
-   "visitas": null,
-   "valor": "cumbre en el estado Mérida, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q21006980%7CDes%7C%22cumbre%20en%20el%20estado%20M%C3%A9rida%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q21006980/es",
-   "fotos": [],
-   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
-  },
-  {
    "id": "dato:Q814976-P571",
    "tipo": "dato",
    "clase": "fecha",
@@ -2721,16 +2631,16 @@
    "ver": "https://es.wikipedia.org/wiki/Bejuma"
   },
   {
-   "id": "dato:Q5400290-Des",
+   "id": "dato:Q1996660-Des",
    "tipo": "dato",
    "clase": "descripcion",
-   "q": "Q5400290",
-   "titulo": "Estadio José Bernardo Pérez",
-   "zona": "Carabobo",
+   "q": "Q1996660",
+   "titulo": "Región natural Lago de Maracaibo",
+   "zona": "Mérida",
    "visitas": null,
-   "valor": "instalación deportiva en Valencia, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q5400290%7CDes%7C%22instalaci%C3%B3n%20deportiva%20en%20Valencia%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q5400290/es",
+   "valor": "cuenca hidrográfica en el estado Mérida, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q1996660%7CDes%7C%22cuenca%20hidrogr%C3%A1fica%20en%20el%20estado%20M%C3%A9rida%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q1996660/es",
    "fotos": [],
    "fuente": "El tipo y el lugar que ya figuran en Wikidata"
   },
@@ -2748,6 +2658,78 @@
    "fotos": [],
    "fuente": "Artículo de Wikipedia en español",
    "ver": "https://es.wikipedia.org/wiki/Canagu%C3%A1_(M%C3%A9rida)"
+  },
+  {
+   "id": "dato:Q25406780-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q25406780",
+   "titulo": "Cumbre Pica de los Silva",
+   "zona": "Carabobo",
+   "visitas": null,
+   "valor": "cumbre en el municipio Mora, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q25406780%7CDes%7C%22cumbre%20en%20el%20municipio%20Mora%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q25406780/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
+  },
+  {
+   "id": "dato:Q986159-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q986159",
+   "titulo": "Duaca",
+   "zona": "Lara",
+   "visitas": null,
+   "valor": "24 de junio de 1620",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q986159%7CP571%7C%2B1620-06-24T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q986159",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Duaca"
+  },
+  {
+   "id": "dato:Q21006980-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q21006980",
+   "titulo": "Alto del Totumo",
+   "zona": "Mérida",
+   "visitas": null,
+   "valor": "cumbre en el estado Mérida, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q21006980%7CDes%7C%22cumbre%20en%20el%20estado%20M%C3%A9rida%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q21006980/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
+  },
+  {
+   "id": "dato:Q42900070-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q42900070",
+   "titulo": "Conservatorio de Música de Maracay",
+   "zona": "Aragua",
+   "visitas": null,
+   "valor": "3 de enero de 1968",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q42900070%7CP571%7C%2B1968-01-03T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q42900070",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Conservatorio_de_M%C3%BAsica_de_Maracay"
+  },
+  {
+   "id": "dato:Q5400290-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q5400290",
+   "titulo": "Estadio José Bernardo Pérez",
+   "zona": "Carabobo",
+   "visitas": null,
+   "valor": "instalación deportiva en Valencia, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q5400290%7CDes%7C%22instalaci%C3%B3n%20deportiva%20en%20Valencia%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q5400290/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
   },
   {
    "id": "dato:Q2410611-Des",
