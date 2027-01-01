@@ -991,6 +991,21 @@
    "titulo": "Conservatorio de Música de Maracay",
    "desde": "2026-12-31",
    "avisos": null
+  },
+  "dato:Q3218244-P571": {
+   "titulo": "Las Tejerías",
+   "desde": "2027-01-01",
+   "avisos": null
+  },
+  "dato:Q3206321-P571": {
+   "titulo": "La Azulita",
+   "desde": "2027-01-01",
+   "avisos": null
+  },
+  "articulo:Q42901711": {
+   "titulo": "Casa Parroquial",
+   "desde": "2027-01-01",
+   "avisos": null
   }
  },
  "sin_foto": {
@@ -1261,7 +1276,46 @@
   "articulo:Q42978712": "2026-12-31 Casa de la familia Tamayo Rodríguez: 0 fuentes",
   "articulo:Q42978745": "2026-12-31 Mamón de la Plaza Bolívar: 0 fuentes",
   "articulo:Q42978782": "2026-12-31 Casa del Maestro: 2 fuentes",
-  "articulo:Q42978819": "2026-12-31 Liceo Coto Paúl: 0 fuentes"
+  "articulo:Q42978819": "2026-12-31 Liceo Coto Paúl: 0 fuentes",
+  "articulo:Q42901325": "2027-01-01 Teatro Municipal de Puerto Cabello: 0 fuentes",
+  "articulo:Q42901566": "2027-01-01 Plaza Bolívar Del Municipio Miranda: 0 fuentes",
+  "articulo:Q42901573": "2027-01-01 Sede De La Alcaldía Del Municipio Montalbán: 0 fuentes",
+  "articulo:Q42901579": "2027-01-01 Parador Turístico Artesanal El Portachuelo: 0 fuentes",
+  "articulo:Q42901585": "2027-01-01 Iglesia Sagrado Corazón De Jesús: 1 fuentes",
+  "articulo:Q42901592": "2027-01-01 Monumento A La Virgen Del Carmen: 0 fuentes",
+  "articulo:Q42901599": "2027-01-01 Casa Del Cronista De Montalbán: 0 fuentes",
+  "articulo:Q42901604": "2027-01-01 Petroglifos De Montalbán: 0 fuentes",
+  "articulo:Q42901612": "2027-01-01 Hacienda Montero: 0 fuentes",
+  "articulo:Q42901617": "2027-01-01 La Taguara Mágica: 0 fuentes",
+  "articulo:Q42901625": "2027-01-01 Ruinas De Casa Y Torre Del Campanario De Monte Carmelo: 0 fuentes",
+  "articulo:Q42901632": "2027-01-01 Plaza El Indígena: 0 fuentes",
+  "articulo:Q42901638": "2027-01-01 Petroglifos De Miranda: 0 fuentes",
+  "articulo:Q42901646": "2027-01-01 Hacienda La Concepción: 1 fuentes",
+  "articulo:Q42901652": "2027-01-01 Puente Colgante Sobre El Río Tirgua: 0 fuentes",
+  "articulo:Q42901659": "2027-01-01 Plaza Bolívar: ya existe o fue borrado",
+  "articulo:Q42901675": "2027-01-01 Hacienda La Unión: 0 fuentes",
+  "articulo:Q42901683": "2027-01-01 Bar Modelo: 0 fuentes",
+  "articulo:Q42901690": "2027-01-01 Villa Olímpica: ya existe o fue borrado",
+  "articulo:Q42901696": "2027-01-01 Templo Mariano Nuestra Señora De Begoña: 0 fuentes",
+  "articulo:Q42901705": "2027-01-01 Facultad De Medicina Y Ciencias De La Salud: 1 fuentes",
+  "articulo:Q42901718": "2027-01-01 Aguas Termales Las Trincheras: 0 fuentes",
+  "articulo:Q42901725": "2027-01-01 Casa De La Estrella, Antiguo Hospital De Caridad: 0 fuentes",
+  "articulo:Q42901730": "2027-01-01 Museo De Arte E Historia, Casa Celis: 0 fuentes",
+  "articulo:Q42901736": "2027-01-01 Casa Museo General José Antonio Páez: 0 fuentes",
+  "articulo:Q42901743": "2027-01-01 Capitolio De Valencia: 0 fuentes",
+  "articulo:Q42901749": "2027-01-01 Quinta La Isabela, Palacio De Los Iturriza: 0 fuentes",
+  "articulo:Q42901755": "2027-01-01 Facultad De Derecho De La Universidad De Carabobo, Antiguo Convento De San Buenaventura: 0 fuentes",
+  "articulo:Q42901762": "2027-01-01 Casa De La Banda Del Estado Carabobo: 0 fuentes",
+  "articulo:Q42901769": "2027-01-01 Liceo Pedro Gual: 0 fuentes",
+  "articulo:Q42901774": "2027-01-01 Sede Del Rectorado De La Universidad De Carabobo: 0 fuentes",
+  "articulo:Q42901780": "2027-01-01 Santuario María Auxiliadora: 0 fuentes",
+  "articulo:Q42901786": "2027-01-01 Colegio Juan Vicente González: 0 fuentes",
+  "articulo:Q42901792": "2027-01-01 Museo De La Cultura: 2 fuentes",
+  "articulo:Q42901798": "2027-01-01 Iglesia San Francisco: 0 fuentes",
+  "articulo:Q42901804": "2027-01-01 Sede Del Ateneo De Valencia: 0 fuentes",
+  "articulo:Q42901811": "2027-01-01 Edificio Márquez: 0 fuentes",
+  "articulo:Q42901819": "2027-01-01 Hotel Caracas: 1 fuentes",
+  "articulo:Q42901825": "2027-01-01 Sede Del Instituto Policlínico Seijas C. A.: 0 fuentes"
  },
  "largas": "2026-12-29"
 }

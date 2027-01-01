@@ -1,92 +1,78 @@
-# Aportes del 31/12/2026
+# Aportes del 01/01/2027
 
-## 1. Catedral basílica de Nuestra Señora del Socorro (Valencia)
+## 1. Cuatro de Barquisimeto
 
-Foto de CLISI para este artículo · Carabobo · 83 visitas en 30 días
+Foto de CLISI para este artículo · Lara · 29 visitas en 30 días
 
 El artículo ya tiene 1 foto(s): añade la tuya solo si muestra algo distinto.
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/DigitalizaValenciaCLISI_16.jpg/960px-DigitalizaValenciaCLISI_16.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barquisimeto05.jpg/960px-Barquisimeto05.jpg" width="320" alt="">
 
-Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_16.jpg) · Jluismendoza · CC BY-SA 4.0
-
-```
-DigitalizaValenciaCLISI 16.jpg
-```
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/DigitalizaValenciaCLISI_17.jpg/960px-DigitalizaValenciaCLISI_17.jpg" width="320" alt="">
-
-Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_17.jpg) · Jluismendoza · CC BY-SA 4.0
+Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Barquisimeto05.jpg) · Carlifernandezt · CC BY-SA 4.0
 
 ```
-DigitalizaValenciaCLISI 17.jpg
+Barquisimeto05.jpg
 ```
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/DigitalizaValenciaCLISI_18.jpg/960px-DigitalizaValenciaCLISI_18.jpg" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Barquisimeto08.jpg/960px-Barquisimeto08.jpg" width="320" alt="">
 
-Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_18.jpg) · Jluismendoza · CC BY-SA 4.0
-
-```
-DigitalizaValenciaCLISI 18.jpg
-```
-
-**[Abrir el editor](https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Socorro_(Valencia)?veaction=edit)**
-
-## 2. Pico El Toro
-
-Falta una foto · Mérida · 32 visitas en 30 días
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/El_Toro_nevado.JPG/960px-El_Toro_nevado.JPG" width="320" alt="">
-
-Foto que ya usa Wikidata para este lugar. [Ver en Commons](https://commons.wikimedia.org/wiki/File:El_Toro_nevado.JPG) · Ymmer Vanegas · CC BY-SA 3.0
+Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Barquisimeto08.jpg) · Carlifernandezt · CC BY-SA 4.0
 
 ```
-El Toro nevado.JPG
+Barquisimeto08.jpg
 ```
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cordillerana.JPG/960px-Cordillerana.JPG" width="320" alt="">
+<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Barquisimeto11.jpg/960px-Barquisimeto11.jpg" width="320" alt="">
 
-De la categoría del lugar en Commons. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Cordillerana.JPG) · Nancy Pestana González · CC BY-SA 3.0
-
-```
-Cordillerana.JPG
-```
-
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pico_El_Toro.jpg/960px-Pico_El_Toro.jpg" width="320" alt="">
-
-De la categoría del lugar en Commons. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Pico_El_Toro.jpg) · Samael Marco · CC BY-SA 3.0
+Foto de Digitaliza Tu Ciudad. **Comprueba que sea este lugar.** [Ver en Commons](https://commons.wikimedia.org/wiki/File:Barquisimeto11.jpg) · Carlifernandezt · CC BY-SA 4.0
 
 ```
-Pico El Toro.jpg
+Barquisimeto11.jpg
 ```
 
-**[Abrir el editor](https://es.wikipedia.org/wiki/Pico_El_Toro?veaction=edit)**
+**[Abrir el editor](https://es.wikipedia.org/wiki/Cuatro_de_Barquisimeto?veaction=edit)**
 
-## 3. Isanthrene echemon
+## 2. Mérida (Venezuela)
 
-Dato que falta en Wikidata · Especie
+Frase de Wikipedia sin fuente · Mérida · 2322 visitas en 30 días
 
-A este elemento le falta una imagen.
+Sección «Geografía»:
 
-<img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg/960px-Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg" width="320" alt="">
+> Sin embargo, los alrededores de Mérida son accidentados, destacando los valles formados por los ríos Chama y Albarregas, y las cordilleras de la Sierra Nevada y la Sierra de La Culata.
 
-Foto de Digitaliza Tu Ciudad. [Ver en Commons](https://commons.wikimedia.org/wiki/File:Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg) · Lacamaradefran · CC BY-SA 4.0
+1. [Ver la frase en el artículo](https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)#:~:text=Sin%20embargo%2C%20los%20alrededores%20de,Sierra%20de%20La%20Culata.)
+2. Busca una fuente que diga lo mismo
+3. Añade la cita y borra el aviso «cita requerida»
 
-```
-Digitaliza Tu Ciudad Barquisimeto 2025-11.jpg
-```
+Posibles fuentes (confirma que respaldan la frase):
 
-**[Abrir en Wikidata](https://www.wikidata.org/wiki/Q13369298)**
+- [Briofitos del Sistema de Turberas Altoandinas de Mifafí, Parque Nacional Sierra de la Culata, Venezuela](https://doi.org/10.7872/cryb.v34.iss1.2013.77) 2013
+- [Afectación del páramo desértico por la actividad turística en el Parque Nacional Sierra de la Culata, Mérida-Venezuela](https://doi.org/10.65966/ag.n57.26) 2024
+- [Conflits et gestion de la ressource en eau d'irrigation dans le Parc national de la Sierra Nevada (Venezuela)](https://doi.org/10.3406/edyte.2010.1110) 2010
 
-## 4. Bejuma
+Buscar en: [Web](https://www.google.com/search?q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela) · [Libros](https://www.google.com/search?tbm=bks&q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela) · [Académico](https://scholar.google.com/scholar?q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela) · [SciELO](https://search.scielo.org/?q=Sierra+Nevada+y+la+Sierra+de+La+Culata+Chama+y+Albarregas+Venezuela) · [Prensa](https://news.google.com/search?hl=es-419&q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela)
 
-Dato que falta en Wikidata · Carabobo
+**[Abrir el editor](https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)?veaction=edit&section=3)**
+
+## 3. La Azulita
+
+Dato que falta en Wikidata · Mérida
 
 A este elemento le falta la fecha de fundación.
 
-Propuesta: **13 de noviembre de 1843** (Artículo de Wikipedia en español). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q814976%7CP571%7C%2B1843-11-13T00%3A00%3A00Z%2F11%7CS143%7CQ8449)
+Propuesta: **22 de febrero de 1866** (Artículo de Wikipedia en español). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q3206321%7CP571%7C%2B1866-02-22T00%3A00%3A00Z%2F11%7CS143%7CQ8449)
 
-**[Abrir en Wikidata](https://www.wikidata.org/wiki/Q814976)**
+**[Abrir en Wikidata](https://www.wikidata.org/wiki/Q3206321)**
+
+## 4. Parque metropolitano Albarregas
+
+Dato que falta en Wikidata · Mérida
+
+A este elemento le falta la descripción en español.
+
+Propuesta: **parque en Mérida, Venezuela** (El tipo y el lugar que ya figuran en Wikidata). [Cargar en QuickStatements](https://quickstatements.toolforge.org/#/v1=Q3895420%7CDes%7C%22parque%20en%20M%C3%A9rida%2C%20Venezuela%22)
+
+**[Abrir en Wikidata](https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q3895420/es)**
 
 ## 5. Esta semana: Helímenas de Jesús Rojo Paredes
 
@@ -112,6 +98,18 @@ Digitaliza Naguanagua 2026 IMG 20260729 112148.jpg
 
 **[Abrir en Commons](https://commons.wikimedia.org/w/index.php?action=edit&title=File%3ADigitaliza_Naguanagua_2026_IMG_20260729_112148.jpg)**
 
+## 7. Este mes: Casa Parroquial
+
+Artículo que falta · Carabobo
+
+Fuentes encontradas:
+
+- [La llamada casa parroquial de Quinto de Ebro (Zaragoza)](https://doi.org/10.26754/ojs_artigrama/artigrama.1997128042) 1997
+- [Technology, Use and Reuse of Gold during the Middle Period: The Case of Casa Parroquial, Atacama Desert, Chile](https://doi.org/10.1017/s0959774321000123) 2021
+- [Cementerio “Casa parroquial”; Un rescate afortunado; San Pedro de Atacama, Chile](https://doi.org/10.4000/books.ifea.5866) 2007
+
+**[Escribirlo en mi taller](https://es.wikipedia.org/w/index.php?action=edit&title=Usuario%3AJluismendoza/Casa%20Parroquial)**
+
 ## Métricas
 
 | | |
@@ -128,5 +126,11 @@ Digitaliza Naguanagua 2026 IMG 20260729 112148.jpg
 | Ediciones totales en Commons | 3159 |
 | Fotos de CLISI usadas en Wikipedia | 4 de 4545 |
 | Visitas en 30 días a artículos con esas fotos | 3037 |
+
+## Avisos de la corrida
+
+- Comprobación de artículos nuevos: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)
+- Comprobación de datos en Wikidata: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)
+- Ediciones en www.wikidata.org: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)
 
 Desarrollado por [CLISI](https://clisi.org).
