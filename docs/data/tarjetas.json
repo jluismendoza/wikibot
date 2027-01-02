@@ -1,12 +1,12 @@
 {
- "generado": "2027-01-01T08:31-04:00",
- "version": "0.4.0-beta",
+ "generado": "2027-01-02T07:16-04:00",
+ "version": "0.5.0-beta",
  "nombre": "Baquiano",
  "repositorio": "https://github.com/jluismendoza/wikibot",
  "usuario": "Jluismendoza",
  "por_dia": {
   "propia": 1,
-  "cita": 1,
+  "foto": 1,
   "dato": 2
  },
  "semanal": {
@@ -23,19 +23,15 @@
  "mes": [
   "articulo:Q42901711"
  ],
- "avisos": [
-  "Comprobación de artículos nuevos: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)",
-  "Comprobación de datos en Wikidata: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)",
-  "Ediciones en www.wikidata.org: ErrorApi https://www.wikidata.org/w/api.php: sin respuesta tras 5 intentos (maxlag)"
- ],
+ "avisos": [],
  "hechas": [
   "cita:166652"
  ],
  "hoy": [
-  "propia:5899360",
-  "cita:134274",
-  "dato:Q3206321-P571",
-  "dato:Q3895420-Des"
+  "propia:5457970",
+  "foto:5464410",
+  "dato:Q5762977-P18",
+  "dato:Q61731585-P571"
  ],
  "tarjetas": [
   {
@@ -43,7 +39,7 @@
    "tipo": "propia",
    "titulo": "Cerro El Café",
    "zona": "Carabobo",
-   "visitas": 8,
+   "visitas": 9,
    "editar": "https://es.wikipedia.org/wiki/Cerro_El_Caf%C3%A9?veaction=edit",
    "fotos": [
     {
@@ -81,11 +77,185 @@
    "hay": 5
   },
   {
+   "id": "foto:5464410",
+   "tipo": "foto",
+   "titulo": "Palmarito (Mérida)",
+   "zona": "Mérida",
+   "visitas": 225,
+   "editar": "https://es.wikipedia.org/wiki/Palmarito_(M%C3%A9rida)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Playa de Palmarito Estado Mérida Venezuela (cropped).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg/960px-Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_(cropped).jpg",
+     "autor": "Galahad",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
+     "via": "categoria",
+     "segura": true
+    },
+    {
+     "archivo": "Sunset at Palmarito.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sunset_at_Palmarito.jpg/960px-Sunset_at_Palmarito.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Sunset_at_Palmarito.jpg",
+     "autor": "Galahad",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
+     "via": "categoria",
+     "segura": true
+    },
+    {
+     "archivo": "Palmarito, Quebradillas PR.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Palmarito%2C_Quebradillas_PR.jpg/960px-Palmarito%2C_Quebradillas_PR.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Palmarito,_Quebradillas_PR.jpg",
+     "autor": "Guzqueb",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Los mejores atardeceres, solo en Palmarito!",
+     "via": "categoria",
+     "segura": false
+    }
+   ]
+  },
+  {
+   "id": "dato:Q5762977-P18",
+   "tipo": "dato",
+   "clase": "imagen",
+   "q": "Q5762977",
+   "titulo": "Cerro El Café",
+   "zona": "Carabobo",
+   "visitas": null,
+   "valor": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=",
+   "editar": "https://www.wikidata.org/wiki/Q5762977",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true,
+     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28561%29.jpg%22"
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true,
+     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28562%29.jpg%22"
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (563).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(563).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true,
+     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28563%29.jpg%22"
+    }
+   ],
+   "fuente": "Foto de Digitaliza Tu Ciudad"
+  },
+  {
+   "id": "dato:Q61731585-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q61731585",
+   "titulo": "Arenales (Venezuela)",
+   "zona": "Lara",
+   "visitas": null,
+   "valor": "20 de septiembre de 1569",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q61731585%7CP571%7C%2B1569-09-20T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q61731585",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Arenales_(Venezuela)"
+  },
+  {
+   "id": "traduccion:Q1604667",
+   "tipo": "traduccion",
+   "q": "Q1604667",
+   "titulo": "Helímenas de Jesús Rojo Paredes",
+   "zona": "Desde el portugués",
+   "visitas": null,
+   "original": "Helímenas de Jesús Rojo Paredes",
+   "palabras": 341,
+   "refs": 3,
+   "idiomas": 5,
+   "fotos": [],
+   "ver": "https://pt.wikipedia.org/wiki/Hel%C3%ADmenas_de_Jes%C3%BAs_Rojo_Paredes",
+   "editar": "https://es.wikipedia.org/wiki/Special:ContentTranslation?page=Hel%C3%ADmenas+de+Jes%C3%BAs+Rojo+Paredes&from=pt&to=es&targettitle=Hel%C3%ADmenas+de+Jes%C3%BAs+Rojo+Paredes",
+   "mostrada": "2026-12-29"
+  },
+  {
+   "id": "lugar:02ee79ff795b",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Naguanagua 2026",
+   "zona": "Carabobo",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3ADigitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 112148.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "mostrada": "2026-12-29"
+  },
+  {
+   "id": "articulo:Q42901711",
+   "tipo": "articulo",
+   "q": "Q42901711",
+   "titulo": "Casa Parroquial",
+   "zona": "Carabobo",
+   "visitas": null,
+   "fuentes": [
+    {
+     "titulo": "La llamada casa parroquial de Quinto de Ebro (Zaragoza)",
+     "url": "https://doi.org/10.26754/ojs_artigrama/artigrama.1997128042",
+     "anio": 1997,
+     "medio": "Artigrama"
+    },
+    {
+     "titulo": "Technology, Use and Reuse of Gold during the Middle Period: The Case of Casa Parroquial, Atacama Desert, Chile",
+     "url": "https://doi.org/10.1017/s0959774321000123",
+     "anio": 2021,
+     "medio": "Cambridge Archaeological Journal"
+    },
+    {
+     "titulo": "Cementerio “Casa parroquial”; Un rescate afortunado; San Pedro de Atacama, Chile",
+     "url": "https://doi.org/10.4000/books.ifea.5866",
+     "anio": 2007,
+     "medio": "Metalurgia en la América Antigua"
+    }
+   ],
+   "secciones": [],
+   "fotos": [],
+   "ver": "https://www.wikidata.org/wiki/Q42901711",
+   "editar": "https://es.wikipedia.org/w/index.php?action=edit&title=Usuario%3AJluismendoza/Casa%20Parroquial",
+   "mostrada": "2027-01-01"
+  },
+  {
    "id": "propia:5899313",
    "tipo": "propia",
    "titulo": "Flor de Venezuela",
    "zona": "Lara",
-   "visitas": 200,
+   "visitas": 192,
    "editar": "https://es.wikipedia.org/wiki/Flor_de_Venezuela?veaction=edit",
    "fotos": [
     {
@@ -127,7 +297,7 @@
    "tipo": "propia",
    "titulo": "Municipio Guaraque",
    "zona": "Mérida",
-   "visitas": 105,
+   "visitas": 101,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Guaraque?veaction=edit",
    "fotos": [
     {
@@ -163,6 +333,48 @@
    ],
    "tiene": 2,
    "hay": 5
+  },
+  {
+   "id": "propia:5638306",
+   "tipo": "propia",
+   "titulo": "Catedral de Maracay",
+   "zona": "Aragua",
+   "visitas": 37,
+   "editar": "https://es.wikipedia.org/wiki/Catedral_de_Maracay?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Catedral Maracay.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Catedral_Maracay.jpg/960px-Catedral_Maracay.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_Maracay.jpg",
+     "autor": "Ntovar2025",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Catedral Maracay",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "La catedral de maracay.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/La_catedral_de_maracay.jpg/960px-La_catedral_de_maracay.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:La_catedral_de_maracay.jpg",
+     "autor": "Photografith Contreras",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Ave Catedral.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ave_Catedral.jpg/960px-Ave_Catedral.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Ave_Catedral.jpg",
+     "autor": "Amydaz",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Maracay Venezuela Catedral",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 1,
+   "hay": 29
   },
   {
    "id": "propia:2166054",
@@ -207,53 +419,11 @@
    "hay": 21
   },
   {
-   "id": "propia:5638306",
-   "tipo": "propia",
-   "titulo": "Catedral de Maracay",
-   "zona": "Aragua",
-   "visitas": 33,
-   "editar": "https://es.wikipedia.org/wiki/Catedral_de_Maracay?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Catedral Maracay.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Catedral_Maracay.jpg/960px-Catedral_Maracay.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Catedral_Maracay.jpg",
-     "autor": "Ntovar2025",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Catedral Maracay",
-     "via": "propia",
-     "segura": true
-    },
-    {
-     "archivo": "La catedral de maracay.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/La_catedral_de_maracay.jpg/960px-La_catedral_de_maracay.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:La_catedral_de_maracay.jpg",
-     "autor": "Photografith Contreras",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Fotografía liberada como parte del esfuerzo de Wikimedia Small Projects",
-     "via": "propia",
-     "segura": true
-    },
-    {
-     "archivo": "Ave Catedral.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Ave_Catedral.jpg/960px-Ave_Catedral.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Ave_Catedral.jpg",
-     "autor": "Amydaz",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Maracay Venezuela Catedral",
-     "via": "propia",
-     "segura": true
-    }
-   ],
-   "tiene": 1,
-   "hay": 29
-  },
-  {
    "id": "propia:5599004",
    "tipo": "propia",
    "titulo": "La Girondina",
    "zona": "Aragua",
-   "visitas": 25,
+   "visitas": 27,
    "editar": "https://es.wikipedia.org/wiki/La_Girondina?veaction=edit",
    "fotos": [
     {
@@ -295,7 +465,7 @@
    "tipo": "propia",
    "titulo": "Jardín Botánico de Naguanagua",
    "zona": "Carabobo",
-   "visitas": 15,
+   "visitas": 13,
    "editar": "https://es.wikipedia.org/wiki/Jard%C3%ADn_Bot%C3%A1nico_de_Naguanagua?veaction=edit",
    "fotos": [
     {
@@ -333,53 +503,11 @@
    "hay": 183
   },
   {
-   "id": "propia:155343",
-   "tipo": "propia",
-   "titulo": "Cabudare",
-   "zona": "Lara",
-   "visitas": 357,
-   "editar": "https://es.wikipedia.org/wiki/Cabudare?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "UNY01.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/UNY01.jpg/960px-UNY01.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:UNY01.jpg",
-     "autor": "Carlifernandezt",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "UNY12.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/UNY12.jpg/960px-UNY12.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:UNY12.jpg",
-     "autor": "Carlifernandezt",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "UNY23.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/UNY23.jpg/960px-UNY23.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:UNY23.jpg",
-     "autor": "Carlifernandezt",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
-     "via": "propia",
-     "segura": false
-    }
-   ],
-   "tiene": 1,
-   "hay": 33
-  },
-  {
    "id": "propia:692574",
    "tipo": "propia",
    "titulo": "Naguanagua",
    "zona": "Carabobo",
-   "visitas": 347,
+   "visitas": 344,
    "editar": "https://es.wikipedia.org/wiki/Naguanagua?veaction=edit",
    "fotos": [
     {
@@ -417,159 +545,53 @@
    "hay": 185
   },
   {
-   "id": "propia:293961",
+   "id": "propia:155343",
    "tipo": "propia",
-   "titulo": "Obelisco de Barquisimeto",
+   "titulo": "Cabudare",
    "zona": "Lara",
-   "visitas": 212,
-   "editar": "https://es.wikipedia.org/wiki/Obelisco_de_Barquisimeto?veaction=edit",
+   "visitas": 341,
+   "editar": "https://es.wikipedia.org/wiki/Cabudare?veaction=edit",
    "fotos": [
     {
-     "archivo": "Barquisimeto14.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Barquisimeto14.jpg/960px-Barquisimeto14.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto14.jpg",
+     "archivo": "UNY01.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/UNY01.jpg/960px-UNY01.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:UNY01.jpg",
      "autor": "Carlifernandezt",
      "licencia": "CC BY-SA 4.0",
-     "describe": "Barquisimeto",
+     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "UNY12.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/UNY12.jpg/960px-UNY12.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:UNY12.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "UNY23.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/UNY23.jpg/960px-UNY23.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:UNY23.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Universidad Yacambú en Cabudare, estado Lara, Venezuela",
      "via": "propia",
      "segura": false
     }
    ],
    "tiene": 1,
-   "hay": 1
-  },
-  {
-   "id": "propia:375064",
-   "tipo": "propia",
-   "titulo": "Teatro Municipal de Valencia (Venezuela)",
-   "zona": "Carabobo",
-   "visitas": 99,
-   "editar": "https://es.wikipedia.org/wiki/Teatro_Municipal_de_Valencia_(Venezuela)?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "DigitalizaTuCiudadValencia (53011430931).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/DigitalizaTuCiudadValencia_%2853011430931%29.jpg/960px-DigitalizaTuCiudadValencia_%2853011430931%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaTuCiudadValencia_(53011430931).jpg",
-     "autor": "Centro Latinoamericano de Investigaciones Sobre Interne",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "mayo 2023",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "DigitalizaTuCiudadValencia (53011921383).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/DigitalizaTuCiudadValencia_%2853011921383%29.jpg/960px-DigitalizaTuCiudadValencia_%2853011921383%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaTuCiudadValencia_(53011921383).jpg",
-     "autor": "Centro Latinoamericano de Investigaciones Sobre Interne",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "mayo 2023",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "DigitalizaValenciaCLISI 55.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/DigitalizaValenciaCLISI_55.jpg/960px-DigitalizaValenciaCLISI_55.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_55.jpg",
-     "autor": "Jluismendoza",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Facultad de Derecho",
-     "via": "propia",
-     "segura": false
-    }
-   ],
-   "tiene": 1,
-   "hay": 18
-  },
-  {
-   "id": "propia:5989900",
-   "tipo": "propia",
-   "titulo": "Catedral basílica de Nuestra Señora del Socorro (Valencia)",
-   "zona": "Carabobo",
-   "visitas": 84,
-   "editar": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Socorro_(Valencia)?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "DigitalizaValenciaCLISI 16.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/DigitalizaValenciaCLISI_16.jpg/960px-DigitalizaValenciaCLISI_16.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_16.jpg",
-     "autor": "Jluismendoza",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "DigitalizaValenciaCLISI 17.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/DigitalizaValenciaCLISI_17.jpg/960px-DigitalizaValenciaCLISI_17.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_17.jpg",
-     "autor": "Jluismendoza",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "DigitalizaValenciaCLISI 18.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/DigitalizaValenciaCLISI_18.jpg/960px-DigitalizaValenciaCLISI_18.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_18.jpg",
-     "autor": "Jluismendoza",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
-     "via": "propia",
-     "segura": false
-    }
-   ],
-   "tiene": 1,
-   "hay": 4
-  },
-  {
-   "id": "propia:5899360",
-   "tipo": "propia",
-   "titulo": "Cuatro de Barquisimeto",
-   "zona": "Lara",
-   "visitas": 29,
-   "editar": "https://es.wikipedia.org/wiki/Cuatro_de_Barquisimeto?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Barquisimeto05.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barquisimeto05.jpg/960px-Barquisimeto05.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto05.jpg",
-     "autor": "Carlifernandezt",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Barquisimeto",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "Barquisimeto08.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Barquisimeto08.jpg/960px-Barquisimeto08.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto08.jpg",
-     "autor": "Carlifernandezt",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Barquisimeto",
-     "via": "propia",
-     "segura": false
-    },
-    {
-     "archivo": "Barquisimeto11.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Barquisimeto11.jpg/960px-Barquisimeto11.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto11.jpg",
-     "autor": "Carlifernandezt",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Barquisimeto",
-     "via": "propia",
-     "segura": false
-    }
-   ],
-   "tiene": 1,
-   "hay": 11
+   "hay": 33
   },
   {
    "id": "propia:5646116",
    "tipo": "propia",
    "titulo": "Iglesia de Nuestra Señora de la Candelaria (Bailadores)",
    "zona": "Mérida",
-   "visitas": 18,
+   "visitas": 21,
    "editar": "https://es.wikipedia.org/wiki/Iglesia_de_Nuestra_Se%C3%B1ora_de_la_Candelaria_(Bailadores)?veaction=edit",
    "fotos": [
     {
@@ -607,51 +629,11 @@
    "hay": 3
   },
   {
-   "id": "foto:5464410",
-   "tipo": "foto",
-   "titulo": "Palmarito (Mérida)",
-   "zona": "Mérida",
-   "visitas": 224,
-   "editar": "https://es.wikipedia.org/wiki/Palmarito_(M%C3%A9rida)?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Playa de Palmarito Estado Mérida Venezuela (cropped).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg/960px-Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_(cropped).jpg",
-     "autor": "Galahad",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
-     "via": "categoria",
-     "segura": true
-    },
-    {
-     "archivo": "Sunset at Palmarito.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sunset_at_Palmarito.jpg/960px-Sunset_at_Palmarito.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Sunset_at_Palmarito.jpg",
-     "autor": "Galahad",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
-     "via": "categoria",
-     "segura": true
-    },
-    {
-     "archivo": "Palmarito, Quebradillas PR.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Palmarito%2C_Quebradillas_PR.jpg/960px-Palmarito%2C_Quebradillas_PR.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Palmarito,_Quebradillas_PR.jpg",
-     "autor": "Guzqueb",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Los mejores atardeceres, solo en Palmarito!",
-     "via": "categoria",
-     "segura": false
-    }
-   ]
-  },
-  {
    "id": "foto:784807",
    "tipo": "foto",
    "titulo": "Municipio Zamora (Aragua)",
    "zona": "Aragua",
-   "visitas": 178,
+   "visitas": 177,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Zamora_(Aragua)?veaction=edit",
    "fotos": [
     {
@@ -677,11 +659,31 @@
    ]
   },
   {
+   "id": "foto:4243145",
+   "tipo": "foto",
+   "titulo": "Parroquia Madre María de San José",
+   "zona": "Aragua",
+   "visitas": 176,
+   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Logia Luz del Universo N° 123.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
+     "autor": "Muago",
+     "licencia": "CC0",
+     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
+     "via": "cerca",
+     "segura": false
+    }
+   ]
+  },
+  {
    "id": "foto:1419822",
    "tipo": "foto",
    "titulo": "Timotes",
    "zona": "Mérida",
-   "visitas": 175,
+   "visitas": 171,
    "editar": "https://es.wikipedia.org/wiki/Timotes?veaction=edit",
    "fotos": [
     {
@@ -717,31 +719,11 @@
    ]
   },
   {
-   "id": "foto:4243145",
-   "tipo": "foto",
-   "titulo": "Parroquia Madre María de San José",
-   "zona": "Aragua",
-   "visitas": 174,
-   "editar": "https://es.wikipedia.org/wiki/Parroquia_Madre_Mar%C3%ADa_de_San_Jos%C3%A9?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Logia Luz del Universo N° 123.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Logia_Luz_del_Universo_N%C2%B0_123.jpg/960px-Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Logia_Luz_del_Universo_N%C2%B0_123.jpg",
-     "autor": "Muago",
-     "licencia": "CC0",
-     "describe": "Logia Luz del Universo N° 123 de la avenida Bolívar de la ciudad de Maracay, Venezuela.",
-     "via": "cerca",
-     "segura": false
-    }
-   ]
-  },
-  {
    "id": "foto:784765",
    "tipo": "foto",
    "titulo": "Municipio José Rafael Revenga",
    "zona": "Aragua",
-   "visitas": 106,
+   "visitas": 103,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Jos%C3%A9_Rafael_Revenga?veaction=edit",
    "fotos": [
     {
@@ -781,7 +763,7 @@
    "tipo": "foto",
    "titulo": "Canaguá (Mérida)",
    "zona": "Mérida",
-   "visitas": 92,
+   "visitas": 87,
    "editar": "https://es.wikipedia.org/wiki/Canagu%C3%A1_(M%C3%A9rida)?veaction=edit",
    "fotos": [
     {
@@ -821,7 +803,7 @@
    "tipo": "foto",
    "titulo": "Tintorero (Venezuela)",
    "zona": "Lara",
-   "visitas": 57,
+   "visitas": 58,
    "editar": "https://es.wikipedia.org/wiki/Tintorero_(Venezuela)?veaction=edit",
    "fotos": [
     {
@@ -861,7 +843,7 @@
    "tipo": "foto",
    "titulo": "San Joaquín (Carabobo)",
    "zona": "Carabobo",
-   "visitas": 54,
+   "visitas": 57,
    "editar": "https://es.wikipedia.org/wiki/San_Joaqu%C3%ADn_(Carabobo)?veaction=edit",
    "fotos": [
     {
@@ -901,7 +883,7 @@
    "tipo": "foto",
    "titulo": "Santa Apolonia (Mérida)",
    "zona": "Mérida",
-   "visitas": 48,
+   "visitas": 53,
    "editar": "https://es.wikipedia.org/wiki/Santa_Apolonia_(M%C3%A9rida)?veaction=edit",
    "fotos": [
     {
@@ -937,71 +919,11 @@
    ]
   },
   {
-   "id": "foto:7189368",
-   "tipo": "foto",
-   "titulo": "Aeropuerto General Bartolomé Salom",
-   "zona": "Carabobo",
-   "visitas": 37,
-   "editar": "https://es.wikipedia.org/wiki/Aeropuerto_General_Bartolom%C3%A9_Salom?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "Venezuelan Navy Agusta AB-212AS AADPR-1.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg/960px-Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg",
-     "autor": "André Du-pont",
-     "licencia": "GFDL 1.2",
-     "describe": "Venezuelan Navy Agusta AB-212AS",
-     "via": "categoria",
-     "segura": false
-    }
-   ]
-  },
-  {
-   "id": "foto:5434196",
-   "tipo": "foto",
-   "titulo": "Pico El Toro",
-   "zona": "Mérida",
-   "visitas": 27,
-   "editar": "https://es.wikipedia.org/wiki/Pico_El_Toro?veaction=edit",
-   "fotos": [
-    {
-     "archivo": "El Toro nevado.JPG",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/El_Toro_nevado.JPG/960px-El_Toro_nevado.JPG",
-     "pagina": "https://commons.wikimedia.org/wiki/File:El_Toro_nevado.JPG",
-     "autor": "Ymmer Vanegas",
-     "licencia": "CC BY-SA 3.0",
-     "describe": "Merideños. Pico “El Toro” después de una nevada y visto desde el sector “El Parque” en la ciudad de Mérida. Esta cumbre está ubicada en el “Parque Nacional Sierra Nevada” y es una de las cinco águilas",
-     "via": "wikidata",
-     "segura": true
-    },
-    {
-     "archivo": "Cordillerana.JPG",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cordillerana.JPG/960px-Cordillerana.JPG",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Cordillerana.JPG",
-     "autor": "Nancy Pestana González",
-     "licencia": "CC BY-SA 3.0",
-     "describe": "Amanecer desde mi ventana, con parte del pico El Toro y la bella cordillera merideña.",
-     "via": "categoria",
-     "segura": false
-    },
-    {
-     "archivo": "Pico El Toro.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pico_El_Toro.jpg/960px-Pico_El_Toro.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Pico_El_Toro.jpg",
-     "autor": "Samael Marco",
-     "licencia": "CC BY-SA 3.0",
-     "describe": "Vista de el pico El Toro desde la ciudad de Mérida",
-     "via": "categoria",
-     "segura": false
-    }
-   ]
-  },
-  {
    "id": "foto:5934868",
    "tipo": "foto",
    "titulo": "Plaza Jacinto Lara de Barquisimeto",
    "zona": "Lara",
-   "visitas": 17,
+   "visitas": 18,
    "editar": "https://es.wikipedia.org/wiki/Plaza_Jacinto_Lara_de_Barquisimeto?veaction=edit",
    "fotos": [
     {
@@ -1057,106 +979,11 @@
    ]
   },
   {
-   "id": "cita:38464",
-   "tipo": "cita",
-   "titulo": "Valencia (Venezuela)",
-   "zona": "Carabobo",
-   "visitas": 2884,
-   "editar": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)?veaction=edit&section=4",
-   "ver": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)#:~:text=Uno%20de%20dichos%20ataques%20sufridos,mano%20de%20piratas%20franceses",
-   "regla": 2,
-   "frase": "Uno de dichos ataques sufridos en Borburata ocurrió el 17 de abril de 1555, de la mano de piratas franceses",
-   "seccion": "Fundación",
-   "n_seccion": 4,
-   "con_ref": false,
-   "total": 2,
-   "fuentes": [],
-   "busquedas": [
-    {
-     "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22Borburata%22+%22Valencia%22+%2217+de+abril+de+1555%22+Venezuela"
-    },
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=Borburata+Valencia+1555+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
-    }
-   ]
-  },
-  {
-   "id": "cita:134274",
-   "tipo": "cita",
-   "titulo": "Mérida (Venezuela)",
-   "zona": "Mérida",
-   "visitas": 2322,
-   "editar": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)?veaction=edit&section=3",
-   "ver": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)#:~:text=Sin%20embargo%2C%20los%20alrededores%20de,Sierra%20de%20La%20Culata.",
-   "regla": 2,
-   "frase": "Sin embargo, los alrededores de Mérida son accidentados, destacando los valles formados por los ríos Chama y Albarregas, y las cordilleras de la Sierra Nevada y la Sierra de La Culata.",
-   "seccion": "Geografía",
-   "n_seccion": 3,
-   "con_ref": false,
-   "total": 12,
-   "fuentes": [
-    {
-     "titulo": "Briofitos del Sistema de Turberas Altoandinas de Mifafí, Parque Nacional Sierra de la Culata, Venezuela",
-     "url": "https://doi.org/10.7872/cryb.v34.iss1.2013.77",
-     "anio": 2013,
-     "medio": "Cryptogamie, Bryologie"
-    },
-    {
-     "titulo": "Afectación del páramo desértico por la actividad turística en el Parque Nacional Sierra de la Culata, Mérida-Venezuela",
-     "url": "https://doi.org/10.65966/ag.n57.26",
-     "anio": 2024,
-     "medio": "Análisis Geográficos"
-    },
-    {
-     "titulo": "Conflits et gestion de la ressource en eau d'irrigation dans le Parc national de la Sierra Nevada (Venezuela)",
-     "url": "https://doi.org/10.3406/edyte.2010.1110",
-     "anio": 2010,
-     "medio": "Collection EDYTEM. Cahiers de géographie"
-    }
-   ],
-   "busquedas": [
-    {
-     "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
-    },
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=Sierra+Nevada+y+la+Sierra+de+La+Culata+Chama+y+Albarregas+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
-    }
-   ]
-  },
-  {
    "id": "cita:4243236",
    "tipo": "cita",
    "titulo": "Choroní",
    "zona": "Aragua",
-   "visitas": 673,
+   "visitas": 666,
    "editar": "https://es.wikipedia.org/wiki/Choron%C3%AD?veaction=edit&section=6",
    "ver": "https://es.wikipedia.org/wiki/Choron%C3%AD#:~:text=El%20cacao%20Chuao%20%28o%20Porcelana%29%2C,de%20aroma%20y%20sabor.",
    "regla": 2,
@@ -1201,7 +1028,7 @@
    "tipo": "cita",
    "titulo": "Cagua",
    "zona": "Aragua",
-   "visitas": 438,
+   "visitas": 427,
    "editar": "https://es.wikipedia.org/wiki/Cagua?veaction=edit&section=5",
    "ver": "https://es.wikipedia.org/wiki/Cagua#:~:text=Adem%C3%A1s%20por%20su%20cercan%C3%ADa%20a,entre%20las%20dos%20ciudades.",
    "regla": 2,
@@ -1246,7 +1073,7 @@
    "tipo": "cita",
    "titulo": "Municipio San Diego (Carabobo)",
    "zona": "Carabobo",
-   "visitas": 327,
+   "visitas": 324,
    "editar": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)?veaction=edit&section=20",
    "ver": "https://es.wikipedia.org/wiki/Municipio_San_Diego_(Carabobo)#:~:text=El%20Himno%20es%20aquel%20que,de%20agosto%20de%201998.",
    "regla": 2,
@@ -1284,7 +1111,7 @@
    "tipo": "cita",
    "titulo": "Municipio Puerto Cabello",
    "zona": "Carabobo",
-   "visitas": 219,
+   "visitas": 215,
    "editar": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello?veaction=edit&section=8",
    "ver": "https://es.wikipedia.org/wiki/Municipio_Puerto_Cabello#:~:text=En%20la%20Urbanizaci%C3%B3n%20San%20Esteban%2C,cada%2031%20de%20diciembre.",
    "regla": 2,
@@ -1329,7 +1156,7 @@
    "tipo": "cita",
    "titulo": "Isla Multiespacio",
    "zona": "Carabobo",
-   "visitas": 198,
+   "visitas": 199,
    "editar": "https://es.wikipedia.org/wiki/Isla_Multiespacio?veaction=edit&section=3",
    "ver": "https://es.wikipedia.org/wiki/Isla_Multiespacio#:~:text=El%20mismo%20proyecta%20tener%20m%C3%A1s%20300%20habitaciones%3B",
    "regla": 2,
@@ -1367,7 +1194,7 @@
    "tipo": "cita",
    "titulo": "Castillo San Felipe",
    "zona": "Carabobo",
-   "visitas": 164,
+   "visitas": 162,
    "editar": "https://es.wikipedia.org/wiki/Castillo_San_Felipe?veaction=edit&section=3",
    "ver": "https://es.wikipedia.org/wiki/Castillo_San_Felipe#:~:text=Durante%20la%20guerra%20de%20Independencia,de%20la%20Primera%20Rep%C3%BAblica.",
    "regla": 2,
@@ -1412,7 +1239,7 @@
    "tipo": "cita",
    "titulo": "Tragedia de El Limón",
    "zona": "Aragua",
-   "visitas": 115,
+   "visitas": 117,
    "editar": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Tragedia_de_El_Lim%C3%B3n#:~:text=Ese%20a%C3%B1o%2C%20200%20alumnos%20de,Acuarios%20de%20El%20Lim%C3%B3n.",
    "regla": 2,
@@ -1450,7 +1277,7 @@
    "tipo": "cita",
    "titulo": "Parque Zoológico y Botánico Bararida",
    "zona": "Lara",
-   "visitas": 107,
+   "visitas": 108,
    "editar": "https://es.wikipedia.org/wiki/Parque_Zool%C3%B3gico_y_Bot%C3%A1nico_Bararida?veaction=edit",
    "ver": "https://es.wikipedia.org/wiki/Parque_Zool%C3%B3gico_y_Bot%C3%A1nico_Bararida#:~:text=En%20el%20parque%20se%20exhibe,en%20peligro%20de%20extinci%C3%B3n.",
    "regla": 2,
@@ -1484,49 +1311,11 @@
    ]
   },
   {
-   "id": "cita:144890",
-   "tipo": "cita",
-   "titulo": "Trolmérida",
-   "zona": "Mérida",
-   "visitas": 88,
-   "editar": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida?veaction=edit&section=10",
-   "ver": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida#:~:text=Pero%20el%20proyecto%20fue%20modificado,hasta%20la%20capital%20meride%C3%B1a.",
-   "regla": 2,
-   "frase": "Pero el proyecto fue modificado al incorporar un sistema de buses exclusivo de la compañía estatal TROMERCA denominado BUS-Mérida, con rutas intermunicipales dotadas de sensibilidad social que permitirán mejorar la movilización de los viajeros frecuentes desde todas las poblaciones regionales hasta la capital merideña.",
-   "seccion": "Terminal de Rutas Alimentadoras",
-   "n_seccion": 10,
-   "con_ref": false,
-   "total": 2,
-   "fuentes": [],
-   "busquedas": [
-    {
-     "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
-    },
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=TROMERCA+Trolm%C3%A9rida+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
-    }
-   ]
-  },
-  {
    "id": "cita:1556559",
    "tipo": "cita",
    "titulo": "Chirgua",
    "zona": "Carabobo",
-   "visitas": 85,
+   "visitas": 92,
    "editar": "https://es.wikipedia.org/wiki/Chirgua?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Chirgua#:~:text=Chirgua%20conserva%20el%20nombre%20desde,barro%20de%20aguas%20cristalinas%29",
    "regla": 2,
@@ -1556,6 +1345,44 @@
     {
      "sitio": "Prensa",
      "url": "https://news.google.com/search?hl=es-419&q=%22Chirigua%22+%22Chirgua%22+Venezuela"
+    }
+   ]
+  },
+  {
+   "id": "cita:144890",
+   "tipo": "cita",
+   "titulo": "Trolmérida",
+   "zona": "Mérida",
+   "visitas": 86,
+   "editar": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida?veaction=edit&section=10",
+   "ver": "https://es.wikipedia.org/wiki/Trolm%C3%A9rida#:~:text=Pero%20el%20proyecto%20fue%20modificado,hasta%20la%20capital%20meride%C3%B1a.",
+   "regla": 2,
+   "frase": "Pero el proyecto fue modificado al incorporar un sistema de buses exclusivo de la compañía estatal TROMERCA denominado BUS-Mérida, con rutas intermunicipales dotadas de sensibilidad social que permitirán mejorar la movilización de los viajeros frecuentes desde todas las poblaciones regionales hasta la capital merideña.",
+   "seccion": "Terminal de Rutas Alimentadoras",
+   "n_seccion": 10,
+   "con_ref": false,
+   "total": 2,
+   "fuentes": [],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=TROMERCA+Trolm%C3%A9rida+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22TROMERCA%22+%22Trolm%C3%A9rida%22+Venezuela"
     }
    ]
   },
@@ -1602,7 +1429,7 @@
    "tipo": "cita",
    "titulo": "Venezuela",
    "zona": "Venezuela",
-   "visitas": 34167,
+   "visitas": 33887,
    "editar": "https://es.wikipedia.org/wiki/Venezuela?veaction=edit&section=11",
    "ver": "https://es.wikipedia.org/wiki/Venezuela#:~:text=En%20ambos%20casos%20represent%C3%B3%20casi,la%20poblaci%C3%B3n%20del%20momento.",
    "regla": 2,
@@ -1640,7 +1467,7 @@
    "tipo": "cita",
    "titulo": "Hallaca",
    "zona": "Venezuela",
-   "visitas": 10703,
+   "visitas": 10530,
    "editar": "https://es.wikipedia.org/wiki/Hallaca?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Hallaca#:~:text=De%20esta%20pr%C3%A1ctica%20habr%C3%ADa%20surgido,tradicional%20de%20la%20hallaca.",
    "regla": 2,
@@ -1681,11 +1508,49 @@
    ]
   },
   {
+   "id": "cita:228601",
+   "tipo": "cita",
+   "titulo": "Isla de Margarita",
+   "zona": "Venezuela",
+   "visitas": 4381,
+   "editar": "https://es.wikipedia.org/wiki/Isla_de_Margarita?veaction=edit&section=9",
+   "ver": "https://es.wikipedia.org/wiki/Isla_de_Margarita#:~:text=La%20isla%20de%20Margarita%20posee,un%20peligro%20de%20extinci%C3%B3n.",
+   "regla": 2,
+   "frase": "La isla de Margarita posee una gran variedad de animales; una importante cantidad de los animales de la isla de Margarita se encuentra en un peligro de extinción.",
+   "seccion": "Fauna",
+   "n_seccion": 9,
+   "con_ref": false,
+   "total": 2,
+   "fuentes": [],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Isla+de+Margarita%22+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Isla+de+Margarita%22+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Isla+de+Margarita%22+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=Isla+de+Margarita+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Isla+de+Margarita%22+Venezuela"
+    }
+   ]
+  },
+  {
    "id": "cita:240143",
    "tipo": "cita",
    "titulo": "Tremarctos ornatus",
    "zona": "Venezuela",
-   "visitas": 4169,
+   "visitas": 4072,
    "editar": "https://es.wikipedia.org/wiki/Tremarctos_ornatus?veaction=edit&section=8",
    "ver": "https://es.wikipedia.org/wiki/Tremarctos_ornatus#:~:text=El%20proyecto%20de%20recuperaci%C3%B3n%20y,de%20trabajo%20y%20preparaci%C3%B3n.",
    "regla": 2,
@@ -1742,7 +1607,7 @@
    "tipo": "cita",
    "titulo": "Carabobo Fútbol Club",
    "zona": "Venezuela",
-   "visitas": 3849,
+   "visitas": 3818,
    "editar": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club?veaction=edit&section=13",
    "ver": "https://es.wikipedia.org/wiki/Carabobo_F%C3%BAtbol_Club#:~:text=Los%20Granadictos%2024%20son%20reconocidos,le%20realizan%20al%20equipo%2C",
    "regla": 2,
@@ -1780,7 +1645,7 @@
    "tipo": "cita",
    "titulo": "Rafael Caldera",
    "zona": "Venezuela",
-   "visitas": 3670,
+   "visitas": 3552,
    "editar": "https://es.wikipedia.org/wiki/Rafael_Caldera?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Rafael_Caldera#:~:text=Sus%20hermanas%2C%20Rosa%20Elena%20y,t%C3%ADo%20materno%2C%20Pl%C3%A1cido%20Rodr%C3%ADguez.",
    "regla": 2,
@@ -1818,7 +1683,7 @@
    "tipo": "cita",
    "titulo": "José Antonio Páez",
    "zona": "Venezuela",
-   "visitas": 2508,
+   "visitas": 2404,
    "editar": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez?veaction=edit&section=6",
    "ver": "https://es.wikipedia.org/wiki/Jos%C3%A9_Antonio_P%C3%A1ez#:~:text=Bol%C3%ADvar%20asciende%20a%20P%C3%A1ez%20en,primera%20lanza%20del%20mundo%22.",
    "regla": 2,
@@ -1871,11 +1736,56 @@
    ]
   },
   {
+   "id": "cita:422812",
+   "tipo": "cita",
+   "titulo": "Billo Frómeta",
+   "zona": "Venezuela",
+   "visitas": 2233,
+   "editar": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta?veaction=edit",
+   "ver": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta#:~:text=Fue%20el%20fundador%20de%20la,Caracas%20Boys%2C%20en%201940.",
+   "regla": 2,
+   "frase": "Fue el fundador de la orquesta Billo's Caracas Boys, en 1940.",
+   "seccion": "Introducción",
+   "n_seccion": 0,
+   "con_ref": false,
+   "total": 16,
+   "fuentes": [
+    {
+     "titulo": "« ¡ A gozar, muchachos ! » con la orquesta más popular de Venezuela : la Billo's Caracas Boys",
+     "url": "https://doi.org/10.3406/carav.1987.2304",
+     "anio": 1987,
+     "medio": "Cahiers du monde hispanique et luso-brésilien"
+    }
+   ],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Caracas+Boys%22+1940+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Caracas+Boys%22+1940+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Caracas+Boys%22+1940+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=Caracas+Boys+1940+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Caracas+Boys%22+1940+Venezuela"
+    }
+   ]
+  },
+  {
    "id": "cita:136770",
    "tipo": "cita",
    "titulo": "La Guaira",
    "zona": "Venezuela",
-   "visitas": 2208,
+   "visitas": 2187,
    "editar": "https://es.wikipedia.org/wiki/La_Guaira?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/La_Guaira#:~:text=La%20ciudad%20era%20antiguamente%20conocida,Puerto%20de%20La%20Guaira.",
    "regla": 2,
@@ -1920,7 +1830,7 @@
    "tipo": "cita",
    "titulo": "Bolívar (moneda)",
    "zona": "Venezuela",
-   "visitas": 2177,
+   "visitas": 2097,
    "editar": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Bol%C3%ADvar_(moneda)#:~:text=Posteriormente%2C%20despu%C3%A9s%20de%20varios%20cambios,de%20marzo%20de%201879.",
    "regla": 2,
@@ -1954,56 +1864,11 @@
    ]
   },
   {
-   "id": "cita:422812",
-   "tipo": "cita",
-   "titulo": "Billo Frómeta",
-   "zona": "Venezuela",
-   "visitas": 2022,
-   "editar": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta?veaction=edit",
-   "ver": "https://es.wikipedia.org/wiki/Billo_Fr%C3%B3meta#:~:text=Fue%20el%20fundador%20de%20la,Caracas%20Boys%2C%20en%201940.",
-   "regla": 2,
-   "frase": "Fue el fundador de la orquesta Billo's Caracas Boys, en 1940.",
-   "seccion": "Introducción",
-   "n_seccion": 0,
-   "con_ref": false,
-   "total": 16,
-   "fuentes": [
-    {
-     "titulo": "« ¡ A gozar, muchachos ! » con la orquesta más popular de Venezuela : la Billo's Caracas Boys",
-     "url": "https://doi.org/10.3406/carav.1987.2304",
-     "anio": 1987,
-     "medio": "Cahiers du monde hispanique et luso-brésilien"
-    }
-   ],
-   "busquedas": [
-    {
-     "sitio": "Web",
-     "url": "https://www.google.com/search?q=%22Caracas+Boys%22+1940+Venezuela"
-    },
-    {
-     "sitio": "Libros",
-     "url": "https://www.google.com/search?tbm=bks&q=%22Caracas+Boys%22+1940+Venezuela"
-    },
-    {
-     "sitio": "Académico",
-     "url": "https://scholar.google.com/scholar?q=%22Caracas+Boys%22+1940+Venezuela"
-    },
-    {
-     "sitio": "SciELO",
-     "url": "https://search.scielo.org/?q=Caracas+Boys+1940+Venezuela"
-    },
-    {
-     "sitio": "Prensa",
-     "url": "https://news.google.com/search?hl=es-419&q=%22Caracas+Boys%22+1940+Venezuela"
-    }
-   ]
-  },
-  {
    "id": "cita:73315",
    "tipo": "cita",
    "titulo": "Metro de Caracas",
    "zona": "Venezuela",
-   "visitas": 1365,
+   "visitas": 1372,
    "editar": "https://es.wikipedia.org/wiki/Metro_de_Caracas?veaction=edit&section=16",
    "ver": "https://es.wikipedia.org/wiki/Metro_de_Caracas#:~:text=Finalmente%2C%20el%2022%20de%20octubre,Metro%20de%20Los%20Teques.",
    "regla": 2,
@@ -2041,7 +1906,7 @@
    "tipo": "cita",
    "titulo": "Historia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1320,
+   "visitas": 1274,
    "editar": "https://es.wikipedia.org/wiki/Historia_de_Venezuela?veaction=edit&section=16",
    "ver": "https://es.wikipedia.org/wiki/Historia_de_Venezuela#:~:text=Constitu%C3%ADan%20un%20grupo%20social%20caracterizado,conocer%20las%20ideas%20revolucionarias.",
    "regla": 2,
@@ -2079,7 +1944,7 @@
    "tipo": "cita",
    "titulo": "Dependencias federales de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1248,
+   "visitas": 1198,
    "editar": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela?veaction=edit&section=16",
    "ver": "https://es.wikipedia.org/wiki/Dependencias_federales_de_Venezuela#:~:text=Cuando%20desembarcaron%20las%20tropas%20venezolanas,Himno%20Nacional%20de%20Venezuela.",
    "regla": 2,
@@ -2117,7 +1982,7 @@
    "tipo": "cita",
    "titulo": "Puerto Ordaz",
    "zona": "Venezuela",
-   "visitas": 1214,
+   "visitas": 1188,
    "editar": "https://es.wikipedia.org/wiki/Puerto_Ordaz?veaction=edit&section=1",
    "ver": "https://es.wikipedia.org/wiki/Puerto_Ordaz#:~:text=Puerto%20Ordaz%20representa%20uno%20de,de%20una%20gran%20ciudad.",
    "regla": 2,
@@ -2162,7 +2027,7 @@
    "tipo": "cita",
    "titulo": "Tequeño",
    "zona": "Venezuela",
-   "visitas": 1139,
+   "visitas": 1143,
    "editar": "https://es.wikipedia.org/wiki/Teque%C3%B1o?veaction=edit&section=2",
    "ver": "https://es.wikipedia.org/wiki/Teque%C3%B1o#:~:text=Para%202025%2C%20empiezan%20a%20circular,ahumado%2C%20aceituna%20y%20pasas.",
    "regla": 2,
@@ -2200,7 +2065,7 @@
    "tipo": "cita",
    "titulo": "Independencia de Venezuela",
    "zona": "Venezuela",
-   "visitas": 1098,
+   "visitas": 1020,
    "editar": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela?veaction=edit&section=14",
    "ver": "https://es.wikipedia.org/wiki/Independencia_de_Venezuela#:~:text=La%20Batalla%20de%20%C3%9Arica%20fue,del%20campo%20de%20batalla.",
    "regla": 2,
@@ -2238,7 +2103,7 @@
    "tipo": "cita",
    "titulo": "Telesur",
    "zona": "Venezuela",
-   "visitas": 951,
+   "visitas": 923,
    "editar": "https://es.wikipedia.org/wiki/Telesur?veaction=edit&section=9",
    "ver": "https://es.wikipedia.org/wiki/Telesur#:~:text=A%20inicios%20de%20enero%20de,contenido%20hasta%20quedar%20inactiva.",
    "regla": 2,
@@ -2276,7 +2141,7 @@
    "tipo": "cita",
    "titulo": "Armada Bolivariana",
    "zona": "Venezuela",
-   "visitas": 871,
+   "visitas": 825,
    "editar": "https://es.wikipedia.org/wiki/Armada_Bolivariana?veaction=edit&section=6",
    "ver": "https://es.wikipedia.org/wiki/Armada_Bolivariana#:~:text=Desde%202012%20el%20gobierno%20de,20%20a%C3%B1os%20de%20servicio.",
    "regla": 2,
@@ -2310,79 +2175,54 @@
    ]
   },
   {
-   "id": "dato:Q5762977-P18",
-   "tipo": "dato",
-   "clase": "imagen",
-   "q": "Q5762977",
-   "titulo": "Cerro El Café",
-   "zona": "Carabobo",
-   "visitas": null,
-   "valor": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=",
-   "editar": "https://www.wikidata.org/wiki/Q5762977",
-   "fotos": [
+   "id": "cita:9977646",
+   "tipo": "cita",
+   "titulo": "Carlos Luis Revete",
+   "zona": "Venezuela",
+   "visitas": 760,
+   "editar": "https://es.wikipedia.org/wiki/Carlos_Luis_Revete?veaction=edit&section=1",
+   "ver": "https://es.wikipedia.org/wiki/Carlos_Luis_Revete#:~:text=Su%20padre%20Luis%20Jairo%20Revete,en%20el%20a%C3%B1o%201995.",
+   "regla": 2,
+   "frase": "Su padre Luis Jairo Revete Chacoa emigró de la ciudad de Cúcuta a Venezuela, cuando tenía entre 16 y 17 años se instaló en la Cota 905 como comerciante, siendo propietario de bodegas, licorerías, y restaurantes en el lugar y sus adyacentes en el año 1995.",
+   "seccion": "Biografía",
+   "n_seccion": 1,
+   "con_ref": false,
+   "total": 1,
+   "fuentes": [],
+   "busquedas": [
     {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": true,
-     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28561%29.jpg%22"
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Luis+Jairo+Revete+Chacoa%22+%22C%C3%BAcuta%22+1995+Venezuela"
     },
     {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": true,
-     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28562%29.jpg%22"
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Luis+Jairo+Revete+Chacoa%22+%22C%C3%BAcuta%22+1995+Venezuela"
     },
     {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (563).jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(563).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
-     "via": "propia",
-     "segura": true,
-     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28563%29.jpg%22"
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Luis+Jairo+Revete+Chacoa%22+%22C%C3%BAcuta%22+1995+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=Luis+Jairo+Revete+Chacoa+C%C3%BAcuta+1995+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Luis+Jairo+Revete+Chacoa%22+%22C%C3%BAcuta%22+1995+Venezuela"
     }
-   ],
-   "fuente": "Foto de Digitaliza Tu Ciudad"
+   ]
   },
   {
-   "id": "dato:Q986159-P571",
-   "tipo": "dato",
-   "clase": "fecha",
-   "q": "Q986159",
-   "titulo": "Duaca",
-   "zona": "Lara",
-   "visitas": null,
-   "valor": "24 de junio de 1620",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q986159%7CP571%7C%2B1620-06-24T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q986159",
-   "fotos": [],
-   "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Duaca"
-  },
-  {
-   "id": "dato:Q18417000-Des",
+   "id": "dato:Q17462500-Des",
    "tipo": "dato",
    "clase": "descripcion",
-   "q": "Q18417000",
-   "titulo": "Museo de Arte Contemporáneo Mario Abreu",
-   "zona": "Aragua",
+   "q": "Q17462500",
+   "titulo": "Velódromo Máximo Romero",
+   "zona": "Carabobo",
    "visitas": null,
-   "valor": "museo de arte en Maracay, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q18417000%7CDes%7C%22museo%20de%20arte%20en%20Maracay%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q18417000/es",
+   "valor": "velódromo en Valencia, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q17462500%7CDes%7C%22vel%C3%B3dromo%20en%20Valencia%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q17462500/es",
    "fotos": [],
    "fuente": "El tipo y el lugar que ya figuran en Wikidata"
   },
@@ -2435,31 +2275,31 @@
    "fuente": "Foto de Digitaliza Tu Ciudad"
   },
   {
-   "id": "dato:Q42900070-P571",
+   "id": "dato:Q1033503-P571",
    "tipo": "dato",
    "clase": "fecha",
-   "q": "Q42900070",
-   "titulo": "Conservatorio de Música de Maracay",
-   "zona": "Aragua",
-   "visitas": null,
-   "valor": "3 de enero de 1968",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q42900070%7CP571%7C%2B1968-01-03T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q42900070",
-   "fotos": [],
-   "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Conservatorio_de_M%C3%BAsica_de_Maracay"
-  },
-  {
-   "id": "dato:Q17462500-Des",
-   "tipo": "dato",
-   "clase": "descripcion",
-   "q": "Q17462500",
-   "titulo": "Velódromo Máximo Romero",
+   "q": "Q1033503",
+   "titulo": "Canoabo",
    "zona": "Carabobo",
    "visitas": null,
-   "valor": "velódromo en Valencia, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q17462500%7CDes%7C%22vel%C3%B3dromo%20en%20Valencia%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q17462500/es",
+   "valor": "19 de marzo de 1711",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q1033503%7CP571%7C%2B1711-03-19T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q1033503",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Canoabo"
+  },
+  {
+   "id": "dato:Q21007120-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q21007120",
+   "titulo": "Monumento natural Pico Codazzi",
+   "zona": "Aragua",
+   "visitas": null,
+   "valor": "monumento natural en el estado Aragua, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q21007120%7CDes%7C%22monumento%20natural%20en%20el%20estado%20Aragua%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q21007120/es",
    "fotos": [],
    "fuente": "El tipo y el lugar que ya figuran en Wikidata"
   },
@@ -2512,31 +2352,31 @@
    "fuente": "Foto de Digitaliza Tu Ciudad"
   },
   {
-   "id": "dato:Q3218244-P571",
+   "id": "dato:Q2883879-P571",
    "tipo": "dato",
    "clase": "fecha",
-   "q": "Q3218244",
-   "titulo": "Las Tejerías",
+   "q": "Q2883879",
+   "titulo": "Barbacoas (Aragua)",
    "zona": "Aragua",
    "visitas": null,
-   "valor": "1904",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q3218244%7CP571%7C%2B1904-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q3218244",
+   "valor": "1712",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q2883879%7CP571%7C%2B1712-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q2883879",
    "fotos": [],
    "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/Las_Tejer%C3%ADas"
+   "ver": "https://es.wikipedia.org/wiki/Barbacoas_(Aragua)"
   },
   {
-   "id": "dato:Q21007120-Des",
+   "id": "dato:Q25406780-Des",
    "tipo": "dato",
    "clase": "descripcion",
-   "q": "Q21007120",
-   "titulo": "Monumento natural Pico Codazzi",
-   "zona": "Aragua",
+   "q": "Q25406780",
+   "titulo": "Cumbre Pica de los Silva",
+   "zona": "Carabobo",
    "visitas": null,
-   "valor": "monumento natural en el estado Aragua, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q21007120%7CDes%7C%22monumento%20natural%20en%20el%20estado%20Aragua%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q21007120/es",
+   "valor": "cumbre en el municipio Mora, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q25406780%7CDes%7C%22cumbre%20en%20el%20municipio%20Mora%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q25406780/es",
    "fotos": [],
    "fuente": "El tipo y el lugar que ya figuran en Wikidata"
   },
@@ -2567,87 +2407,19 @@
    "fuente": "Foto de Digitaliza Tu Ciudad"
   },
   {
-   "id": "dato:Q3206321-P571",
+   "id": "dato:Q2935816-P571",
    "tipo": "dato",
    "clase": "fecha",
-   "q": "Q3206321",
-   "titulo": "La Azulita",
+   "q": "Q2935816",
+   "titulo": "Canaguá (Mérida)",
    "zona": "Mérida",
    "visitas": null,
-   "valor": "22 de febrero de 1866",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q3206321%7CP571%7C%2B1866-02-22T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
-   "editar": "https://www.wikidata.org/wiki/Q3206321",
+   "valor": "1872",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q2935816%7CP571%7C%2B1872-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q2935816",
    "fotos": [],
    "fuente": "Artículo de Wikipedia en español",
-   "ver": "https://es.wikipedia.org/wiki/La_Azulita"
-  },
-  {
-   "id": "dato:Q3895420-Des",
-   "tipo": "dato",
-   "clase": "descripcion",
-   "q": "Q3895420",
-   "titulo": "Parque metropolitano Albarregas",
-   "zona": "Mérida",
-   "visitas": null,
-   "valor": "parque en Mérida, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q3895420%7CDes%7C%22parque%20en%20M%C3%A9rida%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q3895420/es",
-   "fotos": [],
-   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
-  },
-  {
-   "id": "dato:Q13369298-P18",
-   "tipo": "dato",
-   "clase": "imagen",
-   "q": "Q13369298",
-   "titulo": "Isanthrene echemon",
-   "zona": "Especie",
-   "visitas": null,
-   "valor": "Digitaliza Tu Ciudad Barquisimeto 2025-11.jpg",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=",
-   "editar": "https://www.wikidata.org/wiki/Q13369298",
-   "fotos": [
-    {
-     "archivo": "Digitaliza Tu Ciudad Barquisimeto 2025-11.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg/960px-Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Isanthrene echemon",
-     "via": "propia",
-     "segura": true,
-     "rapido": "https://quickstatements.toolforge.org/#/v1=Q13369298%7CP18%7C%22Digitaliza%20Tu%20Ciudad%20Barquisimeto%202025-11.jpg%22"
-    }
-   ],
-   "fuente": "Foto de Digitaliza Tu Ciudad"
-  },
-  {
-   "id": "dato:Q1996660-Des",
-   "tipo": "dato",
-   "clase": "descripcion",
-   "q": "Q1996660",
-   "titulo": "Región natural Lago de Maracaibo",
-   "zona": "Mérida",
-   "visitas": null,
-   "valor": "cuenca hidrográfica en el estado Mérida, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q1996660%7CDes%7C%22cuenca%20hidrogr%C3%A1fica%20en%20el%20estado%20M%C3%A9rida%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q1996660/es",
-   "fotos": [],
-   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
-  },
-  {
-   "id": "dato:Q25406780-Des",
-   "tipo": "dato",
-   "clase": "descripcion",
-   "q": "Q25406780",
-   "titulo": "Cumbre Pica de los Silva",
-   "zona": "Carabobo",
-   "visitas": null,
-   "valor": "cumbre en el municipio Mora, Venezuela",
-   "rapido": "https://quickstatements.toolforge.org/#/v1=Q25406780%7CDes%7C%22cumbre%20en%20el%20municipio%20Mora%2C%20Venezuela%22",
-   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q25406780/es",
-   "fotos": [],
-   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
+   "ver": "https://es.wikipedia.org/wiki/Canagu%C3%A1_(M%C3%A9rida)"
   },
   {
    "id": "dato:Q21006980-Des",
@@ -2664,6 +2436,21 @@
    "fuente": "El tipo y el lugar que ya figuran en Wikidata"
   },
   {
+   "id": "dato:Q42900070-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q42900070",
+   "titulo": "Conservatorio de Música de Maracay",
+   "zona": "Aragua",
+   "visitas": null,
+   "valor": "3 de enero de 1968",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q42900070%7CP571%7C%2B1968-01-03T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q42900070",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Conservatorio_de_M%C3%BAsica_de_Maracay"
+  },
+  {
    "id": "dato:Q5400290-Des",
    "tipo": "dato",
    "clase": "descripcion",
@@ -2676,6 +2463,21 @@
    "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q5400290/es",
    "fotos": [],
    "fuente": "El tipo y el lugar que ya figuran en Wikidata"
+  },
+  {
+   "id": "dato:Q986159-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q986159",
+   "titulo": "Duaca",
+   "zona": "Lara",
+   "visitas": null,
+   "valor": "24 de junio de 1620",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q986159%7CP571%7C%2B1620-06-24T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q986159",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Duaca"
   },
   {
    "id": "dato:Q2410611-Des",
@@ -2734,6 +2536,48 @@
    "fuente": "El tipo y el lugar que ya figuran en Wikidata"
   },
   {
+   "id": "dato:Q3646551-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q3646551",
+   "titulo": "Pico Bonpland",
+   "zona": "Mérida",
+   "visitas": null,
+   "valor": "montaña en el estado Mérida, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q3646551%7CDes%7C%22monta%C3%B1a%20en%20el%20estado%20M%C3%A9rida%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q3646551/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
+  },
+  {
+   "id": "dato:Q107525461-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q107525461",
+   "titulo": "Copa Panamericana Bajo Techo de Hockey femenino de 2010",
+   "zona": "Lara",
+   "visitas": null,
+   "valor": "competición en Barquisimeto, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q107525461%7CDes%7C%22competici%C3%B3n%20en%20Barquisimeto%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q107525461/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
+  },
+  {
+   "id": "dato:Q1945561-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q1945561",
+   "titulo": "Montalbán",
+   "zona": "Carabobo",
+   "visitas": null,
+   "valor": "asentamiento en el municipio Montalbán, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q1945561%7CDes%7C%22asentamiento%20en%20el%20municipio%20Montalb%C3%A1n%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q1945561/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata"
+  },
+  {
    "id": "traduccion:Q6793179",
    "tipo": "traduccion",
    "q": "Q6793179",
@@ -2777,21 +2621,6 @@
    "fotos": [],
    "ver": "https://en.wikipedia.org/wiki/Angasima-tepui",
    "editar": "https://es.wikipedia.org/wiki/Special:ContentTranslation?page=Angasima-tepui&from=en&to=es&targettitle=Angasima+Tepuy"
-  },
-  {
-   "id": "traduccion:Q1604667",
-   "tipo": "traduccion",
-   "q": "Q1604667",
-   "titulo": "Helímenas de Jesús Rojo Paredes",
-   "zona": "Desde el portugués",
-   "visitas": null,
-   "original": "Helímenas de Jesús Rojo Paredes",
-   "palabras": 341,
-   "refs": 3,
-   "idiomas": 5,
-   "fotos": [],
-   "ver": "https://pt.wikipedia.org/wiki/Hel%C3%ADmenas_de_Jes%C3%BAs_Rojo_Paredes",
-   "editar": "https://es.wikipedia.org/wiki/Special:ContentTranslation?page=Hel%C3%ADmenas+de+Jes%C3%BAs+Rojo+Paredes&from=pt&to=es&targettitle=Hel%C3%ADmenas+de+Jes%C3%BAs+Rojo+Paredes"
   },
   {
    "id": "traduccion:Q16442044",
@@ -2878,27 +2707,6 @@
      "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 130200 (108).jpg",
      "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Digitaliza_Naguanagua_2026_IMG_20260729_130200_%28108%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_130200_%28108%29.jpg",
      "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_130200_(108).jpg",
-     "autor": "Lacamaradefran",
-     "licencia": "CC BY-SA 4.0",
-     "describe": "Digitaliza Naguanagua 2026",
-     "via": "propia",
-     "segura": true
-    }
-   ]
-  },
-  {
-   "id": "lugar:02ee79ff795b",
-   "tipo": "lugar",
-   "titulo": "Digitaliza Naguanagua 2026",
-   "zona": "Carabobo",
-   "visitas": null,
-   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3ADigitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
-   "mapa": null,
-   "fotos": [
-    {
-     "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 112148.jpg",
-     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
-     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
      "autor": "Lacamaradefran",
      "licencia": "CC BY-SA 4.0",
      "describe": "Digitaliza Naguanagua 2026",
@@ -3076,9 +2884,30 @@
    ]
   },
   {
-   "id": "articulo:Q42901711",
+   "id": "lugar:08fb09c2308e",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Naguanagua 2026",
+   "zona": "Carabobo",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3ADigitaliza_Naguanagua_2026_IMG_20260729_130200_%28114%29.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 130200 (114).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Digitaliza_Naguanagua_2026_IMG_20260729_130200_%28114%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_130200_%28114%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_130200_(114).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026",
+     "via": "propia",
+     "segura": true
+    }
+   ]
+  },
+  {
+   "id": "articulo:Q42901940",
    "tipo": "articulo",
-   "q": "Q42901711",
+   "q": "Q42901940",
    "titulo": "Casa Parroquial",
    "zona": "Carabobo",
    "visitas": null,
@@ -3102,9 +2931,14 @@
      "medio": "Metalurgia en la América Antigua"
     }
    ],
-   "secciones": [],
+   "secciones": [
+    "Introducción",
+    "Ubicación",
+    "Historia",
+    "Referencias"
+   ],
    "fotos": [],
-   "ver": "https://www.wikidata.org/wiki/Q42901711",
+   "ver": "https://www.wikidata.org/wiki/Q42901940",
    "editar": "https://es.wikipedia.org/w/index.php?action=edit&title=Usuario%3AJluismendoza/Casa%20Parroquial"
   }
  ]

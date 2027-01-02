@@ -517,6 +517,155 @@
    "ver": "https://www.wikidata.org/wiki/Q42901711",
    "editar": "https://es.wikipedia.org/w/index.php?action=edit&title=Usuario%3AJluismendoza/Casa%20Parroquial",
    "mostrada": "2027-01-01"
+  },
+  "propia:5457970": {
+   "id": "propia:5457970",
+   "tipo": "propia",
+   "titulo": "Cerro El Café",
+   "zona": "Carabobo",
+   "visitas": 9,
+   "editar": "https://es.wikipedia.org/wiki/Cerro_El_Caf%C3%A9?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (563).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(563).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "tiene": 0,
+   "hay": 5,
+   "mostrada": "2027-01-02"
+  },
+  "foto:5464410": {
+   "id": "foto:5464410",
+   "tipo": "foto",
+   "titulo": "Palmarito (Mérida)",
+   "zona": "Mérida",
+   "visitas": 225,
+   "editar": "https://es.wikipedia.org/wiki/Palmarito_(M%C3%A9rida)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Playa de Palmarito Estado Mérida Venezuela (cropped).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg/960px-Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_%28cropped%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Playa_de_Palmarito_Estado_M%C3%A9rida_Venezuela_(cropped).jpg",
+     "autor": "Galahad",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
+     "via": "categoria",
+     "segura": true
+    },
+    {
+     "archivo": "Sunset at Palmarito.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Sunset_at_Palmarito.jpg/960px-Sunset_at_Palmarito.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Sunset_at_Palmarito.jpg",
+     "autor": "Galahad",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Puesta de sol en Palmarito, pueblo pesquero de Mérida, Venezuela",
+     "via": "categoria",
+     "segura": true
+    },
+    {
+     "archivo": "Palmarito, Quebradillas PR.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Palmarito%2C_Quebradillas_PR.jpg/960px-Palmarito%2C_Quebradillas_PR.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Palmarito,_Quebradillas_PR.jpg",
+     "autor": "Guzqueb",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Los mejores atardeceres, solo en Palmarito!",
+     "via": "categoria",
+     "segura": false
+    }
+   ],
+   "mostrada": "2027-01-02"
+  },
+  "dato:Q5762977-P18": {
+   "id": "dato:Q5762977-P18",
+   "tipo": "dato",
+   "clase": "imagen",
+   "q": "Q5762977",
+   "titulo": "Cerro El Café",
+   "zona": "Carabobo",
+   "visitas": null,
+   "valor": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=",
+   "editar": "https://www.wikidata.org/wiki/Q5762977",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (561).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28561%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(561).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true,
+     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28561%29.jpg%22"
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (562).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28562%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(562).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true,
+     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28562%29.jpg%22"
+    },
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 6092 (563).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg/960px-Digitaliza_Naguanagua_2026_IMG_6092_%28563%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_6092_(563).jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026 - Atardecer en el Cerro El Café, Venezuela",
+     "via": "propia",
+     "segura": true,
+     "rapido": "https://quickstatements.toolforge.org/#/v1=Q5762977%7CP18%7C%22Digitaliza%20Naguanagua%202026%20IMG%206092%20%28563%29.jpg%22"
+    }
+   ],
+   "fuente": "Foto de Digitaliza Tu Ciudad",
+   "mostrada": "2027-01-02"
+  },
+  "dato:Q61731585-P571": {
+   "id": "dato:Q61731585-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q61731585",
+   "titulo": "Arenales (Venezuela)",
+   "zona": "Lara",
+   "visitas": null,
+   "valor": "20 de septiembre de 1569",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q61731585%7CP571%7C%2B1569-09-20T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q61731585",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Arenales_(Venezuela)",
+   "mostrada": "2027-01-02"
   }
  }
 }

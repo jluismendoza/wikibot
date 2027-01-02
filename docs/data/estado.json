@@ -4,12 +4,14 @@
   "cita:38464": {
    "titulo": "Valencia (Venezuela)",
    "desde": "2026-12-29",
-   "avisos": 2
+   "avisos": 2,
+   "mostrada": "2026-12-30"
   },
   "cita:134274": {
    "titulo": "Mérida (Venezuela)",
    "desde": "2026-12-29",
-   "avisos": 12
+   "avisos": 12,
+   "mostrada": "2027-01-01"
   },
   "cita:4243236": {
    "titulo": "Choroní",
@@ -155,7 +157,8 @@
   "foto:5464410": {
    "titulo": "Palmarito (Mérida)",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2027-01-02"
   },
   "foto:784807": {
    "titulo": "Municipio Zamora (Aragua)",
@@ -200,12 +203,14 @@
   "foto:7189368": {
    "titulo": "Aeropuerto General Bartolomé Salom",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-29"
   },
   "foto:5434196": {
    "titulo": "Pico El Toro",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-31"
   },
   "foto:5934868": {
    "titulo": "Plaza Jacinto Lara de Barquisimeto",
@@ -225,7 +230,8 @@
   "propia:5457970": {
    "titulo": "Cerro El Café",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2027-01-02"
   },
   "propia:155343": {
    "titulo": "Cabudare",
@@ -305,22 +311,26 @@
   "propia:293961": {
    "titulo": "Obelisco de Barquisimeto",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-29"
   },
   "propia:375064": {
    "titulo": "Teatro Municipal de Valencia (Venezuela)",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-30"
   },
   "propia:5989900": {
    "titulo": "Catedral basílica de Nuestra Señora del Socorro (Valencia)",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-31"
   },
   "propia:5899360": {
    "titulo": "Cuatro de Barquisimeto",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2027-01-01"
   },
   "propia:5646116": {
    "titulo": "Iglesia de Nuestra Señora de la Candelaria (Bailadores)",
@@ -650,7 +660,8 @@
   "lugar:02ee79ff795b": {
    "titulo": "Digitaliza Naguanagua 2026 IMG 20260729 112148.jpg",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-29"
   },
   "lugar:045d259d3bca": {
    "titulo": "Digitaliza Naguanagua 2026 IMG 20260729 105811.jpg",
@@ -790,17 +801,20 @@
   "dato:Q5762977-P18": {
    "titulo": "Cerro El Café",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2027-01-02"
   },
   "dato:Q3068584-P571": {
    "titulo": "San Casimiro de Güiripa",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-29"
   },
   "dato:Q18417000-Des": {
    "titulo": "Museo de Arte Contemporáneo Mario Abreu",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-29"
   },
   "dato:Q142178356-P18": {
    "titulo": "Herbario Helga Lindorf",
@@ -845,12 +859,14 @@
   "dato:Q3895420-Des": {
    "titulo": "Parque metropolitano Albarregas",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2027-01-01"
   },
   "dato:Q13369298-P18": {
    "titulo": "Isanthrene echemon",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-31"
   },
   "dato:Q10985039-P571": {
    "titulo": "Santa Apolonia (Mérida)",
@@ -860,7 +876,8 @@
   "dato:Q1996660-Des": {
    "titulo": "Región natural Lago de Maracaibo",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-30"
   },
   "dato:Q1027004-P571": {
    "titulo": "Santa Rita (Aragua)",
@@ -915,7 +932,8 @@
   "dato:Q61731585-P571": {
    "titulo": "Arenales (Venezuela)",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2027-01-02"
   },
   "dato:Q97173141-Des": {
    "titulo": "Iglesia de San Juan Bautista",
@@ -925,7 +943,8 @@
   "dato:Q979808-P571": {
    "titulo": "Cagua",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-30"
   },
   "dato:Q21007151-Des": {
    "titulo": "Pico El Perol",
@@ -950,7 +969,8 @@
   "traduccion:Q1604667": {
    "titulo": "Helímenas de Jesús Rojo Paredes",
    "desde": "2026-12-29",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-29"
   },
   "traduccion:Q16442044": {
    "titulo": "Yitzchak Abadi",
@@ -970,7 +990,8 @@
   "dato:Q814976-P571": {
    "titulo": "Bejuma",
    "desde": "2026-12-30",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2026-12-31"
   },
   "dato:Q2935816-P571": {
    "titulo": "Canaguá (Mérida)",
@@ -1000,11 +1021,38 @@
   "dato:Q3206321-P571": {
    "titulo": "La Azulita",
    "desde": "2027-01-01",
-   "avisos": null
+   "avisos": null,
+   "mostrada": "2027-01-01"
   },
   "articulo:Q42901711": {
    "titulo": "Casa Parroquial",
    "desde": "2027-01-01",
+   "avisos": null,
+   "mostrada": "2027-01-01"
+  },
+  "cita:9977646": {
+   "titulo": "Carlos Luis Revete",
+   "desde": "2027-01-02",
+   "avisos": 1
+  },
+  "dato:Q3646551-Des": {
+   "titulo": "Pico Bonpland",
+   "desde": "2027-01-02",
+   "avisos": null
+  },
+  "dato:Q107525461-Des": {
+   "titulo": "Copa Panamericana Bajo Techo de Hockey femenino de 2010",
+   "desde": "2027-01-02",
+   "avisos": null
+  },
+  "dato:Q1945561-Des": {
+   "titulo": "Montalbán",
+   "desde": "2027-01-02",
+   "avisos": null
+  },
+  "articulo:Q42901940": {
+   "titulo": "Casa Parroquial",
+   "desde": "2027-01-02",
    "avisos": null
   }
  },
@@ -1315,7 +1363,46 @@
   "articulo:Q42901804": "2027-01-01 Sede Del Ateneo De Valencia: 0 fuentes",
   "articulo:Q42901811": "2027-01-01 Edificio Márquez: 0 fuentes",
   "articulo:Q42901819": "2027-01-01 Hotel Caracas: 1 fuentes",
-  "articulo:Q42901825": "2027-01-01 Sede Del Instituto Policlínico Seijas C. A.: 0 fuentes"
+  "articulo:Q42901825": "2027-01-01 Sede Del Instituto Policlínico Seijas C. A.: 0 fuentes",
+  "articulo:Q42901834": "2027-01-02 Edificio Ipostel: 0 fuentes",
+  "articulo:Q42901839": "2027-01-02 Hotel Continental: ya existe o fue borrado",
+  "articulo:Q42901844": "2027-01-02 Plaza Bolívar De Flor Amarillo: 0 fuentes",
+  "articulo:Q42901852": "2027-01-02 Forum De Valencia: 0 fuentes",
+  "articulo:Q42901858": "2027-01-02 Plaza de toros Monumental de Valencia: 0 fuentes",
+  "articulo:Q42901863": "2027-01-02 Plaza La Glorieta: 0 fuentes",
+  "articulo:Q42901870": "2027-01-02 Sede Del Archivo Central Del Estado Carabobo: 0 fuentes",
+  "articulo:Q42901876": "2027-01-02 Oficinas Del Tranvía De Valencia: 0 fuentes",
+  "articulo:Q42901881": "2027-01-02 Plaza Michelena: 0 fuentes",
+  "articulo:Q42901887": "2027-01-02 Plaza Montes De Oca: 0 fuentes",
+  "articulo:Q42901893": "2027-01-02 La Campechana: 0 fuentes",
+  "articulo:Q42901900": "2027-01-02 Iglesia San Juan María Vianney: 0 fuentes",
+  "articulo:Q42901907": "2027-01-02 Casa Alvarado: 1 fuentes",
+  "articulo:Q42901913": "2027-01-02 Puente Morillo: 0 fuentes",
+  "articulo:Q42901920": "2027-01-02 Iglesia La Purísima: 0 fuentes",
+  "articulo:Q42901927": "2027-01-02 Iglesia Nuestra Señora De La Candelaria: 0 fuentes",
+  "articulo:Q42901934": "2027-01-02 Iglesia Santa Rosa De Lima: 0 fuentes",
+  "articulo:Q42901946": "2027-01-02 Iglesia De Las Siervas: 0 fuentes",
+  "articulo:Q42901952": "2027-01-02 Colegio Don Bosco: 0 fuentes",
+  "articulo:Q42900318": "2027-01-02 Iglesia Nuestra Señora del Carmen: 1 fuentes",
+  "articulo:Q42900248": "2027-01-02 Plaza 20 de Mayo: 0 fuentes",
+  "articulo:Q42900250": "2027-01-02 Sede de la Casa de la Cultura Poeta Pedro Rafael Buznego: 0 fuentes",
+  "articulo:Q42900251": "2027-01-02 Acueducto colonial Tiquire Flores: 0 fuentes",
+  "articulo:Q42900253": "2027-01-02 Pulpería de don Jacinto: 0 fuentes",
+  "articulo:Q42900255": "2027-01-02 Casa Parroquial de El Consejo: 0 fuentes",
+  "articulo:Q42900256": "2027-01-02 Barbería de Pietro: 0 fuentes",
+  "articulo:Q42900258": "2027-01-02 Plaza Miranda de El Consejo: 0 fuentes",
+  "articulo:Q42900259": "2027-01-02 Conjunto de casas de balcón: 0 fuentes",
+  "articulo:Q42900261": "2027-01-02 Puerta de Aragua: 0 fuentes",
+  "articulo:Q42900263": "2027-01-02 Bulevar Sinforiano Álvarez: 0 fuentes",
+  "articulo:Q42900264": "2027-01-02 Pasarela Interpanamericana, puente Los Cachos: 0 fuentes",
+  "articulo:Q42900266": "2027-01-02 Casa de la familia Delgado Ribas: 0 fuentes",
+  "articulo:Q42900272": "2027-01-02 Petroglifos en Santos Michelena: 0 fuentes",
+  "articulo:Q42900273": "2027-01-02 Plaza Bolívar de El Consejo: 0 fuentes",
+  "articulo:Q42900276": "2027-01-02 Pulpería Paracotos: 0 fuentes",
+  "articulo:Q42900278": "2027-01-02 Plaza Bolívar de Las Tejerías: 0 fuentes",
+  "articulo:Q42900281": "2027-01-02 Estación El Consejo: 0 fuentes",
+  "articulo:Q42900282": "2027-01-02 Iglesia Nuestra Señora del Buen Consejo: 0 fuentes",
+  "articulo:Q42900283": "2027-01-02 Plaza Santos Michelena: 0 fuentes"
  },
  "largas": "2026-12-29"
 }
