@@ -1,0 +1,522 @@
+{
+ "tarjetas": {
+  "propia:293961": {
+   "id": "propia:293961",
+   "tipo": "propia",
+   "titulo": "Obelisco de Barquisimeto",
+   "zona": "Lara",
+   "visitas": 225,
+   "editar": "https://es.wikipedia.org/wiki/Obelisco_de_Barquisimeto?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Barquisimeto14.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Barquisimeto14.jpg/960px-Barquisimeto14.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto14.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 1,
+   "mostrada": "2026-12-29"
+  },
+  "foto:7189368": {
+   "id": "foto:7189368",
+   "tipo": "foto",
+   "titulo": "Aeropuerto General Bartolomé Salom",
+   "zona": "Carabobo",
+   "visitas": 32,
+   "editar": "https://es.wikipedia.org/wiki/Aeropuerto_General_Bartolom%C3%A9_Salom?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Venezuelan Navy Agusta AB-212AS AADPR-1.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg/960px-Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Venezuelan_Navy_Agusta_AB-212AS_AADPR-1.jpg",
+     "autor": "André Du-pont",
+     "licencia": "GFDL 1.2",
+     "describe": "Venezuelan Navy Agusta AB-212AS",
+     "via": "categoria",
+     "segura": false
+    }
+   ],
+   "mostrada": "2026-12-29"
+  },
+  "dato:Q3068584-P571": {
+   "id": "dato:Q3068584-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q3068584",
+   "titulo": "San Casimiro de Güiripa",
+   "zona": "Aragua",
+   "visitas": null,
+   "valor": "1783",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q3068584%7CP571%7C%2B1783-00-00T00%3A00%3A00Z%2F9%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q3068584",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/San_Casimiro_de_G%C3%BCiripa",
+   "mostrada": "2026-12-29"
+  },
+  "dato:Q18417000-Des": {
+   "id": "dato:Q18417000-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q18417000",
+   "titulo": "Museo de Arte Contemporáneo Mario Abreu",
+   "zona": "Aragua",
+   "visitas": null,
+   "valor": "museo de arte en Maracay, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q18417000%7CDes%7C%22museo%20de%20arte%20en%20Maracay%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q18417000/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata",
+   "mostrada": "2026-12-29"
+  },
+  "traduccion:Q1604667": {
+   "id": "traduccion:Q1604667",
+   "tipo": "traduccion",
+   "q": "Q1604667",
+   "titulo": "Helímenas de Jesús Rojo Paredes",
+   "zona": "Desde el portugués",
+   "visitas": null,
+   "original": "Helímenas de Jesús Rojo Paredes",
+   "palabras": 341,
+   "refs": 3,
+   "idiomas": 5,
+   "fotos": [],
+   "ver": "https://pt.wikipedia.org/wiki/Hel%C3%ADmenas_de_Jes%C3%BAs_Rojo_Paredes",
+   "editar": "https://es.wikipedia.org/wiki/Special:ContentTranslation?page=Hel%C3%ADmenas+de+Jes%C3%BAs+Rojo+Paredes&from=pt&to=es&targettitle=Hel%C3%ADmenas+de+Jes%C3%BAs+Rojo+Paredes",
+   "mostrada": "2026-12-29"
+  },
+  "lugar:02ee79ff795b": {
+   "id": "lugar:02ee79ff795b",
+   "tipo": "lugar",
+   "titulo": "Digitaliza Naguanagua 2026",
+   "zona": "Carabobo",
+   "visitas": null,
+   "editar": "https://commons.wikimedia.org/w/index.php?action=edit&title=File%3ADigitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
+   "mapa": null,
+   "fotos": [
+    {
+     "archivo": "Digitaliza Naguanagua 2026 IMG 20260729 112148.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg/960px-Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Naguanagua_2026_IMG_20260729_112148.jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Digitaliza Naguanagua 2026",
+     "via": "propia",
+     "segura": true
+    }
+   ],
+   "mostrada": "2026-12-29"
+  },
+  "propia:375064": {
+   "id": "propia:375064",
+   "tipo": "propia",
+   "titulo": "Teatro Municipal de Valencia (Venezuela)",
+   "zona": "Carabobo",
+   "visitas": 107,
+   "editar": "https://es.wikipedia.org/wiki/Teatro_Municipal_de_Valencia_(Venezuela)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "DigitalizaTuCiudadValencia (53011430931).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/DigitalizaTuCiudadValencia_%2853011430931%29.jpg/960px-DigitalizaTuCiudadValencia_%2853011430931%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaTuCiudadValencia_(53011430931).jpg",
+     "autor": "Centro Latinoamericano de Investigaciones Sobre Interne",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "mayo 2023",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "DigitalizaTuCiudadValencia (53011921383).jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/DigitalizaTuCiudadValencia_%2853011921383%29.jpg/960px-DigitalizaTuCiudadValencia_%2853011921383%29.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaTuCiudadValencia_(53011921383).jpg",
+     "autor": "Centro Latinoamericano de Investigaciones Sobre Interne",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "mayo 2023",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "DigitalizaValenciaCLISI 55.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/DigitalizaValenciaCLISI_55.jpg/960px-DigitalizaValenciaCLISI_55.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_55.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Facultad de Derecho",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 18,
+   "mostrada": "2026-12-30"
+  },
+  "cita:38464": {
+   "id": "cita:38464",
+   "tipo": "cita",
+   "titulo": "Valencia (Venezuela)",
+   "zona": "Carabobo",
+   "visitas": 2837,
+   "editar": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)?veaction=edit&section=4",
+   "ver": "https://es.wikipedia.org/wiki/Valencia_(Venezuela)#:~:text=Uno%20de%20dichos%20ataques%20sufridos,mano%20de%20piratas%20franceses",
+   "regla": 2,
+   "frase": "Uno de dichos ataques sufridos en Borburata ocurrió el 17 de abril de 1555, de la mano de piratas franceses",
+   "seccion": "Fundación",
+   "n_seccion": 4,
+   "con_ref": false,
+   "total": 2,
+   "fuentes": [],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Borburata%22+%22Valencia%22+%2217+de+abril+de+1555%22+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=Borburata+Valencia+1555+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Borburata%22+%22Valencia%22+1555+Venezuela"
+    }
+   ],
+   "mostrada": "2026-12-30"
+  },
+  "dato:Q1996660-Des": {
+   "id": "dato:Q1996660-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q1996660",
+   "titulo": "Región natural Lago de Maracaibo",
+   "zona": "Mérida",
+   "visitas": null,
+   "valor": "cuenca hidrográfica en el estado Mérida, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q1996660%7CDes%7C%22cuenca%20hidrogr%C3%A1fica%20en%20el%20estado%20M%C3%A9rida%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q1996660/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata",
+   "mostrada": "2026-12-30"
+  },
+  "dato:Q979808-P571": {
+   "id": "dato:Q979808-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q979808",
+   "titulo": "Cagua",
+   "zona": "Aragua",
+   "visitas": null,
+   "valor": "20 de enero de 1620",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q979808%7CP571%7C%2B1620-01-20T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q979808",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Cagua",
+   "mostrada": "2026-12-30"
+  },
+  "propia:5989900": {
+   "id": "propia:5989900",
+   "tipo": "propia",
+   "titulo": "Catedral basílica de Nuestra Señora del Socorro (Valencia)",
+   "zona": "Carabobo",
+   "visitas": 83,
+   "editar": "https://es.wikipedia.org/wiki/Catedral_bas%C3%ADlica_de_Nuestra_Se%C3%B1ora_del_Socorro_(Valencia)?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "DigitalizaValenciaCLISI 16.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/DigitalizaValenciaCLISI_16.jpg/960px-DigitalizaValenciaCLISI_16.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_16.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "DigitalizaValenciaCLISI 17.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/DigitalizaValenciaCLISI_17.jpg/960px-DigitalizaValenciaCLISI_17.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_17.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "DigitalizaValenciaCLISI 18.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/DigitalizaValenciaCLISI_18.jpg/960px-DigitalizaValenciaCLISI_18.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:DigitalizaValenciaCLISI_18.jpg",
+     "autor": "Jluismendoza",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Evento CLISI 2023 Boulevard José Gregorio Hernández",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 4,
+   "mostrada": "2026-12-31"
+  },
+  "foto:5434196": {
+   "id": "foto:5434196",
+   "tipo": "foto",
+   "titulo": "Pico El Toro",
+   "zona": "Mérida",
+   "visitas": 32,
+   "editar": "https://es.wikipedia.org/wiki/Pico_El_Toro?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "El Toro nevado.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/El_Toro_nevado.JPG/960px-El_Toro_nevado.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:El_Toro_nevado.JPG",
+     "autor": "Ymmer Vanegas",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Merideños. Pico “El Toro” después de una nevada y visto desde el sector “El Parque” en la ciudad de Mérida. Esta cumbre está ubicada en el “Parque Nacional Sierra Nevada” y es una de las cinco águilas",
+     "via": "wikidata",
+     "segura": true
+    },
+    {
+     "archivo": "Cordillerana.JPG",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Cordillerana.JPG/960px-Cordillerana.JPG",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Cordillerana.JPG",
+     "autor": "Nancy Pestana González",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Amanecer desde mi ventana, con parte del pico El Toro y la bella cordillera merideña.",
+     "via": "categoria",
+     "segura": false
+    },
+    {
+     "archivo": "Pico El Toro.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Pico_El_Toro.jpg/960px-Pico_El_Toro.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Pico_El_Toro.jpg",
+     "autor": "Samael Marco",
+     "licencia": "CC BY-SA 3.0",
+     "describe": "Vista de el pico El Toro desde la ciudad de Mérida",
+     "via": "categoria",
+     "segura": false
+    }
+   ],
+   "mostrada": "2026-12-31"
+  },
+  "dato:Q13369298-P18": {
+   "id": "dato:Q13369298-P18",
+   "tipo": "dato",
+   "clase": "imagen",
+   "q": "Q13369298",
+   "titulo": "Isanthrene echemon",
+   "zona": "Especie",
+   "visitas": null,
+   "valor": "Digitaliza Tu Ciudad Barquisimeto 2025-11.jpg",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=",
+   "editar": "https://www.wikidata.org/wiki/Q13369298",
+   "fotos": [
+    {
+     "archivo": "Digitaliza Tu Ciudad Barquisimeto 2025-11.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg/960px-Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Digitaliza_Tu_Ciudad_Barquisimeto_2025-11.jpg",
+     "autor": "Lacamaradefran",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Isanthrene echemon",
+     "via": "propia",
+     "segura": true,
+     "rapido": "https://quickstatements.toolforge.org/#/v1=Q13369298%7CP18%7C%22Digitaliza%20Tu%20Ciudad%20Barquisimeto%202025-11.jpg%22"
+    }
+   ],
+   "fuente": "Foto de Digitaliza Tu Ciudad",
+   "mostrada": "2026-12-31"
+  },
+  "dato:Q814976-P571": {
+   "id": "dato:Q814976-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q814976",
+   "titulo": "Bejuma",
+   "zona": "Carabobo",
+   "visitas": null,
+   "valor": "13 de noviembre de 1843",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q814976%7CP571%7C%2B1843-11-13T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q814976",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/Bejuma",
+   "mostrada": "2026-12-31"
+  },
+  "propia:5899360": {
+   "id": "propia:5899360",
+   "tipo": "propia",
+   "titulo": "Cuatro de Barquisimeto",
+   "zona": "Lara",
+   "visitas": 29,
+   "editar": "https://es.wikipedia.org/wiki/Cuatro_de_Barquisimeto?veaction=edit",
+   "fotos": [
+    {
+     "archivo": "Barquisimeto05.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Barquisimeto05.jpg/960px-Barquisimeto05.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto05.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Barquisimeto08.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Barquisimeto08.jpg/960px-Barquisimeto08.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto08.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": false
+    },
+    {
+     "archivo": "Barquisimeto11.jpg",
+     "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Barquisimeto11.jpg/960px-Barquisimeto11.jpg",
+     "pagina": "https://commons.wikimedia.org/wiki/File:Barquisimeto11.jpg",
+     "autor": "Carlifernandezt",
+     "licencia": "CC BY-SA 4.0",
+     "describe": "Barquisimeto",
+     "via": "propia",
+     "segura": false
+    }
+   ],
+   "tiene": 1,
+   "hay": 11,
+   "mostrada": "2027-01-01"
+  },
+  "cita:134274": {
+   "id": "cita:134274",
+   "tipo": "cita",
+   "titulo": "Mérida (Venezuela)",
+   "zona": "Mérida",
+   "visitas": 2322,
+   "editar": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)?veaction=edit&section=3",
+   "ver": "https://es.wikipedia.org/wiki/M%C3%A9rida_(Venezuela)#:~:text=Sin%20embargo%2C%20los%20alrededores%20de,Sierra%20de%20La%20Culata.",
+   "regla": 2,
+   "frase": "Sin embargo, los alrededores de Mérida son accidentados, destacando los valles formados por los ríos Chama y Albarregas, y las cordilleras de la Sierra Nevada y la Sierra de La Culata.",
+   "seccion": "Geografía",
+   "n_seccion": 3,
+   "con_ref": false,
+   "total": 12,
+   "fuentes": [
+    {
+     "titulo": "Briofitos del Sistema de Turberas Altoandinas de Mifafí, Parque Nacional Sierra de la Culata, Venezuela",
+     "url": "https://doi.org/10.7872/cryb.v34.iss1.2013.77",
+     "anio": 2013,
+     "medio": "Cryptogamie, Bryologie"
+    },
+    {
+     "titulo": "Afectación del páramo desértico por la actividad turística en el Parque Nacional Sierra de la Culata, Mérida-Venezuela",
+     "url": "https://doi.org/10.65966/ag.n57.26",
+     "anio": 2024,
+     "medio": "Análisis Geográficos"
+    },
+    {
+     "titulo": "Conflits et gestion de la ressource en eau d'irrigation dans le Parc national de la Sierra Nevada (Venezuela)",
+     "url": "https://doi.org/10.3406/edyte.2010.1110",
+     "anio": 2010,
+     "medio": "Collection EDYTEM. Cahiers de géographie"
+    }
+   ],
+   "busquedas": [
+    {
+     "sitio": "Web",
+     "url": "https://www.google.com/search?q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
+    },
+    {
+     "sitio": "Libros",
+     "url": "https://www.google.com/search?tbm=bks&q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
+    },
+    {
+     "sitio": "Académico",
+     "url": "https://scholar.google.com/scholar?q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
+    },
+    {
+     "sitio": "SciELO",
+     "url": "https://search.scielo.org/?q=Sierra+Nevada+y+la+Sierra+de+La+Culata+Chama+y+Albarregas+Venezuela"
+    },
+    {
+     "sitio": "Prensa",
+     "url": "https://news.google.com/search?hl=es-419&q=%22Sierra+Nevada+y+la+Sierra+de+La+Culata%22+%22Chama+y+Albarregas%22+Venezuela"
+    }
+   ],
+   "mostrada": "2027-01-01"
+  },
+  "dato:Q3206321-P571": {
+   "id": "dato:Q3206321-P571",
+   "tipo": "dato",
+   "clase": "fecha",
+   "q": "Q3206321",
+   "titulo": "La Azulita",
+   "zona": "Mérida",
+   "visitas": null,
+   "valor": "22 de febrero de 1866",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q3206321%7CP571%7C%2B1866-02-22T00%3A00%3A00Z%2F11%7CS143%7CQ8449",
+   "editar": "https://www.wikidata.org/wiki/Q3206321",
+   "fotos": [],
+   "fuente": "Artículo de Wikipedia en español",
+   "ver": "https://es.wikipedia.org/wiki/La_Azulita",
+   "mostrada": "2027-01-01"
+  },
+  "dato:Q3895420-Des": {
+   "id": "dato:Q3895420-Des",
+   "tipo": "dato",
+   "clase": "descripcion",
+   "q": "Q3895420",
+   "titulo": "Parque metropolitano Albarregas",
+   "zona": "Mérida",
+   "visitas": null,
+   "valor": "parque en Mérida, Venezuela",
+   "rapido": "https://quickstatements.toolforge.org/#/v1=Q3895420%7CDes%7C%22parque%20en%20M%C3%A9rida%2C%20Venezuela%22",
+   "editar": "https://www.wikidata.org/wiki/Special:SetLabelDescriptionAliases/Q3895420/es",
+   "fotos": [],
+   "fuente": "El tipo y el lugar que ya figuran en Wikidata",
+   "mostrada": "2027-01-01"
+  },
+  "articulo:Q42901711": {
+   "id": "articulo:Q42901711",
+   "tipo": "articulo",
+   "q": "Q42901711",
+   "titulo": "Casa Parroquial",
+   "zona": "Carabobo",
+   "visitas": null,
+   "fuentes": [
+    {
+     "titulo": "La llamada casa parroquial de Quinto de Ebro (Zaragoza)",
+     "url": "https://doi.org/10.26754/ojs_artigrama/artigrama.1997128042",
+     "anio": 1997,
+     "medio": "Artigrama"
+    },
+    {
+     "titulo": "Technology, Use and Reuse of Gold during the Middle Period: The Case of Casa Parroquial, Atacama Desert, Chile",
+     "url": "https://doi.org/10.1017/s0959774321000123",
+     "anio": 2021,
+     "medio": "Cambridge Archaeological Journal"
+    },
+    {
+     "titulo": "Cementerio “Casa parroquial”; Un rescate afortunado; San Pedro de Atacama, Chile",
+     "url": "https://doi.org/10.4000/books.ifea.5866",
+     "anio": 2007,
+     "medio": "Metalurgia en la América Antigua"
+    }
+   ],
+   "secciones": [],
+   "fotos": [],
+   "ver": "https://www.wikidata.org/wiki/Q42901711",
+   "editar": "https://es.wikipedia.org/w/index.php?action=edit&title=Usuario%3AJluismendoza/Casa%20Parroquial",
+   "mostrada": "2027-01-01"
+  }
+ }
+}

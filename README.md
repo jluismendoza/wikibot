@@ -24,6 +24,7 @@ En **Settings › Secrets and variables › Actions**, crear `TELEGRAM_TOKEN` (c
 - **Traducción corta:** temas solo de Venezuela que existen en otro idioma y no en español, de 120 a 600 palabras, con tres referencias de sitios distintos y sin borrados previos.
 - **Artículo que falta:** tres publicaciones o más con el tema en el título, de dos medios como mínimo, y sin borrados previos. Da fuentes y secciones habituales; nunca redacta.
 - **Frecuencia:** el `plan` de `config.json` reparte lo diario, lo semanal y lo mensual.
+- **Acumuladas:** lo que no se atiende un día queda en el panel, en «Pendientes de otros días», hasta que se haga o se descarte (un año como máximo, `dias_acumulada`). Cada día salen tarjetas nuevas.
 - **Comprobación:** al día siguiente mira en el historial público si el aporte quedó.
 
 Omite las biografías de personas vivas, la política venezolana reciente (`omitir_temas`) y lo indicado en `excluir_titulos`.
@@ -37,7 +38,7 @@ Todo lo variable está en `config.json`: usuario, país, zonas, categorías, can
 - En `HOY.md` no se puede descartar: cada día avanza en la cola.
 - En el panel web, «Ya lo hice», «Descartar» y «Después» se guardan en el navegador, no en el repositorio: si se cambia de teléfono, se pierden.
 - Al descartar se pide el motivo. Por ahora solo se cuenta: todavía no cambia lo que el bot sugiere.
-- Una tarjeta pasa 21 días en cola y descansa 90 (`dias_en_cola_de` lo cambia por tipo).
+- Las tarjetas acumuladas conservan los datos del día en que salieron: pueden estar resueltas por otra persona.
 - El censo de fotos propias y las métricas de uso se calculan los lunes.
 
 Pruebas: `python -m unittest discover pruebas`

@@ -7,7 +7,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote, unquote, urlencode
 
-VERSION = "0.4.0-beta"
+VERSION = "0.5.0-beta"
 RAIZ = Path(__file__).resolve().parent
 DATOS = RAIZ / "docs" / "data"
 CARACAS = timezone(timedelta(hours=-4))
@@ -386,20 +386,28 @@ def busquedas(cfg, titulo, frase):
 
 # ---------- cola de tarjetas ----------
 def disponible(estado, cfg, ident, hoy):
-    """Una tarjeta esta en cola unos dias y luego descansa."""
+    """Una tarjeta espera en la cola hasta que se muestra. Mostrada, pasa a las acumuladas y no sale de la cola otra vez."""
     o = estado["ofrecidas"].get(ident)
     if not o:
         return True
     if o.get("hecha"):
         return False
-    edad = (hoy - datetime.fromisoformat(o["desde"]).date()).days
-    dura = cfg.get("dias_en_cola_de", {}).get(ident.split(":")[0], cfg["dias_en_cola"])
-    if edad < dura:
+    if not o.get("mostrada"):
         return True
-    if edad < dura + cfg["dias_de_descanso"]:
+    if (hoy - datetime.fromisoformat(o["mostrada"]).date()).days < cfg["dias_acumulada"]:
         return False
     del estado["ofrecidas"][ident]
     return True
+
+
+def sumar(acum, estado, cartas, fecha):
+    """Guarda las tarjetas mostradas un dia, tal como estaban: esperan hasta que la persona las resuelva."""
+    for c in cartas:
+        anotar(estado, c["id"], c["titulo"], fecha)
+        o = estado["ofrecidas"][c["id"]]
+        if not o.get("hecha"):
+            o.setdefault("mostrada", fecha.isoformat())
+            acum.setdefault(c["id"], {**c, "mostrada": o["mostrada"]})
 
 
 def anotar(estado, ident, titulo, hoy, avisos_cita=None):
@@ -579,23 +587,31 @@ def plan(cfg, hoy):
     return {prim: d[prim], turno: d.get(turno, 0) + 1, **{k: d[k] for k in resto}}
 
 
-def tomar(cola, tipo, n, vuelta):
-    cs = [c for c in cola if c["tipo"] == tipo]
-    ini = vuelta * n % len(cs) if cs else 0
-    return (cs[ini:] + cs[:ini])[:n]
+def elegir(cola, acum, tipos, desde):
+    """Las del periodo que ya se mostraron siguen; las que falten salen de la cola, que va por orden de interes."""
+    out = []
+    for t, n in tipos.items():
+        ya = [c for c in acum.values() if c["tipo"] == t and c["mostrada"] >= desde.isoformat()]
+        out += (ya + [c for c in cola if c["tipo"] == t and c["id"] not in acum])[:n]
+    return out
 
 
-def las_de_hoy(cfg, cola, hoy):
-    """Cada dia avanza en la cola para no repetir."""
-    alt = cfg["plan"]["alternas"]
-    return [c for tipo, n in plan(cfg, hoy).items() for c in tomar(cola, tipo, n, hoy.toordinal() // (len(alt) if tipo in alt else 1))]
+def las_de_hoy(cfg, cola, acum, hoy):
+    """Las del dia. Si se agota un tipo, citas y fotos completan el cupo."""
+    p = plan(cfg, hoy)
+    dia = elegir(cola, acum, p, hoy)
+    for t in cfg["plan"]["alternas"]:
+        falta = sum(p.values()) - len(dia)
+        if falta > 0:
+            dia += [c for c in elegir(cola, acum, {t: falta + sum(d["tipo"] == t for d in dia)}, hoy) if c not in dia][:falta]
+    orden = [*p, *cfg["plan"]["alternas"]]
+    return sorted(dia, key=lambda c: orden.index(c["tipo"]))
 
 
-def las_largas(cfg, cola, hoy):
+def las_largas(cfg, cola, acum, hoy):
     """Las de la semana y la del mes: no cambian hasta que termina el periodo."""
-    lunes = (hoy.toordinal() - 1) // 7
-    return ([c for t, n in cfg["plan"]["semanal"].items() for c in tomar(cola, t, n, lunes)],
-            [c for t, n in cfg["plan"]["mensual"].items() for c in tomar(cola, t, n, hoy.year * 12 + hoy.month)])
+    return (elegir(cola, acum, cfg["plan"]["semanal"], hoy - timedelta(days=hoy.weekday())),
+            elegir(cola, acum, cfg["plan"]["mensual"], hoy.replace(day=1)))
 
 
 def pagina_del_dia(cfg, dia, met, avisos, hoy, semana=(), mes=()):
@@ -700,7 +716,14 @@ def correr(red, cfg, ahora=None):
     hoy, avisos = ahora.date(), []
     estado = leer("estado.json", {"inicio": hoy.isoformat(), "ofrecidas": {}, "sin_foto": {}})
     met = leer("metricas.json", {"semanas": []})
-    previas = leer("tarjetas.json", {}).get("tarjetas", [])
+    ayer = leer("tarjetas.json", {})
+    previas = ayer.get("tarjetas", [])
+    acum = leer("acumuladas.json", {"tarjetas": {}})["tarjetas"]
+    for c in acum.values():
+        sumar(acum, estado, [c], datetime.fromisoformat(c["mostrada"]).date())
+    if ayer:  # lo mostrado en la corrida anterior, por si no quedo guardado
+        vistas = {*ayer.get("hoy", []), *ayer.get("semana", []), *ayer.get("mes", [])}
+        sumar(acum, estado, [c for c in previas if c["id"] in vistas], datetime.fromisoformat(ayer["generado"]).date())
 
     def intenta(nombre, f, si_falla):
         t0 = time.time()
@@ -730,7 +753,7 @@ def correr(red, cfg, ahora=None):
     zon = intenta("Zonas", lambda: zonas(red, cfg, avisos), {})
     lug = intenta("Lista de artículos", lambda: lugares(red, cfg, zon, avisos), {}) if zon else {}
     vigentes = lambda tipo: [c for c in previas if c["tipo"] == tipo
-                             and not estado["ofrecidas"].get(c["id"], {}).get("hecha")]
+                             and disponible(estado, cfg, c["id"], hoy)]
     # si algo falla se conserva la cola de ayer, nunca se vacia el panel
     pgs = intenta("Datos de los artículos", lambda: fichas(red, cfg, lug), None) if lug else None
     mias, sin = (intenta("Fotos propias", lambda: pr.cola_propias(red, cfg, estado, previas, lug, pgs, propias, hoy), None)
@@ -738,7 +761,7 @@ def correr(red, cfg, ahora=None):
     lugs = intenta("Lugares por identificar", lambda: pr.cola_lugares(red, cfg, estado, previas, propias, sin, hoy), None) if sin else None
     mias = vigentes("propia") if mias is None else mias
     lugs = (vigentes("lugar") if sin is None else []) if lugs is None else lugs
-    salvo = {c["titulo"] for c in mias}
+    salvo = {c["titulo"] for c in [*mias, *acum.values()] if c["tipo"] == "propia"}
     fotos = intenta("Fotos", lambda: cola_fotos(red, cfg, estado, previas, lug, pgs, salvo, hoy, avisos), None) if pgs else None
     citas = intenta("Citas", lambda: cola_citas(red, cfg, estado, previas, lug, hoy), None) if lug else None
     fotos = vigentes("foto") if fotos is None else fotos
@@ -760,16 +783,23 @@ def correr(red, cfg, ahora=None):
     met["meta"] = cfg["meta_ediciones"]
 
     cola = mias + fotos + citas + dats + trad + lugs + arts
-    semana, mes = las_largas(cfg, cola, hoy)
-    dia = las_de_hoy(cfg, cola, hoy)
+    acum = {i: c for i, c in acum.items() if "mostrada" in estado["ofrecidas"].get(i, {}) and not estado["ofrecidas"][i].get("hecha")}
+    semana, mes = las_largas(cfg, cola, acum, hoy)
+    dia = las_de_hoy(cfg, cola, acum, hoy)
+    muestra = [*dia, *semana, *mes]
+    sumar(acum, estado, muestra, hoy)
+    por_dia = {t: sum(c["tipo"] == t for c in dia) for t in dict.fromkeys(c["tipo"] for c in dia)}
+    en_pantalla = {c["id"] for c in muestra}
+    cola = muestra + [c for c in cola if c["id"] not in en_pantalla]
     guardar("estado.json", estado)
     guardar("metricas.json", met)
     guardar("tarjetas.json", {
         "generado": ahora.isoformat(timespec="minutes"), "version": VERSION, "nombre": cfg["nombre"],
         "repositorio": cfg.get("repositorio", ""),
-        "usuario": cfg["usuario"], "por_dia": plan(cfg, hoy), "semanal": cfg["plan"]["semanal"], "mensual": cfg["plan"]["mensual"],
+        "usuario": cfg["usuario"], "por_dia": por_dia, "semanal": cfg["plan"]["semanal"], "mensual": cfg["plan"]["mensual"],
         "semana": [c["id"] for c in semana], "mes": [c["id"] for c in mes], "avisos": avisos,
         "hechas": [i for i, o in estado["ofrecidas"].items() if o.get("hecha")], "hoy": [c["id"] for c in dia], "tarjetas": cola})
+    guardar("acumuladas.json", {"tarjetas": dict(sorted(acum.items(), key=lambda x: x[1]["mostrada"]))})
     (DATOS / "HOY.md").write_text(pagina_del_dia(cfg, dia, met, avisos, hoy, semana, mes), "utf-8")
     print(f"{cfg['nombre']} {VERSION}: {len(mias)} con foto propia, {len(fotos)} sin foto, {len(citas)} de cita, {len(lugs)} por identificar, "
           f"{len(dats)} de datos, {len(trad)} de traducción, {len(arts)} de artículo")

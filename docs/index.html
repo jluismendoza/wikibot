@@ -66,6 +66,9 @@ ol.guia>li::before{content:counter(g);position:absolute;left:0;top:0;width:26px;
 ol.guia>li>p{margin:0 0 8px}
 ol.guia ul{margin-top:6px}
 .boton.claro{background:#fff;color:var(--mar);border-color:var(--raya)}
+details.otro{border:1px solid var(--raya);border-radius:14px;margin:0 0 10px;padding:0 14px}
+details.otro>summary{padding:13px 0;font-weight:600;color:var(--mar);cursor:pointer}
+details.otro>summary span{font-weight:400;color:var(--gris)}
 footer{font-size:13px;color:var(--gris);padding-top:26px;padding-bottom:90px}
 </style>
 </head>
@@ -76,6 +79,7 @@ footer{font-size:13px;color:var(--gris);padding-top:26px;padding-bottom:90px}
   <section class="dia" aria-live="polite"><strong id="cuenta">Cargando…</strong><div class="pasos" id="pasos"></div></section>
   <section id="tarjetas"></section>
   <section id="largas"></section>
+  <section id="atrasadas"></section>
   <section id="metricas"></section>
 </main>
 <footer><span id="codigo" hidden><a>Ver el código fuente</a>. </span>Desarrollado por el <a href="https://clisi.org">Centro Latinoamericano de Investigaciones sobre Internet (CLISI)</a>. Código abierto con licencia AGPL v3 y atribución obligatoria. No está afiliado a la Fundación Wikimedia. Cada foto conserva su autor y su licencia en Wikimedia Commons.</footer>
@@ -93,7 +97,7 @@ const CLAVE=DEMO?"baquiano-ejemplo":"baquiano";
 let mem={descartadas:{},despues:{},vistas:{},hechas:{},motivos:{},largas:{},dia:{}};
 try{Object.assign(mem,JSON.parse(localStorage.getItem(CLAVE)||"{}"))}catch{}
 const guarda=()=>{try{localStorage.setItem(CLAVE,JSON.stringify(mem))}catch{}};
-let D,M;const sinVer=new Set();
+let D,M,A={};const sinVer=new Set(),abiertos=new Set();
 const tipoDe=i=>i.split(":")[0];
 const diaria=c=>c.tipo in D.por_dia||!(c.tipo in (D.semanal||{})||c.tipo in (D.mensual||{}));
 // Periodo en curso: el lunes de esta semana o el mes
@@ -121,7 +125,7 @@ function elegirDia(){
   for(const [i,t] of Object.entries(mem.hechas)){
     if(t>=Date.parse(D.generado))continue;
     delete mem.hechas[i];
-    if(!hechas.has(i)&&porId[i]){sinVer.add(i);delete mem.largas[tipoDe(i)]}
+    if(!hechas.has(i)&&(porId[i]||A[i])){sinVer.add(i);if(porId[i])delete mem.largas[tipoDe(i)]}
     mem.dia.hechas=mem.dia.hechas.filter(x=>x!==i||hechas.has(i));
   }
   const libre=c=>c&&!mem.hechas[c.id]&&!mem.dia.hechas.includes(c.id)&&!mem.descartadas[c.id]&&!((mem.despues[c.id]||"")>h);
@@ -129,13 +133,31 @@ function elegirDia(){
   mem.dia.ids=mem.dia.ids.filter((i,k)=>mem.dia.ids.slice(0,k).filter(x=>tipoDe(x)===tipoDe(i)).length<D.por_dia[tipoDe(i)]);
   for(const [tipo,n] of Object.entries(D.por_dia)){
     let hay=[...mem.dia.ids,...mem.dia.hechas].filter(i=>i.startsWith(tipo+":")).length;
-    for(const c of [...[...sinVer].map(i=>porId[i]),...(D.hoy||[]).map(i=>porId[i]).filter(Boolean),...D.tarjetas]){ if(hay>=n)break;
+    for(const c of [...[...sinVer].map(i=>porId[i]).filter(Boolean),...(D.hoy||[]).map(i=>porId[i]).filter(Boolean),...D.tarjetas]){ if(hay>=n)break;
       if(c.tipo===tipo&&libre(c)&&!hechas.has(c.id)&&!mem.dia.ids.includes(c.id)){mem.dia.ids.push(c.id);hay++}}
   }
   mem.dia.ids.forEach(i=>mem.vistas[i]=1);
   const orden=Object.keys(D.por_dia);mem.dia.ids.sort((a,b)=>orden.indexOf(a.split(":")[0])-orden.indexOf(b.split(":")[0]));
   guarda();
   return mem.dia.ids.map(i=>porId[i]);
+}
+// Las de otros dias que siguen sin resolver, agrupadas por el dia en que salieron
+function atrasadas(){
+  const h=hoy(),hechas=new Set(D.hechas),ya=new Set([...document.querySelectorAll("#tarjetas article,#largas article")].map(a=>a.id)),dias={};
+  for(const c of Object.values(A)){
+    if(c.mostrada>=h||ya.has(c.id)||hechas.has(c.id)||mem.hechas[c.id]||mem.descartadas[c.id]||(mem.despues[c.id]||"")>h)continue;
+    (dias[c.mostrada]=dias[c.mostrada]||[]).push(c);
+  }
+  const fechas=Object.keys(dias).sort().reverse(),n=fechas.reduce((t,f)=>t+dias[f].length,0);
+  if(!n)return [];
+  return [el("h2",{},"Pendientes de otros días: "+n),el("p",{class:"menor"},"Toca un día para abrirlo. Los datos son los del día en que salió la tarjeta: comprueba que nadie lo haya resuelto."),
+    ...fechas.map(f=>{
+      const d=el("details",{class:"otro",id:"dia-"+f}),t=new Date(f+"T12:00:00Z").toLocaleDateString("es-VE",{weekday:"long",day:"numeric",month:"long",timeZone:"UTC"});
+      d.append(el("summary",{},t.charAt(0).toUpperCase()+t.slice(1)+" ",el("span",{},"· "+dias[f].length)));
+      const llena=()=>{if(d.childElementCount<2)d.append(...dias[f].map(tarjeta))};
+      if(abiertos.has(f)){d.open=true;llena()}
+      d.addEventListener("toggle",()=>{if(d.open){abiertos.add(f);llena()}else abiertos.delete(f)});
+      return d})];
 }
 let reloj;
 // Por qué se descarta. Solo «mal» es un error del bot; «resuelta» no cuenta como descarte
@@ -148,7 +170,7 @@ function pregunta(c,caja){
 }
 function quita(c,accion,motivo){
   const antes=JSON.stringify(mem);
-  if(accion==="descartar"){mem.descartadas[c.id]=hoy();mem.motivos[c.id]={m:motivo,tipo:c.tipo,zona:c.zona||"",titulo:c.titulo,fecha:hoy(),detalle:c.frase||(c.clase?c.clase+" ":"")+(c.valor||c.original||"")||(c.fotos&&c.fotos[0]?c.fotos[0].archivo:"")}} else if(accion==="hecha"){mem.hechas[c.id]=Date.now();if(diaria(c))mem.dia.hechas.push(c.id);else mem.largas[c.tipo]=periodo(c.tipo);sinVer.delete(c.id)} else mem.despues[c.id]=masDias(1);
+  if(accion==="descartar"){mem.descartadas[c.id]=hoy();mem.motivos[c.id]={m:motivo,tipo:c.tipo,zona:c.zona||"",titulo:c.titulo,fecha:hoy(),detalle:c.frase||(c.clase?c.clase+" ":"")+(c.valor||c.original||"")||(c.fotos&&c.fotos[0]?c.fotos[0].archivo:"")}} else if(accion==="hecha"){mem.hechas[c.id]=Date.now();if(c.mostrada&&!D.tarjetas.some(x=>x.id===c.id)){}else if(diaria(c))mem.dia.hechas.push(c.id);else mem.largas[c.tipo]=periodo(c.tipo);sinVer.delete(c.id)} else mem.despues[c.id]=masDias(1);
   mem.dia.abiertas=mem.dia.abiertas.filter(i=>i!==c.id);
   guarda();pinta();
   const d=$("#deshacer");d.hidden=false;
@@ -243,6 +265,7 @@ function pinta(){
   $("#tarjetas").replaceChildren(...cs.map(tarjeta));
   const sem=elegirLargas(D.semanal,D.semana),mes=elegirLargas(D.mensual,D.mes);guarda();
   $("#largas").replaceChildren(...(sem.length?[el("h2",{},"Para esta semana"),...sem.map(tarjeta)]:[]),...(mes.length?[el("h2",{},"Para este mes"),...mes.map(tarjeta)]:[]));
+  $("#atrasadas").replaceChildren(...atrasadas());
   metricas();
 }
 function metricas(){
@@ -270,8 +293,8 @@ const lee=async f=>{const r=await fetch(`data/${f}?${Date.now()}`);if(!r.ok)thro
 (async()=>{
   const av=$("#avisos");
   try{
-    if(DEMO){const e=await lee("ejemplo.json");D=e.tarjetas;M=e.metricas;av.append(el("p",{class:"nota"},"Datos de ejemplo: ningún lugar, foto ni cifra de esta pantalla es real."))}
-    else [D,M]=await Promise.all([lee("tarjetas.json"),lee("metricas.json")]);
+    if(DEMO){const e=await lee("ejemplo.json");D=e.tarjetas;M=e.metricas;A=(e.acumuladas||{}).tarjetas||{};av.append(el("p",{class:"nota"},"Datos de ejemplo: ningún lugar, foto ni cifra de esta pantalla es real."))}
+    else{[D,M]=await Promise.all([lee("tarjetas.json"),lee("metricas.json")]);try{A=(await lee("acumuladas.json")).tarjetas||{}}catch{}}
   }catch{$("#cuenta").textContent="Todavía no hay datos";av.append(el("p",{class:"nota"},"Aparecerán cuando termine la primera corrida en GitHub Actions."));return}
   $("#nombre").textContent=D.nombre;
   if(D.repositorio){$("#codigo").hidden=false;$("#codigo a").href=web(D.repositorio)}
@@ -282,9 +305,10 @@ const lee=async f=>{const r=await fetch(`data/${f}?${Date.now()}`);if(!r.ok)thro
   // Los enlaces del aviso de Telegram traen la tarjeta en la dirección: panel#cita:123
   const ir=()=>{
     const i=decodeURIComponent(location.hash.slice(1)); if(!i)return;
-    const a=document.getElementById(i);
+    let a=document.getElementById(i);
+    if(!a&&A[i]&&document.getElementById("dia-"+A[i].mostrada)){abiertos.add(A[i].mostrada);pinta();a=document.getElementById(i)}
     if(a){a.classList.add("elegida");a.scrollIntoView({block:"start"})}
-    else if(/^(propia|foto|cita|lugar|dato|traduccion|articulo):/.test(i))av.append(el("p",{class:"nota"},"Esa tarjeta ya no está en la lista: la resolviste, la descartaste o es de otro día."));
+    else if(/^(propia|foto|cita|lugar|dato|traduccion|articulo):/.test(i))av.append(el("p",{class:"nota"},"Esa tarjeta ya no está en la lista: la resolviste o la descartaste."));
   };
   pinta();ir();addEventListener("hashchange",ir);
 })();
