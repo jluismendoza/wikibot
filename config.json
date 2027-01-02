@@ -50,8 +50,7 @@
     "traduccion": 6,
     "articulo": 3
   },
-  "dias_en_cola": 21,
-  "dias_de_descanso": 90,
+  "dias_acumulada": 365,
   "articulos_por_corrida": 60,
   "meta_ediciones": 500,
   "omitir_personas_vivas": true,
@@ -103,11 +102,6 @@
     "mensual": {
       "articulo": 1
     }
-  },
-  "dias_en_cola_de": {
-    "lugar": 84,
-    "traduccion": 60,
-    "articulo": 120
   },
   "wikipedia_qid": "Q8449",
   "traduccion": {

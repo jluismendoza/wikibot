@@ -100,17 +100,18 @@ class Pruebas(unittest.TestCase):
     def corre(self, dias=0):
         bot.correr(self.r, copy.deepcopy(CFG), T0 + timedelta(days=dias)); return bot.leer("tarjetas.json", {})
     def ids(self, d): return [c["id"] for c in d["tarjetas"]]
+    def acum(self): return bot.leer("acumuladas.json", {})["tarjetas"]
 
     def test_primera_corrida(self):
         d = self.corre()
-        self.assertEqual(self.ids(d), ["propia:4", "foto:1", "cita:4", "cita:8", LUGAR])  # sin la Yacambu, sin la que ya tiene foto, sin persona viva
-        self.assertEqual([f["archivo"] for f in d["tarjetas"][1]["fotos"]], ["Plaza Uno vista.jpg"])  # la de 160 km se descarta
-        self.assertTrue(d["tarjetas"][1]["fotos"][0]["segura"])
+        self.assertEqual(self.ids(d), ["propia:4", "cita:4", "cita:8", "foto:1", LUGAR])  # sin la Yacambu, sin la que ya tiene foto, sin persona viva
+        self.assertEqual([f["archivo"] for f in d["tarjetas"][3]["fotos"]], ["Plaza Uno vista.jpg"])  # la de 160 km se descarta
+        self.assertTrue(d["tarjetas"][3]["fotos"][0]["segura"])
         self.assertEqual(d["tarjetas"][0]["fotos"][0]["archivo"], "Digitaliza Cabudare 1.jpg")
         h = (bot.DATOS / "HOY.md").read_text("utf-8")
-        self.assertIn("## 1. Iglesia Tres", h); self.assertIn("¿Qué lugar es este?", h); self.assertEqual(len(d["hoy"]), 2); self.assertEqual(d["semana"], [LUGAR])
-        c = d["tarjetas"][2]
-        self.assertEqual(d["tarjetas"][3]["frase"], "Tuvo su primera sede en una casona del centro.")
+        self.assertIn("## 1. Iglesia Tres", h); self.assertIn("¿Qué lugar es este?", h); self.assertEqual(len(d["hoy"]), 4); self.assertEqual(d["semana"], [LUGAR])
+        c = d["tarjetas"][1]
+        self.assertEqual(d["tarjetas"][2]["frase"], "Tuvo su primera sede en una casona del centro.")
         self.assertEqual((c["frase"], c["seccion"]), ("Fue levantado en 1890 por los vecinos del pueblo.", "Historia"))
         self.assertEqual(len(c["fuentes"]), 1)
         m = bot.leer("metricas.json", {})["actual"]
@@ -126,14 +127,15 @@ class Pruebas(unittest.TestCase):
         self.r.propias["Digitaliza Cabudare 2.jpg"] = "Fachada de Plaza Dos"
         d = self.corre(1); m = bot.leer("metricas.json", {})["actual"]
         self.assertEqual(sorted(d["hechas"]), sorted(["foto:1", "propia:4", LUGAR]))           # la cita se edito pero el aviso sigue
-        self.assertEqual(self.ids(d), ["propia:2", "cita:4", "cita:8"])  # la foto identificada ya tiene articulo
+        self.assertEqual(self.ids(d), ["propia:2"])  # la foto identificada ya tiene articulo
+        self.assertEqual(list(self.acum()), ["cita:4", "cita:8", "propia:2"])  # lo no resuelto espera; lo comprobado sale
         self.assertEqual((m["revertidas"], m["fotos_puestas"], m["citas_puestas"], m["ediciones"]), (1, 2, 0, 92))
 
     def test_caida_conserva_cola(self):
         a = self.ids(self.corre())
         self.r.caida = {"wikidata", CFG["wiki"], bot.COMMONS}
         d = self.corre(1)
-        self.assertEqual(self.ids(d), a); self.assertTrue(d["avisos"])
+        self.assertEqual({*self.ids(d), *self.acum()}, {*a}); self.assertTrue(d["avisos"])
 
     def con_wikidata(self):
         self.r.propias["Digitaliza rana.jpg"] = "Rana platanera (Boana crepitans) en el río"
@@ -169,7 +171,7 @@ class Pruebas(unittest.TestCase):
 
     def test_caida_conserva_lo_nuevo(self):
         self.con_wikidata(); a = self.ids(self.corre()); self.r.caida = {"wikidata"}
-        self.assertEqual(self.ids(self.corre(1)), a)
+        self.assertEqual({*self.ids(self.corre(1)), *self.acum()}, {*a})
 
     def test_fechas(self):
         import datos
@@ -177,8 +179,25 @@ class Pruebas(unittest.TestCase):
         self.assertEqual(f("[[1652]]<ref>de 1999</ref>"), ("1652", "+1652-00-00T00:00:00Z/9")); self.assertEqual(f("8 de enero de 1577")[1], "+1577-01-08T00:00:00Z/11")
         for t in ("siglo XIX", "1890 o 1895", "hacia 1700", ""): self.assertIsNone(f(t))
 
-    def test_descanso(self):
-        self.corre(); self.assertEqual(self.ids(self.corre(25)), [LUGAR]); self.assertIn("foto:1", self.ids(self.corre(120)))
+    def test_acumula(self):
+        self.con_wikidata(); uno = self.corre(); otra = self.corre()
+        self.assertEqual(uno["hoy"], otra["hoy"])                      # repetir la corrida no cambia las del dia
+        self.assertEqual(len(uno["hoy"]), 4)
+        dos = self.corre(1)
+        self.assertTrue(dos["hoy"]); self.assertFalse({*uno["hoy"]} & {*dos["hoy"]})  # cada dia trae otras
+        self.assertEqual((uno["semana"], uno["mes"]), (dos["semana"], dos["mes"]))    # las largas no cambian a mitad de semana
+        a = self.acum(); self.assertTrue({*uno["hoy"], *dos["hoy"]} <= {*a})
+        self.assertEqual([a[uno["hoy"][0]]["mostrada"], a[dos["hoy"][0]]["mostrada"]], ["2027-01-05", "2027-01-06"])
+        self.corre(200); self.assertIn(uno["hoy"][0], self.acum())     # sigue pendiente meses despues
+        d = self.corre(366); self.assertIn(uno["hoy"][0], self.ids(d))  # al ano vuelve a ofrecerse
+
+    def test_rescata_lo_anterior(self):
+        uno = self.corre(); (bot.DATOS / "acumuladas.json").unlink()
+        e = bot.leer("estado.json", {}); [o.pop("mostrada", None) for o in e["ofrecidas"].values()]; bot.guardar("estado.json", e)
+        self.corre(1); self.assertEqual({self.acum()[i]["mostrada"] for i in uno["hoy"]}, {"2027-01-05"})
+
+    def test_lo_no_mostrado_no_vence(self):
+        self.assertTrue(bot.disponible({"ofrecidas": {"cita:1": {"desde": "2026-01-01"}}}, CFG, "cita:1", T0.date()))
 
     def test_frase(self):
         t = "Intro.\n== Uno ==\nTexto.\n=== Dos ===\nEl 13 de agosto de 1942 sanciona un nuevo Código Civil de Venezuela.<ref name=a/>{{cita requerida}}"
